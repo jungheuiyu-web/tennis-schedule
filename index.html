@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><!-- korandslam-v4-scope 2026-12-01 -->
+<html lang="ko"><!-- korandslam-v5-icheon-league 2026-12-01 -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -301,7 +301,7 @@
       <p><strong>2026년 12월 1일 기준</strong>으로 KATO와 대한테니스협회(KTA)에 올라온 2027년 확정 일정은 서귀포 칠십리 대회 하나입니다. 접수는 2026년 12월 16일(수)에 시작됩니다.</p>
       <p>달력에는 확정된 날짜만 표시합니다. 목록의 예상 일정은 2026년과 비슷한 시기에 열릴 수 있다는 참고용이며, 날짜는 아직 정해지지 않았습니다.</p>
       <p>지역(시·도)은 KATO 요강에 적힌 공식 장소에서 확인된 지명만 넣었습니다. 2027년 미확정 대회의 지역·부서는 2026년 같은 대회 요강 기준입니다. 공식 장소만으로는 시·도를 알 수 없는 대회는 ‘지역 미확인’으로 모았습니다.</p>
-      <p>전국 대회는 초록, 이천시 관내 대회는 파랑 배지와 왼쪽 선으로 구별합니다. 이천 일정은 확인되는 대로 따로 올릴 예정이며, 지금은 아직 없습니다.</p>
+      <p>전국 대회는 초록, 이천시 관내 대회는 파랑 배지와 왼쪽 선으로 구별합니다. 이천시 주말리그는 1월을 제외한 매월 첫째 주 토요일(2–12월)이며, 예정(미확정)입니다. 장소·시간·참가비는 추후 공지입니다.</p>
     </section>
 
     <section class="card" id="confirmed">
@@ -323,11 +323,21 @@
       <div class="actions">
         <a class="btn" href="https://kato.kr/openGame/0337" rel="noopener" target="_blank">대회 요강 보기</a>
         <button type="button" class="btn ghost" id="dl-ics">캘린더에 알림과 함께 추가</button>
+        <button type="button" class="btn ghost" id="dl-ics-icheon">이천 주말리그 캘린더</button>
       </div>
-      <p class="caption" id="ics-note">이 앱은 서버가 없어 휴대전화 푸시 알림을 보낼 수 없습니다. 버튼을 누르면 확정된 접수 개시(2026.12.16)와 환불 마감(2027.01.11 15:00)에 하루 전·당일 오전 9시(Asia/Seoul) 알림이 담긴 캘린더 파일(.ics)을 내려받습니다. 실제 알림은 쓰는 캘린더 앱이 이 알림(VALARM)을 지원하는지에 달려 있습니다. iPhone 기본 캘린더는 무시하는 경우가 많고, Google 캘린더는 보통 표시합니다. 날짜가 아직 확정되지 않은 예상 일정에는 알림을 넣지 않았습니다. 일정 제목 앞에는 [전국] 또는 [이천]을 붙여 구별합니다.</p>
+      <p class="caption" id="ics-note">이 앱은 서버가 없어 휴대전화 푸시 알림을 보낼 수 없습니다. 버튼을 누르면 확정된 접수 개시(2026.12.16)와 환불 마감(2027.01.11 15:00)에 하루 전·당일 오전 9시(Asia/Seoul) 알림이 담긴 캘린더 파일(.ics)을 내려받습니다. 실제 알림은 쓰는 캘린더 앱이 이 알림(VALARM)을 지원하는지에 달려 있습니다. iPhone 기본 캘린더는 무시하는 경우가 많고, Google 캘린더는 보통 표시합니다. 날짜가 아직 확정되지 않은 전국 예상 일정에는 알림을 넣지 않았습니다. 이천시 주말리그(예정)는 같은 파일에 [이천] 제목으로 함께 들어갑니다. 알림(VALARM)은 확정된 전국 접수·환불 일정에만 있습니다.</p>
+    </section>
+
+    <section class="card" id="icheon-info">
+      <h2>이천시 주말리그 <span class="badge scope-icheon">이천</span> <span class="badge warn">예정</span></h2>
+      <p>1월을 제외한 매월 첫째 주 토요일(2027년 2–12월)에 열릴 예정이며, 아직 미확정입니다. 장소·시간·참가비는 추후 공지입니다.</p>
+      <div class="actions">
+        <button type="button" class="btn ghost" id="dl-ics-icheon-card">이천 주말리그 캘린더</button>
+      </div>
     </section>
 
     <div class="toolbar">
+
       <div class="seg" role="group" aria-label="전국·이천 구분 필터" id="scope-filters">
         <button type="button" class="filter" data-scope="all" aria-pressed="true">전체</button>
         <button type="button" class="filter" data-scope="national" aria-pressed="false">전국</button>
@@ -347,7 +357,7 @@
 
     <section class="card" aria-labelledby="month-heading">
       <h2 id="month-heading">1월 달력</h2>
-      <p class="caption">달력 칸에는 확정된 날짜만 올립니다. 예상 일정은 아래에만 나옵니다. 부서·지역 필터는 목록에 적용됩니다.</p>
+      <p class="caption">달력 칸에는 날짜가 있는 일정만 올립니다. 이천 주말리그는 예정(미확정)이지만 말한 날짜를 칸에 표시합니다. 날짜가 없는 전국 예상 일정은 아래에만 나옵니다.</p>
       <div class="legend" aria-label="대회 구분 안내">
         <span><i class="swatch-national" aria-hidden="true"></i>전국 대회</span>
         <span><i class="swatch-icheon" aria-hidden="true"></i>이천시 관내 대회</span>
@@ -510,7 +520,7 @@
       const days = new Date(year, m + 1, 0).getDate();
       const byDate = {};
       list.forEach((ev) => {
-        if (ev.status === "confirmed" && ev.date) {
+        if (ev.date) {
           (byDate[ev.date] || (byDate[ev.date] = [])).push(ev);
         }
       });
@@ -559,6 +569,8 @@
         const anyIcheon = (DATA.events || []).some(isIcheon);
         if (scopeFilter === "icheon" && !anyIcheon) {
           p.textContent = "이천 대회 일정이 곧 추가됩니다";
+        } else if (scopeFilter === "icheon" && month === "01" && filter === "all" && region === "all" && division === "all") {
+          p.textContent = "1월에는 이천 주말리그가 없습니다. 2–12월의 첫째 주 토요일을 확인해 보세요.";
         } else if (scopeFilter === "icheon") {
           p.textContent = "이 조건에 해당하는 이천 대회가 없습니다. 월 필터를 바꿔 보세요.";
         } else {
@@ -583,7 +595,7 @@
               (icheon ? "이천" : "전국") +
             "</span>" +
             '<span class="badge ' + (confirmed ? "ok" : "warn") + '">' +
-              (confirmed ? "확정" : "예상(미확정)") +
+              (confirmed ? "확정" : (ev.date ? "예정" : "예상(미확정)")) +
             "</span>" +
             '<span class="kind">' + kindLabel(ev.kind) + "</span>" +
             '<span class="kind">' + escapeHtml(regionText) + "</span>" +
@@ -613,6 +625,8 @@
       });
       const confirmedCard = document.getElementById("confirmed");
       if (confirmedCard) confirmedCard.hidden = scopeFilter === "icheon";
+      const icheonInfo = document.getElementById("icheon-info");
+      if (icheonInfo) icheonInfo.hidden = scopeFilter === "national";
       const list = visibleEvents();
       renderCalendar(list);
       renderList(list);
@@ -645,7 +659,7 @@
       return parts.join("\r\n");
     }
     function icheonIcsEvents() {
-      const evs = (DATA.events || []).filter((ev) => isIcheon(ev) && ev.status === "confirmed" && ev.date);
+      const evs = (DATA.events || []).filter((ev) => isIcheon(ev) && ev.date);
       if (!evs.length) return "";
       const lines = [];
       evs.forEach((ev) => {
@@ -656,23 +670,59 @@
           + String(end.getMonth() + 1).padStart(2, "0")
           + String(end.getDate()).padStart(2, "0");
         const uid = "tennis-2027-icheon-" + (ev.id || iso) + "@korandslam";
+        const tentative = ev.status !== "confirmed";
+        const desc = (ev.when || "") + "\n" + (ev.place || "추후 공지")
+          + "\n" + (ev.regionNote || "예정(미확정). 장소·시간·참가비는 추후 공지입니다.")
+          + "\n코랜드슬램 이천시 관내 대회";
         [
           "BEGIN:VEVENT",
           "UID:" + uid,
-          "DTSTAMP:20261201T101000Z",
+          "DTSTAMP:20261201T104000Z",
           "DTSTART;VALUE=DATE:" + iso,
           "DTEND;VALUE=DATE:" + endIso,
           "SUMMARY:" + icsEscape("[이천] " + ev.name),
-          "DESCRIPTION:" + icsEscape((ev.when || "") + "\n" + (ev.place || "") + "\n코랜드슬램 이천시 관내 대회"),
-          ev.place ? "LOCATION:" + icsEscape(ev.place) : "",
+          "DESCRIPTION:" + icsEscape(desc),
+          ev.place ? "LOCATION:" + icsEscape(ev.place) : "LOCATION:추후 공지",
           ev.sourceUrl ? "URL:" + ev.sourceUrl : "",
-          "STATUS:CONFIRMED",
+          "STATUS:" + (tentative ? "TENTATIVE" : "CONFIRMED"),
           "TRANSP:OPAQUE",
-          "CATEGORIES:테니스,이천,지역",
+          "CATEGORIES:테니스,이천,지역" + (tentative ? ",예정" : ""),
           "END:VEVENT"
         ].filter(Boolean).forEach((line) => lines.push(icsFold(line)));
       });
       return lines.join("\r\n") + "\r\n";
+    }
+    function icheonCalendarText() {
+      const extra = icheonIcsEvents();
+      const header = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//코랜드슬램//Icheon 2027//KO",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        "X-WR-CALNAME:코랜드슬램 (이천 주말리그)",
+        "X-WR-CALDESC:이천시 주말리그 예정(미확정). 1월을 제외한 매월 첫째 주 토요일. 장소·시간·참가비는 추후 공지입니다. 시간대는 Asia/Seoul입니다.",
+        "X-WR-TIMEZONE:Asia/Seoul",
+        "BEGIN:VTIMEZONE",
+        "TZID:Asia/Seoul",
+        "X-LIC-LOCATION:Asia/Seoul",
+        "BEGIN:STANDARD",
+        "TZOFFSETFROM:+0900",
+        "TZOFFSETTO:+0900",
+        "TZNAME:KST",
+        "DTSTART:19700101T000000",
+        "END:STANDARD",
+        "END:VTIMEZONE"
+      ].map(icsFold).join("\r\n") + "\r\n";
+      return header + extra + "END:VCALENDAR\r\n";
+    }
+    function downloadIcs(filename, text) {
+      const blob = new Blob([text], { type: "text/calendar;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(a.href);
     }
     document.getElementById("dl-ics").addEventListener("click", () => {
       const bin = Uint8Array.from(atob(ICS_B64), (c) => c.charCodeAt(0));
@@ -681,12 +731,15 @@
       if (extra) {
         text = text.replace(/\r?\nEND:VCALENDAR\s*$/, "\r\n" + extra + "END:VCALENDAR\r\n");
       }
-      const blob = new Blob([text], { type: "text/calendar;charset=utf-8" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "tennis_2027.ics";
-      a.click();
-      URL.revokeObjectURL(a.href);
+      downloadIcs("tennis_2027.ics", text);
+    });
+    function downloadIcheonIcs() {
+      downloadIcs("tennis_2027_icheon.ics", icheonCalendarText());
+    }
+    const icheonBtns = ["dl-ics-icheon", "dl-ics-icheon-card"];
+    icheonBtns.forEach((id) => {
+      const btn = document.getElementById(id);
+      if (btn) btn.addEventListener("click", downloadIcheonIcs);
     });
 
     function installManifest() {
@@ -719,6 +772,7 @@
         cache.put(location.href, new Response(html, { headers: { "Content-Type": "text/html;charset=utf-8" } }));
         cache.add("data.json").catch(() => {});
         cache.add("data/local_events.json").catch(() => {});
+        cache.add("tennis_2027_icheon.ics").catch(() => {});
       }).catch(() => {});
       if (!("serviceWorker" in navigator)) return;
       const sw = [

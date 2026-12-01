@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//코랜드슬램//Icheon 2027//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:코랜드슬램 (이천 주말리그)
+X-WR-CALDESC:이천시 주말리그 예정(미확정). 1월을 제외한 
+ 매월 첫째 주 토요일. 장소·시간·참가비는 추후 공지
+ 입니다. 시간대는 Asia/Seoul입니다.
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+X-LIC-LOCATION:Asia/Seoul
+BEGIN:STANDARD
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-02@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:2월 6일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-03@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:3월 6일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-04@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:4월 3일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-05@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:5월 1일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-06@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:6월 5일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-07@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:7월 3일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-08@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:8월 7일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-09@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:9월 4일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-10@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:10월 2일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-11@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:11월 6일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-icheon-icheon-league-2027-12@korandslam
+DTSTAMP:20261201T104000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:[이천] 이천시 주말리그
+DESCRIPTION:12월 4일(토)\, 하루 종일. 시간은 추후 공지\n이
+ 천시 주말리그 (예정·미확정)\n매월 첫째 주 토요일\, 1
+ 월 제외\n하루 종일. 장소·시간·참가비는 추후 공지입
+ 니다.\n코랜드슬램 이천시 관내 대
+ 회
+LOCATION:추후 공지
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+CATEGORIES:테니스,이천,지역,예정
+END:VEVENT
+END:VCALENDAR
