@@ -1,0 +1,1070 @@
+[
+  {
+    "month": "01",
+    "kind": "admin",
+    "when": "1월 11일(월) 15:00",
+    "name": "서귀포 칠십리 환불 마감",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-11",
+    "chip": "환불 마감"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 20일(수) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 개나리부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-20",
+    "chip": "개나리부"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 21일(목) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 국화부·베테랑부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-21",
+    "chip": "국화부·베테랑부"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 22일(금) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 혼합복식부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-22",
+    "chip": "혼합복식부"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 23일(토) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 마스터스부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-23",
+    "chip": "마스터스부"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 24일(일) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 챌린저부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-24",
+    "chip": "챌린저부"
+  },
+  {
+    "month": "01",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "비트로 16 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "01",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "헤드 18 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "02",
+    "kind": "amateur",
+    "when": "대략 넷째 주~3월 초 무렵",
+    "name": "인천시테니스협회장배 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "02",
+    "kind": "amateur",
+    "when": "대략 넷째 주~3월 초 무렵",
+    "name": "대전명봉클럽배 전국동호인테니스대회",
+    "place": "대전",
+    "status": "expected"
+  },
+  {
+    "month": "02",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "김천 KMHTF 오픈 춘계 주니어",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "02",
+    "kind": "pro",
+    "when": "대략 2월 말~3월 초 무렵",
+    "name": "오동도배 여수오픈",
+    "place": "여수",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 첫째 주~셋째 주 무렵",
+    "name": "Kim's 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "인천 ITF 주니어대회 기념 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "천안시장배 생활체육 전국동호인테니스대회",
+    "place": "천안",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "수원홍재배 전국어머니테니스대회",
+    "place": "수원",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 넷째 주 말 무렵",
+    "name": "포카리스웨트 상주오픈 테니스 챔피언십",
+    "place": "상주",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 3월 넷째 주~4월 첫째 주 무렵",
+    "name": "부여굿뜨래배 전국동호인테니스대회",
+    "place": "부여",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "pro",
+    "when": "대략 3월 초까지 (이어서)",
+    "name": "오동도배 여수오픈",
+    "place": "여수",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "전국종별테니스대회 U14–U18",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "전국종별테니스대회 U10·U12",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "pro",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "순천오픈",
+    "place": "순천",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 4월 첫째 주까지 (이어서)",
+    "name": "부여굿뜨래배 전국동호인테니스대회",
+    "place": "부여",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "KATO 나사라배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "창원특례시 군항제기념 전국동호인테니스대회",
+    "place": "창원",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "음성군수배 전국동호인테니스대회",
+    "place": "음성",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "아산 이충무공배 전국동호인테니스대회",
+    "place": "아산",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "예산 윤봉길배 전국동호인테니스대회",
+    "place": "예산",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 4월 말부터 시작 (2026년에는 6월 초까지 이어진 장기 대회)",
+    "name": "KATO 이카고 KRC 오픈 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "전국주니어선수권",
+    "place": "순창",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "실업연맹전 1차 겸 종별",
+    "place": "함양",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "춘계대학연맹전",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "회장배 전국여자",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "테크니화이버 주니어선수권",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 5월 초부터 시작 (2026년에는 7월 중순까지 이어진 장기 대회)",
+    "name": "임사단배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "보령머드배 전국동호인테니스대회",
+    "place": "보령",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "이천 도자기배 전국동호인테니스대회",
+    "place": "이천",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "춘천시 협회장배 전국테니스대회",
+    "place": "춘천",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "남동오픈 전국동호인테니스대회",
+    "place": "인천 남동",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 5월 말~6월 초 무렵",
+    "name": "홍천 무궁화배 전국동호인테니스대회",
+    "place": "홍천",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "KATO 이카고 KRC 오픈 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "전국학생선수권 (중고등)",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "한국초등연맹 회장기",
+    "place": "순창",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "전국학생선수권 (대학)",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 넷째 주 무렵",
+    "name": "전국소년체육대회",
+    "place": "개최지 미정",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 넷째 주~월말 무렵",
+    "name": "실업연맹전 2차",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "한산모시배 KATO 전국동호인테니스대회",
+    "place": "서천",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "성남 철쭉배 전국동호인테니스대회",
+    "place": "성남",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "논산시 육군병장배 전국동호인테니스대회",
+    "place": "논산",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "문경시장배 전국동호인테니스대회",
+    "place": "문경",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 6월 초까지 (이어서)",
+    "name": "홍천 무궁화배 전국동호인테니스대회",
+    "place": "홍천",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 6월 초까지 (이어서)",
+    "name": "KATO 이카고 KRC 오픈 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "임사단배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "안성오픈",
+    "place": "안성",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "대한테니스협회장배 U10·U12",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "pro",
+    "when": "대략 넷째 주~7월 초 무렵",
+    "name": "대한테니스협회장배 U14–U18",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "안성시협회장배 전국동호인테니스대회",
+    "place": "안성",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "amateur",
+    "when": "대략 셋째 주~8월 초 무렵",
+    "name": "헥사컵 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "amateur",
+    "when": "대략 7월 중순까지 (이어서)",
+    "name": "임사단배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "협회장배 일반부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "협회장배 대학부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "무궁화컵 전국여자",
+    "place": "춘천",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 7월 초까지 (이어서)",
+    "name": "대한테니스협회장배 U14–U18",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 둘째 주 무렵",
+    "name": "학생선수권 U10·U12",
+    "place": "순창",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "하계대학연맹전",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "회장기 주니어",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "교보생명컵 꿈나무",
+    "place": "순창",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 넷째 주 무렵",
+    "name": "문체부장관기 주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 월말~8월 초 무렵",
+    "name": "대통령기 중고등부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "낫소 KATO 회장배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "서천 맥문동배 전국동호인테니스대회",
+    "place": "서천",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "청양고추 구기자배 전국동호인테니스대회",
+    "place": "청양",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "안성시 LTC배 전국동호인테니스대회",
+    "place": "안성",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "성남배 전국동호인테니스대회",
+    "place": "성남",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 8월 초까지 (이어서)",
+    "name": "헥사컵 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "대통령기 초등부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "pro",
+    "when": "대략 8월 초까지 (이어서)",
+    "name": "대통령기 중고등부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "소강배 주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "pro",
+    "when": "대략 넷째 주 무렵",
+    "name": "추계대학연맹전",
+    "place": "상주",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "광주시 테니스협회장배 여성 동호인 전국테니스대회",
+    "place": "광주",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "안성시장배 전국동호인테니스대회",
+    "place": "안성",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "천안 유성 태조배 전국동호인테니스대회",
+    "place": "천안",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "마산 365병원배 전국동호인테니스대회",
+    "place": "창원 마산",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 셋째 주부터 시작 (2026년에는 10월 초까지 이어진 장기 대회)",
+    "name": "위닝컵 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "공주 무령왕배 전국동호인테니스대회",
+    "place": "공주",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "배준영배 주니어여자",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "pro",
+    "when": "대략 둘째 주 무렵",
+    "name": "학생선수권 U10·U12",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "장호 홍종문배",
+    "place": "서울",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "pro",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "실업연맹전 3차",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "원주시장배 전국동호인테니스대회",
+    "place": "원주",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "충남한마음배 전국동호인테니스대회",
+    "place": "충남",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "서천군수배 전국동호인테니스대회",
+    "place": "서천",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "임실N치즈배 전국동호인테니스대회",
+    "place": "임실",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "서산시장배 서산6쪽마늘 전국동호인테니스대회",
+    "place": "서산",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "임금님표 이천쌀배 전국동호인테니스대회",
+    "place": "이천",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 넷째 주부터 시작 (2026년에는 12월 초까지 이어진 장기 대회)",
+    "name": "청주시협회장배 전국동호인테니스대회",
+    "place": "청주",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 10월 말부터 시작 (2026년에는 11월 말까지 이어진 장기 대회)",
+    "name": "수원화성배 전국동호인테니스대회",
+    "place": "수원",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 10월 말부터 시작 (2026년에는 11월 말까지 이어진 장기 대회)",
+    "name": "군산새만금배 전국동호인테니스대회",
+    "place": "군산",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 10월 말부터 시작 (2026년에는 11월 셋째 주까지)",
+    "name": "ITF W100 인천오픈 기념 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 10월 초까지 (이어서)",
+    "name": "위닝컵 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "구미오픈",
+    "place": "구미",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "초등연맹 회장배",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "전국체육대회",
+    "place": "개최지 미정",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "pro",
+    "when": "대략 10월 말~11월 초 무렵",
+    "name": "한국테니스선수권",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "김포금쌀배 전국동호인테니스대회",
+    "place": "김포",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "영동 감고을 전국동호인테니스대회",
+    "place": "영동",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 첫째 주부터 시작 (2026년에는 12월 둘째 주까지 이어진 장기 대회)",
+    "name": "세울배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 첫째 주~셋째 주 무렵",
+    "name": "홍성명품한우배 전국동호인테니스대회",
+    "place": "홍성",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 둘째 주~넷째 주 무렵",
+    "name": "창원특례시 가고파 국화축제기념 전국동호인테니스대회",
+    "place": "창원",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 둘째 주부터 시작 (2026년에는 12월 둘째 주까지 이어진 장기 대회)",
+    "name": "문경 에이스배 전국동호인테니스대회",
+    "place": "문경",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 셋째 주~월말 무렵",
+    "name": "수원시테니스협회장배 전국동호인테니스대회",
+    "place": "수원",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "ATF 인천 국제주니어 기념 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "충주사과배 전국동호인테니스대회",
+    "place": "충주",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "안동 하회탈배 전국동호인테니스대회",
+    "place": "안동",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "생거진천군수배 전국동호인테니스대회",
+    "place": "진천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 11월 말부터 시작 (2026년에는 12월 둘째 주까지 이어진 장기 대회)",
+    "name": "대전 백목련 단미배 전국동호인테니스대회",
+    "place": "대전",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "청주시협회장배 전국동호인테니스대회",
+    "place": "청주",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "수원화성배 전국동호인테니스대회",
+    "place": "수원",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "군산새만금배 전국동호인테니스대회",
+    "place": "군산",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "ITF W100 인천오픈 기념 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "pro",
+    "when": "대략 11월 초까지 (이어서)",
+    "name": "한국테니스선수권",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "pro",
+    "when": "대략 둘째 주 무렵",
+    "name": "KMHTF 추계 주니어",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "비트로 한국실업마스터즈",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "pro",
+    "when": "대략 넷째 주 무렵",
+    "name": "한국대학선수권",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "구미 금오산배 전국동호인테니스대회",
+    "place": "구미",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 12월 초까지 (이어서)",
+    "name": "청주시협회장배 전국동호인테니스대회",
+    "place": "청주",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 12월 둘째 주까지 (이어서)",
+    "name": "세울배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 12월 둘째 주까지 (이어서)",
+    "name": "문경 에이스배 전국동호인테니스대회",
+    "place": "문경",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 12월 둘째 주까지 (이어서)",
+    "name": "대전 백목련 단미배 전국동호인테니스대회",
+    "place": "대전",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "KMHTF 14 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "pro",
+    "when": "대략 둘째 주 무렵",
+    "name": "KMHTF 16 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "pro",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "헤드 18 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  }
+]
