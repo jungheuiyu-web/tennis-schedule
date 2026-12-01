@@ -23,7 +23,8 @@ UID:tennis-2027-seogwipo-entry@kato.kr
 DTSTAMP:20261201T101000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:2027 서귀포 칠십리 전국동호인테니스대회 접수 개
+SUMMARY:[전국] 2027 서귀포 칠십리 전국동호인테니스대회 
+ 접수 개
  시
 DESCRIPTION:접수 개시일(2026-12-16 수)\n여자부 12:00\, 남자부 1
  3:00\, 혼합복식부 14:00\n접수는 KATO 홈페이지(www.kato.kr)에
@@ -40,7 +41,7 @@ LOCATION:서귀포테니스장 및 보조경기장
 URL:https://kato.kr/openGame/0337
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:테니스,확정
+CATEGORIES:테니스,확정,전국
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 2027 서귀포 칠십리 대회 접수 개시
@@ -58,7 +59,8 @@ UID:tennis-2027-seogwipo-refund@kato.kr
 DTSTAMP:20261201T101000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:2027 서귀포 칠십리 전국동호인테니스대회 환불 마
+SUMMARY:[전국] 2027 서귀포 칠십리 전국동호인테니스대회 
+ 환불 마
  감
 DESCRIPTION:취소 및 환불 마감: 2027-01-11(월) 15:00\n마감 이후 
  취소·환불 불가\n2027 서귀포 칠십리 전국동호인테니스
@@ -73,7 +75,7 @@ LOCATION:서귀포테니스장 및 보조경기장
 URL:https://kato.kr/openGame/0337
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:테니스,확정
+CATEGORIES:테니스,확정,전국
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 2027 서귀포 칠십리 대회 환불 마감 (1/11 15:0
@@ -93,8 +95,8 @@ UID:tennis-2027-seogwipo-gaenari@kato.kr
 DTSTAMP:20261201T101000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:2027 서귀포 칠십리 전국동호인테니스대회 (개나리
- 부)
+SUMMARY:[전국] 2027 서귀포 칠십리 전국동호인테니스대회 (
+ 개나리부)
 DESCRIPTION:개나리부 · 2027-01-20(수) 09:00 시작\n참가비: 개
  인복식 팀당 64\,000원\n2027 서귀포 칠십리 전국동호인테
  니스대회\n장소: 서귀포테니스장 및 보조경기장\n주최: 
@@ -106,15 +108,15 @@ LOCATION:서귀포테니스장 및 보조경기장
 URL:https://kato.kr/openGame/0337
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:테니스,확정
+CATEGORIES:테니스,확정,전국
 END:VEVENT
 BEGIN:VEVENT
 UID:tennis-2027-seogwipo-gukhwa-veteran@kato.kr
 DTSTAMP:20261201T101000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:2027 서귀포 칠십리 전국동호인테니스대회 (국화부
- ·베테랑부)
+SUMMARY:[전국] 2027 서귀포 칠십리 전국동호인테니스대회 (
+ 국화부·베테랑부)
 DESCRIPTION:국화부·베테랑부 · 2027-01-21(목) 09:00 시작\n참
  가비: 개인복식 팀당 64\,000원\n2027 서귀포 칠십리 전국
  동호인테니스대회\n장소: 서귀포테니스장 및 보조경기
@@ -126,15 +128,15 @@ LOCATION:서귀포테니스장 및 보조경기장
 URL:https://kato.kr/openGame/0337
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:테니스,확정
+CATEGORIES:테니스,확정,전국
 END:VEVENT
 BEGIN:VEVENT
 UID:tennis-2027-seogwipo-mixed@kato.kr
 DTSTAMP:20261201T101000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:2027 서귀포 칠십리 전국동호인테니스대회 (혼합복
- 식부)
+SUMMARY:[전국] 2027 서귀포 칠십리 전국동호인테니스대회 (
+ 혼합복식부)
 DESCRIPTION:혼합복식부 · 2027-01-22(금) 09:00 시작\n참가비: 
  개인복식 팀당 64\,000원\n2027 서귀포 칠십리 전국동호인
  테니스대회\n장소: 서귀포테니스장 및 보조경기장\n주
@@ -146,15 +148,15 @@ LOCATION:서귀포테니스장 및 보조경기장
 URL:https://kato.kr/openGame/0337
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:테니스,확정
+CATEGORIES:테니스,확정,전국
 END:VEVENT
 BEGIN:VEVENT
 UID:tennis-2027-seogwipo-masters@kato.kr
 DTSTAMP:20261201T101000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:2027 서귀포 칠십리 전국동호인테니스대회 (마스터
- 스부)
+SUMMARY:[전국] 2027 서귀포 칠십리 전국동호인테니스대회 (
+ 마스터스부)
 DESCRIPTION:마스터스부 · 2027-01-23(토) 09:00 시작\n참가비: 
  개인복식 팀당 64\,000원\n2027 서귀포 칠십리 전국동호인
  테니스대회\n장소: 서귀포테니스장 및 보조경기장\n주
@@ -166,15 +168,15 @@ LOCATION:서귀포테니스장 및 보조경기장
 URL:https://kato.kr/openGame/0337
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:테니스,확정
+CATEGORIES:테니스,확정,전국
 END:VEVENT
 BEGIN:VEVENT
 UID:tennis-2027-seogwipo-challenger@kato.kr
 DTSTAMP:20261201T101000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:2027 서귀포 칠십리 전국동호인테니스대회 (챌린저
- 부)
+SUMMARY:[전국] 2027 서귀포 칠십리 전국동호인테니스대회 (
+ 챌린저부)
 DESCRIPTION:챌린저부 · 2027-01-24(일) 09:00 시작\n참가비: 개
  인복식 팀당 64\,000원\n2027 서귀포 칠십리 전국동호인테
  니스대회\n장소: 서귀포테니스장 및 보조경기장\n주최: 
@@ -186,6 +188,6 @@ LOCATION:서귀포테니스장 및 보조경기장
 URL:https://kato.kr/openGame/0337
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:테니스,확정
+CATEGORIES:테니스,확정,전국
 END:VEVENT
 END:VCALENDAR

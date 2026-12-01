@@ -1,8 +1,46 @@
 # 코랜드슬램
 
-2027 테니스대회 일정 웹앱입니다. 확정된 날짜와 2026년 기준 예상 시기를 구분해 보여 줍니다.
+2027 테니스대회 일정 웹앱입니다. 확정된 날짜와 2026년 기준 예상 시기를 구분해 보여 주며, 전국 대회와 이천시 관내 대회를 한눈에 구별할 수 있습니다.
 
 - 주소: https://jungheuiyu-web.github.io/tennis-schedule/
 - 지역(시·도)·부서 필터는 KATO 대회 요강의 공식 장소·부서 데이터를 사용합니다. 2027년 요강이 없는 대회는 2026년 같은 대회 요강을 예상으로 표시합니다.
-- 확정된 접수 개시·환불 마감은 캘린더 파일에 하루 전·당일 알림을 넣었습니다. 서버 푸시는 없으며, 실제 알림은 캘린더 앱 지원 여부에 따릅니다.
-- 매일 오전 1시(Asia/Seoul) GitHub Actions가 KATO 2027 대회 목록과 KTA 국내대회 목록을 확인해 data.json을 갱신합니다. 공개된 일정 사실만 가져오며, 날짜가 없는 항목은 지어 내지 않습니다. kato.kr robots.txt는 수집을 막지 않습니다.
+- 확정된 접수 개시·환불 마감은 캘린더 파일에 하루 전·당일 알림을 넣었습니다. 서버 푸시는 없으며, 실제 알림은 캘린더 앱 지원 여부에 따릅니다. 제목 앞에는 `[전국]` 또는 `[이천]`을 붙입니다.
+- GitHub Actions가 하루에 네 번(Asia/Seoul 기준 01:00, 07:00, 13:00, 19:00) KATO 2027 대회 목록과 KTA 국내대회 목록을 확인해 `data.json`을 갱신합니다. 공개된 일정 사실만 가져오며, 날짜가 없는 항목은 지어 내지 않습니다. kato.kr robots.txt는 수집을 막지 않습니다. 이천시 관내 일정은 이 자동 갱신이 덮어쓰지 않습니다.
+
+## 이천시 관내 대회 추가하기
+
+전국 일정은 KATO/KTA에서 자동으로 갱신되어 `data.json`에 저장됩니다(`scope`는 `"전국"`). 이천시 관내 대회는 `data/local_events.json`에만 직접 넣습니다. 웹앱이 두 파일을 합쳐 보여 주며, `scripts/update_schedule.py`는 `local_events.json`을 읽거나 쓰지 않습니다.
+
+확인된 일정만 넣으세요. 없는 날짜는 지어 내지 마세요. 날짜가 아직 없으면 `status`를 `"expected"`로 두고 `date`는 `null`로 남기며, `when`에는 “대략 N째 주 무렵”처럼 확인된 표현만 씁니다. 식별자(`id`)는 `icheon-001`처럼 전국 일정(`e000`…)과 겹치지 않게 하세요.
+
+템플릿 예(아래는 보기용이며, 실제 파일을 이 내용으로 채우지 마세요):
+
+```json
+{
+  "events": [
+    {
+      "id": "icheon-001",
+      "scope": "지역",
+      "localArea": "이천",
+      "month": "03",
+      "kind": "amateur",
+      "when": "3월 12일(금)",
+      "name": "대회 이름",
+      "place": "공식 장소",
+      "status": "confirmed",
+      "date": "2027-03-12",
+      "chip": "짧은 표시",
+      "divisions": [],
+      "regions": ["경기도"],
+      "regionNote": null,
+      "sourceUrl": "공식 요강 주소",
+      "katoId": null,
+      "venueOfficial": "공식 장소",
+      "entryStart": null,
+      "entryStartNote": null,
+      "refundDeadline": null,
+      "host": "주최"
+    }
+  ]
+}
+```

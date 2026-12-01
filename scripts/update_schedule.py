@@ -8,6 +8,10 @@ stores only schedule facts and keeps official links. kortennis.or.kr
 robots.txt is not a disallow file (it returns an HTML error page).
 Do not fetch member-only or personal data. 2026 snapshots stay in-repo
 and are not re-crawled daily.
+
+Icheon (이천시 관내) events live only in data/local_events.json. This
+script never reads or writes that file, and it will not copy regional
+events into data.json. National events are tagged scope=전국.
 """
 
 from __future__ import annotations
@@ -494,7 +498,20 @@ def enrich_2027(existing_snap: list[dict], listed: list[dict]) -> list[dict]:
     return out
 
 
+def is_regional(ev: dict) -> bool:
+    if (ev.get("localArea") or "") in ("이천", "이천시"):
+        return True
+    return ev.get("scope") in ("지역", "이천")
+
+
+def mark_national(ev: dict) -> dict:
+    ev["scope"] = "전국"
+    ev["localArea"] = None
+    return ev
+
+
 def next_id(events: list[dict]) -> str:
+
     n = 0
     for e in events:
         m = re.fullmatch(r"e(\d+)", e.get("id") or "")
@@ -543,12 +560,14 @@ def update_from_kato(data: dict, games: list[dict]) -> None:
 
 
 def find_existing_for_game(events: list[dict], game: dict) -> list[dict]:
-    hits = [e for e in events if e.get("katoId") == game["id"]]
+    hits = [e for e in events if e.get("katoId") == game["id"] and not is_regional(e)]
     if hits:
         return hits
     # match expected amateurs by name, uniquely
     cands = []
     for e in events:
+        if is_regional(e):
+            continue
         if e.get("kind") not in ("amateur", "admin"):
             continue
         score = name_score(e.get("name", ""), game["title"])
@@ -593,6 +612,7 @@ def apply_kato_game(data: dict, game: dict) -> None:
         ev["entryStart"] = entry_iso
         ev["entryStartNote"] = entry_note
         ev["refundDeadline"] = refund_full
+        mark_national(ev)
         if venue and (not ev.get("place") or ev.get("place") == "—"):
             ev["place"] = venue
         ev.update(extra)
@@ -664,7 +684,7 @@ def apply_kato_game(data: dict, game: dict) -> None:
                 "refundDeadline": refund_full,
                 "host": host,
             }
-            events.append(ev)
+            events.append(mark_national(ev))
     elif start:
         when = (
             f"{start.replace('-', '.')}–{end[5:].replace('-', '.')}"
@@ -694,6 +714,7 @@ def apply_kato_game(data: dict, game: dict) -> None:
                 "host": host,
             }
         )
+        mark_national(events[-1])
     if refund_day and not any(
         e.get("katoId") == game["id"] and "환불" in (e.get("name") or "") for e in events
     ):
@@ -721,6 +742,7 @@ def apply_kato_game(data: dict, game: dict) -> None:
                 "host": host,
             }
         )
+        mark_national(events[-1])
 
 
 def update_from_kta(data: dict, kta_events: list[dict]) -> None:
@@ -763,6 +785,7 @@ def update_from_kta(data: dict, kta_events: list[dict]) -> None:
                 ev["regions"] = item.get("regions") or ev.get("regions") or []
                 ev["regionNote"] = None
                 ev["sourceUrl"] = KTA_LIST
+                mark_national(ev)
         else:
             ev = {
                 "month": item["start"][5:7],
@@ -789,7 +812,7 @@ def update_from_kta(data: dict, kta_events: list[dict]) -> None:
                 "refundDeadline": None,
                 "host": None,
             }
-            events.append(ev)
+            events.append(mark_national(ev))
 
 
 def self_test_regions(root: Path) -> None:
@@ -832,8 +855,15 @@ def main() -> int:
     data_path = root / "data.json"
     snap_path = root / "data" / "kato_2027_snapshot.json"
     data = load_json(data_path)
+    # Regional (이천) entries are stored in data/local_events.json only.
+    # Drop any that slipped into data.json so this scraper cannot overwrite them.
+    data["events"] = [e for e in data.get("events") or [] if not is_regional(e)]
+    for e in data["events"]:
+        mark_national(e)
     old_data = deepcopy(data)
     old_snap = load_json(snap_path)
+    local_path = root / "data" / "local_events.json"
+    print(f"Leaving {local_path.name} untouched (manual Icheon events).", flush=True)
 
     print("fetch", KATO_LIST_2027, flush=True)
     list_html = fetch(KATO_LIST_2027)
@@ -849,6 +879,9 @@ def main() -> int:
 
     update_from_kato(data, games)
     update_from_kta(data, kta_events)
+    data["events"] = [e for e in data.get("events") or [] if not is_regional(e)]
+    for e in data["events"]:
+        mark_national(e)
 
     new_snap = [snapshot_public(g) for g in games]
 

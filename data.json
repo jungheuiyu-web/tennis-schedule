@@ -42,7 +42,8 @@
       }
     ],
     "kta2027": "2026-12-01 기준 KTA 국내대회 목록에는 2027년 대회가 없습니다.",
-    "kato2027Official": "2026-12-01 기준 KATO 2027 확정 대회는 서귀포 칠십리 하나뿐입니다."
+    "kato2027Official": "2026-12-01 기준 KATO 2027 확정 대회는 서귀포 칠십리 하나뿐입니다.",
+    "scopeMethod": "scope는 전국 대회와 이천시 관내(지역) 대회를 구분합니다. 전국 일정은 KATO·KTA 공개 목록에서 오고, 이천시 관내 일정은 data/local_events.json에 따로 두어 자동 갱신이 덮어쓰지 않습니다."
   },
   "events": [
     {
@@ -66,7 +67,9 @@
       "entryStart": "2026-12-16",
       "entryStartNote": "여자부 12:00, 남자부 13:00, 혼합복식부 14:00",
       "refundDeadline": "2027-01-11T15:00:00+09:00",
-      "host": "서귀포시테니스협회"
+      "host": "서귀포시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "01",
@@ -91,7 +94,9 @@
       "entryStart": "2026-12-16",
       "entryStartNote": "여자부 12:00, 남자부 13:00, 혼합복식부 14:00",
       "refundDeadline": "2027-01-11T15:00:00+09:00",
-      "host": "서귀포시테니스협회"
+      "host": "서귀포시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "01",
@@ -117,7 +122,9 @@
       "entryStart": "2026-12-16",
       "entryStartNote": "여자부 12:00, 남자부 13:00, 혼합복식부 14:00",
       "refundDeadline": "2027-01-11T15:00:00+09:00",
-      "host": "서귀포시테니스협회"
+      "host": "서귀포시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "01",
@@ -142,7 +149,9 @@
       "entryStart": "2026-12-16",
       "entryStartNote": "여자부 12:00, 남자부 13:00, 혼합복식부 14:00",
       "refundDeadline": "2027-01-11T15:00:00+09:00",
-      "host": "서귀포시테니스협회"
+      "host": "서귀포시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "01",
@@ -167,7 +176,9 @@
       "entryStart": "2026-12-16",
       "entryStartNote": "여자부 12:00, 남자부 13:00, 혼합복식부 14:00",
       "refundDeadline": "2027-01-11T15:00:00+09:00",
-      "host": "서귀포시테니스협회"
+      "host": "서귀포시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "01",
@@ -192,7 +203,9 @@
       "entryStart": "2026-12-16",
       "entryStartNote": "여자부 12:00, 남자부 13:00, 혼합복식부 14:00",
       "refundDeadline": "2027-01-11T15:00:00+09:00",
-      "host": "서귀포시테니스협회"
+      "host": "서귀포시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "01",
@@ -213,7 +226,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "01",
@@ -234,7 +249,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "02",
@@ -260,7 +277,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "인천광역시테니스협회"
+      "host": "인천광역시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "02",
@@ -285,7 +304,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "대전명봉클럽"
+      "host": "대전명봉클럽",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "02",
@@ -306,7 +327,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "02",
@@ -327,7 +350,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -356,7 +381,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "Kim's Tennis"
+      "host": "Kim's Tennis",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -382,7 +409,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "인천광역시테니스협회"
+      "host": "인천광역시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -408,7 +437,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "천안시테니스협회"
+      "host": "천안시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -432,7 +463,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "수원시테니스협회"
+      "host": "수원시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -457,7 +490,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "포카리스웨트"
+      "host": "포카리스웨트",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -484,7 +519,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "부여군테니스협회"
+      "host": "부여군테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -505,7 +542,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -526,7 +565,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -547,7 +588,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "03",
@@ -568,7 +611,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -595,7 +640,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "부여군테니스협회"
+      "host": "부여군테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -622,7 +669,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "(주)나사라"
+      "host": "(주)나사라",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -648,7 +697,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "창원시테니스협회 , 창원시체육회"
+      "host": "창원시테니스협회 , 창원시체육회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -673,7 +724,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "음성군체육회. (사)한국테니스발전협의회 KATO"
+      "host": "음성군체육회. (사)한국테니스발전협의회 KATO",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -698,7 +751,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "아산시 테니스협회"
+      "host": "아산시 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -723,7 +778,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "예산군, 예산군테니스협회"
+      "host": "예산군, 예산군테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -750,7 +807,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "(사) 한국테니스발전협의회(KATO)"
+      "host": "(사) 한국테니스발전협의회(KATO)",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -771,7 +830,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -792,7 +853,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -813,7 +876,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -834,7 +899,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "04",
@@ -855,7 +922,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -881,7 +950,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "임사단"
+      "host": "임사단",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -909,7 +980,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "보령시 테니스협회"
+      "host": "보령시 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -938,7 +1011,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "이천시테니스협회"
+      "host": "이천시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -963,7 +1038,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "춘천시 테니스협회"
+      "host": "춘천시 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -989,7 +1066,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "인천광역시 남동구테니스협회, 인천광역시미추홀구테니스협회"
+      "host": "인천광역시 남동구테니스협회, 인천광역시미추홀구테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -1015,7 +1094,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "홍천군 테니스협회"
+      "host": "홍천군 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -1042,7 +1123,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "(사) 한국테니스발전협의회(KATO)"
+      "host": "(사) 한국테니스발전협의회(KATO)",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -1063,7 +1146,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -1084,7 +1169,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -1105,7 +1192,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -1124,7 +1213,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "05",
@@ -1145,7 +1236,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1171,7 +1264,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "서천군 테니스협회"
+      "host": "서천군 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1195,7 +1290,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "성남시 체육회"
+      "host": "성남시 체육회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1220,7 +1317,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "논산시 테니스협회"
+      "host": "논산시 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1246,7 +1345,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "문경시 테니스협회"
+      "host": "문경시 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1272,7 +1373,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "홍천군 테니스협회"
+      "host": "홍천군 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1299,7 +1402,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "(사) 한국테니스발전협의회(KATO)"
+      "host": "(사) 한국테니스발전협의회(KATO)",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1325,7 +1430,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "임사단"
+      "host": "임사단",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1346,7 +1453,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1367,7 +1476,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "06",
@@ -1388,7 +1499,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1413,7 +1526,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "안성시 테니스협회"
+      "host": "안성시 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1439,7 +1554,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "HEXA 헥사컵"
+      "host": "HEXA 헥사컵",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1465,7 +1582,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "임사단"
+      "host": "임사단",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1486,7 +1605,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1507,7 +1628,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1528,7 +1651,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1549,7 +1674,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1570,7 +1697,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1591,7 +1720,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1612,7 +1743,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1633,7 +1766,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1654,7 +1789,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "07",
@@ -1675,7 +1812,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1702,7 +1841,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "(사) 한국테니스발전협의회(KATO)"
+      "host": "(사) 한국테니스발전협의회(KATO)",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1728,7 +1869,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "서천군테니스협회"
+      "host": "서천군테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1754,7 +1897,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "청양군, 청양군테니스협회"
+      "host": "청양군, 청양군테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1779,7 +1924,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "안성시테니스협회, LTC"
+      "host": "안성시테니스협회, LTC",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1804,7 +1951,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "성남시 체육회"
+      "host": "성남시 체육회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1830,7 +1979,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "HEXA 헥사컵"
+      "host": "HEXA 헥사컵",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1851,7 +2002,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1872,7 +2025,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1893,7 +2048,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "08",
@@ -1914,7 +2071,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -1938,7 +2097,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "광주시테니스협회"
+      "host": "광주시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -1963,7 +2124,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "안성시 안성시체육회 안성시테니스협회"
+      "host": "안성시 안성시체육회 안성시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -1988,7 +2151,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "㈜유성 정성욱대표"
+      "host": "㈜유성 정성욱대표",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -2014,7 +2179,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "창원시 테니스협회, 마산 365병원"
+      "host": "창원시 테니스협회, 마산 365병원",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -2039,7 +2206,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "위닝컵"
+      "host": "위닝컵",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -2065,7 +2234,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "공주시테니스협회"
+      "host": "공주시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -2086,7 +2257,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -2107,7 +2280,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -2128,7 +2303,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "09",
@@ -2149,7 +2326,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2175,7 +2354,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "원주시 테니스협회"
+      "host": "원주시 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2201,7 +2382,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "충남테니스협회"
+      "host": "충남테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2227,7 +2410,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "서천군테니스협회"
+      "host": "서천군테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2252,7 +2437,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "임실군/임실군체육회"
+      "host": "임실군/임실군체육회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2279,7 +2466,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "서산시체육회"
+      "host": "서산시체육회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2308,7 +2497,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "이천시테니스협회"
+      "host": "이천시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2333,7 +2524,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "청주시테니스협회"
+      "host": "청주시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2362,7 +2555,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "수원시테니스협회"
+      "host": "수원시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2388,7 +2583,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "군산시테니스협회"
+      "host": "군산시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2413,7 +2610,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "인천광역시테니스협회"
+      "host": "인천광역시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2438,7 +2637,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "위닝컵"
+      "host": "위닝컵",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2459,7 +2660,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2480,7 +2683,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2499,7 +2704,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "10",
@@ -2520,7 +2727,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2547,7 +2756,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "김포시테니스협회"
+      "host": "김포시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2572,7 +2783,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "영동군테니스협회, (사)한국테니스발전협의회(KATO)"
+      "host": "영동군테니스협회, (사)한국테니스발전협의회(KATO)",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2599,7 +2812,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "세울배 운영위원회"
+      "host": "세울배 운영위원회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2625,7 +2840,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "홍성군테니스협회"
+      "host": "홍성군테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2651,7 +2868,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "창원시체육회, 창원시테니스협회"
+      "host": "창원시체육회, 창원시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2676,7 +2895,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "문경 에이스배 운영위원회"
+      "host": "문경 에이스배 운영위원회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2701,7 +2922,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "수원시테니스협회"
+      "host": "수원시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2726,7 +2949,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "인천광역시테니스협회"
+      "host": "인천광역시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2751,7 +2976,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "충주시테니스협회, (사)한국테니스발전협의회(KATO)"
+      "host": "충주시테니스협회, (사)한국테니스발전협의회(KATO)",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2775,7 +3002,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "HEXA 헥사컵"
+      "host": "HEXA 헥사컵",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2800,7 +3029,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "진천군체육회"
+      "host": "진천군체육회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2824,7 +3055,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "충남대학교 스포츠융복합산업연구소, 유성구 여성 테니스협회"
+      "host": "충남대학교 스포츠융복합산업연구소, 유성구 여성 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2849,7 +3082,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "청주시테니스협회"
+      "host": "청주시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2878,7 +3113,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "수원시테니스협회"
+      "host": "수원시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2904,7 +3141,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "군산시테니스협회"
+      "host": "군산시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2929,7 +3168,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "인천광역시테니스협회"
+      "host": "인천광역시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2950,7 +3191,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2971,7 +3214,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -2992,7 +3237,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "11",
@@ -3013,7 +3260,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "12",
@@ -3039,7 +3288,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "구미시 금오산배 추진위원회, 구미시테니스협회"
+      "host": "구미시 금오산배 추진위원회, 구미시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "12",
@@ -3064,7 +3315,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "청주시테니스협회"
+      "host": "청주시테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "12",
@@ -3091,7 +3344,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "세울배 운영위원회"
+      "host": "세울배 운영위원회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "12",
@@ -3116,7 +3371,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "문경 에이스배 운영위원회"
+      "host": "문경 에이스배 운영위원회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "12",
@@ -3140,7 +3397,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": "충남대학교 스포츠융복합산업연구소, 유성구 여성 테니스협회"
+      "host": "충남대학교 스포츠융복합산업연구소, 유성구 여성 테니스협회",
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "12",
@@ -3161,7 +3420,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "12",
@@ -3182,7 +3443,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     },
     {
       "month": "12",
@@ -3203,7 +3466,9 @@
       "entryStart": null,
       "entryStartNote": null,
       "refundDeadline": null,
-      "host": null
+      "host": null,
+      "scope": "전국",
+      "localArea": null
     }
   ]
 }
