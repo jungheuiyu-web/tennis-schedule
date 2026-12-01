@@ -3,7 +3,7 @@ name: Update schedule
 on:
   schedule:
     # 01:00 Asia/Seoul
-    - cron: "0 16 * * *"
+    - cron: "0 4,10,16,22 * * *"
   workflow_dispatch:
 
 permissions:
