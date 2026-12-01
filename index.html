@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1B4D3E">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="테니스 2027">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="description" content="2027년 전국 테니스대회 일정. 확정된 날짜와 2026년 기준 예상 시기를 구분해 보여 줍니다.">
+  <title>2027 테니스대회 캘린더</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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">
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --paper: #fffdf8;
+      --ink: #17211c;
+      --muted: #5b675f;
+      --line: #e2ddd3;
+      --green: #1b4d3e;
+      --green-2: #2a6b56;
+      --clay: #c45c2c;
+      --ok: #1f7a4d;
+      --ok-bg: #e5f5eb;
+      --warn: #8a5a12;
+      --warn-bg: #fbf0d8;
+      --chip: #eef4f0;
+      --shadow: 0 1px 2px rgba(23,33,28,.06), 0 8px 24px rgba(23,33,28,.06);
+      --safe-t: env(safe-area-inset-top);
+      --safe-b: env(safe-area-inset-bottom);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121714;
+        --paper: #1c221e;
+        --ink: #f3f0ea;
+        --muted: #a8b3ac;
+        --line: #2c352f;
+        --green: #8fbfa8;
+        --green-2: #b7d8c8;
+        --clay: #e0895a;
+        --ok: #8fd4a8;
+        --ok-bg: #1c3a2a;
+        --warn: #e8c37a;
+        --warn-bg: #3a2e16;
+        --chip: #262e29;
+        --shadow: 0 1px 2px rgba(0,0,0,.3);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Pretendard", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      min-height: 100dvh;
+    }
+    header.appbar {
+      position: sticky; top: 0; z-index: 20;
+      background: var(--green);
+      color: #fffdf8;
+      padding: calc(12px + var(--safe-t)) 20px 14px;
+    }
+    header.appbar h1 {
+      margin: 0; font-size: 1.15rem; font-weight: 700; letter-spacing: -.02em;
+    }
+    header.appbar p {
+      margin: 2px 0 0; font-size: .82rem; opacity: .85; font-weight: 500;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 16px calc(32px + var(--safe-b));
+    }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.02rem;
+    }
+    .notice {
+      border-left: 4px solid var(--green);
+    }
+    .notice p, .card p, .help p { margin: 0 0 .6em; font-size: .92rem; color: var(--muted); }
+    .notice p:last-child, .card p:last-child, .help p:last-child { margin-bottom: 0; }
+    .facts {
+      display: grid;
+      grid-template-columns: 6.2rem 1fr;
+      gap: 8px 10px;
+      font-size: .9rem;
+    }
+    .facts dt { color: var(--muted); font-weight: 600; }
+    .facts dd { margin: 0; }
+    .actions {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px;
+    }
+    a.btn, button.btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid var(--green);
+      background: var(--green);
+      color: #fffdf8;
+      text-decoration: none;
+      font-size: .9rem; font-weight: 650;
+      cursor: pointer;
+    }
+    a.btn.ghost, button.btn.ghost {
+      background: transparent;
+      color: var(--green);
+    }
+    .toolbar {
+      position: sticky; top: calc(62px + var(--safe-t)); z-index: 15;
+      background: var(--bg);
+      padding: 4px 0 8px;
+      margin: 0 -16px 8px;
+      padding-left: 16px; padding-right: 16px;
+    }
+    .scroller {
+      display: flex; gap: 6px; overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 4px 0;
+    }
+    .scroller::-webkit-scrollbar { display: none; }
+    .seg {
+      display: flex; gap: 4px;
+      background: var(--chip);
+      border-radius: 999px;
+      padding: 4px;
+      margin-top: 8px;
+      width: fit-content;
+      max-width: 100%;
+    }
+    button.pill, button.filter {
+      flex: 0 0 auto;
+      min-height: 40px;
+      padding: 0 12px;
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink);
+      font-size: .88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.pill[aria-pressed="true"], button.filter[aria-pressed="true"] {
+      background: var(--green);
+      color: #fffdf8;
+    }
+    .cal {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 2px;
+      margin-top: 4px;
+    }
+    .cal .dow {
+      text-align: center;
+      font-size: .72rem;
+      font-weight: 700;
+      color: var(--muted);
+      padding: 4px 0 6px;
+    }
+    .cal .dow.sun { color: var(--clay); }
+    .day {
+      min-height: 64px;
+      border-radius: 10px;
+      padding: 4px 4px 6px;
+      background: transparent;
+    }
+    .day.empty { visibility: hidden; }
+    .day .num {
+      display: block;
+      font-size: .78rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .day.sun .num { color: var(--clay); }
+    .day.has {
+      background: var(--ok-bg);
+    }
+    .mark {
+      display: block;
+      font-size: .62rem;
+      font-weight: 650;
+      line-height: 1.25;
+      color: var(--ok);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .caption {
+      font-size: .8rem;
+      color: var(--muted);
+      margin: 8px 0 12px;
+    }
+    .list { display: flex; flex-direction: column; gap: 8px; }
+    .ev {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 12px 12px 14px;
+      background: var(--paper);
+    }
+    .ev.confirmed { border-left: 4px solid var(--ok); }
+    .ev.expected { border-left: 4px solid var(--warn); }
+    .ev .meta {
+      display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+      margin-bottom: 4px;
+    }
+    .badge {
+      font-size: .72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .badge.ok { background: var(--ok-bg); color: var(--ok); }
+    .badge.warn { background: var(--warn-bg); color: var(--warn); }
+    .kind {
+      font-size: .75rem;
+      color: var(--muted);
+      font-weight: 650;
+    }
+    .ev h3 {
+      margin: 0 0 2px;
+      font-size: .95rem;
+      font-weight: 700;
+    }
+    .ev .sub {
+      font-size: .82rem;
+      color: var(--muted);
+    }
+    .links a {
+      display: block;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 650;
+      font-size: .95rem;
+    }
+    .links a:last-child { border-bottom: 0; padding-bottom: 0; }
+    .help ol {
+      margin: 8px 0 0;
+      padding-left: 1.2rem;
+      font-size: .9rem;
+      color: var(--muted);
+    }
+    .help li { margin: 0 0 6px; }
+    footer {
+      text-align: center;
+      font-size: .75rem;
+      color: var(--muted);
+      padding: 8px 8px 0;
+    }
+    .empty-month {
+      font-size: .9rem;
+      color: var(--muted);
+      padding: 8px 0 4px;
+    }
+  </style>
+</head>
+<body>
+  <header class="appbar">
+    <h1>2027 테니스대회 캘린더</h1>
+    <p>확정 일정과 예상 시기를 구분해 보여 줍니다</p>
+  </header>
+  <main>
+    <section class="card notice" aria-label="안내">
+      <p><strong>2026년 12월 1일 기준</strong>으로 KATO와 대한테니스협회(KTA)에 올라온 2027년 확정 일정은 서귀포 칠십리 대회 하나입니다. 접수는 2026년 12월 16일(수)에 시작됩니다.</p>
+      <p>달력에는 확정된 날짜만 표시합니다. 목록의 예상 일정은 2026년과 비슷한 시기에 열릴 수 있다는 참고용이며, 날짜는 아직 정해지지 않았습니다.</p>
+    </section>
+
+    <section class="card" id="confirmed">
+      <h2>확정 일정</h2>
+      <dl class="facts">
+        <dt>대회</dt><dd>2027 서귀포 칠십리 전국동호인테니스대회</dd>
+        <dt>장소</dt><dd>서귀포테니스장 및 보조경기장</dd>
+        <dt>주최</dt><dd>서귀포시테니스협회</dd>
+        <dt>주관</dt><dd>서귀포시테니스협회, KATO</dd>
+        <dt>경기</dt><dd>2027.01.20–01.24, 부서별 09:00 시작. 개나리부 1/20(수), 국화부·베테랑부 1/21(목), 혼합복식부 1/22(금), 마스터스부 1/23(토), 챌린저부 1/24(일)</dd>
+        <dt>접수 개시</dt><dd>2026.12.16(수) 여자부 12:00, 남자부 13:00, 혼합복식부 14:00</dd>
+        <dt>환불 마감</dt><dd>2027.01.11(월) 15:00. 이후 취소·환불 불가</dd>
+        <dt>참가비</dt><dd>개인복식 팀당 64,000원</dd>
+        <dt>시드 기준</dt><dd>2025.12.01–2026.11.30</dd>
+        <dt>회차</dt><dd>출처에 따라 23회 또는 24회로 표기됩니다</dd>
+      </dl>
+      <div class="actions">
+        <a class="btn" href="https://kato.kr/openGame/0337" rel="noopener" target="_blank">대회 요강 보기</a>
+        <button type="button" class="btn ghost" id="dl-ics">확정 일정 캘린더 파일</button>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="scroller" role="tablist" aria-label="월 선택" id="months"></div>
+      <div class="seg" role="group" aria-label="대회 구분 필터" id="filters">
+        <button type="button" class="filter" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" class="filter" data-filter="amateur" aria-pressed="false">동호인</button>
+        <button type="button" class="filter" data-filter="pro" aria-pressed="false">전문</button>
+      </div>
+    </div>
+
+    <section class="card" aria-labelledby="month-heading">
+      <h2 id="month-heading">1월 달력</h2>
+      <p class="caption">달력 칸에는 확정된 날짜만 올립니다. 예상 일정은 아래에만 나옵니다.</p>
+      <div class="cal" id="cal" aria-label="2027년 월별 달력"></div>
+      <div id="list-wrap">
+        <h2 style="margin:16px 0 8px;font-size:1.02rem">이 달의 일정</h2>
+        <div class="list" id="list"></div>
+      </div>
+    </section>
+
+    <section class="card help" id="homescreen">
+      <h2>홈 화면에 추가하기</h2>
+      <p>스마트폰 홈 화면에 두면 앱처럼 바로 열 수 있습니다. 일정 데이터는 이 파일 안에 들어 있어, 한 번 열거나 저장해 두면 인터넷이 없어도 볼 수 있습니다.</p>
+      <p><strong>아이폰 (Safari)</strong></p>
+      <ol>
+        <li>아래 주소창 또는 화면 아래의 공유 버튼을 누릅니다.</li>
+        <li>‘홈 화면에 추가’를 고른 뒤 추가를 누릅니다.</li>
+      </ol>
+      <p><strong>안드로이드 (Chrome)</strong></p>
+      <ol>
+        <li>오른쪽 위 메뉴(점 세 개)를 엽니다.</li>
+        <li>‘홈 화면에 추가’ 또는 ‘앱 설치’를 고릅니다.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>대회 요강·출처</h2>
+      <div class="links">
+        <a href="https://kato.kr/openGame/0337" rel="noopener" target="_blank">KATO 서귀포 칠십리 대회 요강</a>
+        <a href="https://kato.kr/openList/2027" rel="noopener" target="_blank">KATO 2027년 대회 일정</a>
+        <a href="https://www.kortennis.or.kr/cmpt/92/cmptList.do" rel="noopener" target="_blank">대한테니스협회 국내대회 목록</a>
+      </div>
+      <p style="margin-top:12px">전문 대회 예상 시기는 2026년 KTA 국내대회 목록을 기준으로 했습니다. 2027년 KTA 일정은 아직 게시되지 않았습니다. 전국체전·전국소년체전의 2027년 개최지는 미정입니다.</p>
+    </section>
+
+    <footer>
+      <p>확인일 2026년 12월 1일 (Asia/Seoul). 예상 일정의 날짜는 지어 내지 않았습니다.</p>
+    </footer>
+  </main>
+  <script>
+    const EVENTS = [
+  {
+    "month": "01",
+    "kind": "admin",
+    "when": "1월 11일(월) 15:00",
+    "name": "서귀포 칠십리 환불 마감",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-11",
+    "chip": "환불 마감"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 20일(수) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 개나리부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-20",
+    "chip": "개나리부"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 21일(목) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 국화부·베테랑부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-21",
+    "chip": "국화부·베테랑부"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 22일(금) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 혼합복식부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-22",
+    "chip": "혼합복식부"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 23일(토) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 마스터스부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-23",
+    "chip": "마스터스부"
+  },
+  {
+    "month": "01",
+    "kind": "amateur",
+    "when": "1월 24일(일) 09:00",
+    "name": "서귀포 칠십리 전국동호인테니스대회 챌린저부",
+    "place": "서귀포테니스장",
+    "status": "confirmed",
+    "date": "2027-01-24",
+    "chip": "챌린저부"
+  },
+  {
+    "month": "01",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "비트로 16 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "01",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "헤드 18 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "02",
+    "kind": "amateur",
+    "when": "대략 넷째 주~3월 초 무렵",
+    "name": "인천시테니스협회장배 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "02",
+    "kind": "amateur",
+    "when": "대략 넷째 주~3월 초 무렵",
+    "name": "대전명봉클럽배 전국동호인테니스대회",
+    "place": "대전",
+    "status": "expected"
+  },
+  {
+    "month": "02",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "김천 KMHTF 오픈 춘계 주니어",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "02",
+    "kind": "pro",
+    "when": "대략 2월 말~3월 초 무렵",
+    "name": "오동도배 여수오픈",
+    "place": "여수",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 첫째 주~셋째 주 무렵",
+    "name": "Kim's 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "인천 ITF 주니어대회 기념 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "천안시장배 생활체육 전국동호인테니스대회",
+    "place": "천안",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "수원홍재배 전국어머니테니스대회",
+    "place": "수원",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 넷째 주 말 무렵",
+    "name": "포카리스웨트 상주오픈 테니스 챔피언십",
+    "place": "상주",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "amateur",
+    "when": "대략 3월 넷째 주~4월 첫째 주 무렵",
+    "name": "부여굿뜨래배 전국동호인테니스대회",
+    "place": "부여",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "pro",
+    "when": "대략 3월 초까지 (이어서)",
+    "name": "오동도배 여수오픈",
+    "place": "여수",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "전국종별테니스대회 U14–U18",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "전국종별테니스대회 U10·U12",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "03",
+    "kind": "pro",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "순천오픈",
+    "place": "순천",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 4월 첫째 주까지 (이어서)",
+    "name": "부여굿뜨래배 전국동호인테니스대회",
+    "place": "부여",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "KATO 나사라배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "창원특례시 군항제기념 전국동호인테니스대회",
+    "place": "창원",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "음성군수배 전국동호인테니스대회",
+    "place": "음성",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "아산 이충무공배 전국동호인테니스대회",
+    "place": "아산",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "예산 윤봉길배 전국동호인테니스대회",
+    "place": "예산",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "amateur",
+    "when": "대략 4월 말부터 시작 (2026년에는 6월 초까지 이어진 장기 대회)",
+    "name": "KATO 이카고 KRC 오픈 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "전국주니어선수권",
+    "place": "순창",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "실업연맹전 1차 겸 종별",
+    "place": "함양",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "춘계대학연맹전",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "회장배 전국여자",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "04",
+    "kind": "pro",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "테크니화이버 주니어선수권",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 5월 초부터 시작 (2026년에는 7월 중순까지 이어진 장기 대회)",
+    "name": "임사단배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "보령머드배 전국동호인테니스대회",
+    "place": "보령",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "이천 도자기배 전국동호인테니스대회",
+    "place": "이천",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "춘천시 협회장배 전국테니스대회",
+    "place": "춘천",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "남동오픈 전국동호인테니스대회",
+    "place": "인천 남동",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "대략 5월 말~6월 초 무렵",
+    "name": "홍천 무궁화배 전국동호인테니스대회",
+    "place": "홍천",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "KATO 이카고 KRC 오픈 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "전국학생선수권 (중고등)",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "한국초등연맹 회장기",
+    "place": "순창",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "전국학생선수권 (대학)",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 넷째 주 무렵",
+    "name": "전국소년체육대회",
+    "place": "개최지 미정",
+    "status": "expected"
+  },
+  {
+    "month": "05",
+    "kind": "pro",
+    "when": "대략 넷째 주~월말 무렵",
+    "name": "실업연맹전 2차",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "한산모시배 KATO 전국동호인테니스대회",
+    "place": "서천",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "성남 철쭉배 전국동호인테니스대회",
+    "place": "성남",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "논산시 육군병장배 전국동호인테니스대회",
+    "place": "논산",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "문경시장배 전국동호인테니스대회",
+    "place": "문경",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 6월 초까지 (이어서)",
+    "name": "홍천 무궁화배 전국동호인테니스대회",
+    "place": "홍천",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "대략 6월 초까지 (이어서)",
+    "name": "KATO 이카고 KRC 오픈 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "임사단배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "안성오픈",
+    "place": "안성",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "대한테니스협회장배 U10·U12",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "06",
+    "kind": "pro",
+    "when": "대략 넷째 주~7월 초 무렵",
+    "name": "대한테니스협회장배 U14–U18",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "안성시협회장배 전국동호인테니스대회",
+    "place": "안성",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "amateur",
+    "when": "대략 셋째 주~8월 초 무렵",
+    "name": "헥사컵 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "amateur",
+    "when": "대략 7월 중순까지 (이어서)",
+    "name": "임사단배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "협회장배 일반부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "협회장배 대학부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "무궁화컵 전국여자",
+    "place": "춘천",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 7월 초까지 (이어서)",
+    "name": "대한테니스협회장배 U14–U18",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 둘째 주 무렵",
+    "name": "학생선수권 U10·U12",
+    "place": "순창",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "하계대학연맹전",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "회장기 주니어",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "교보생명컵 꿈나무",
+    "place": "순창",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 넷째 주 무렵",
+    "name": "문체부장관기 주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "07",
+    "kind": "pro",
+    "when": "대략 월말~8월 초 무렵",
+    "name": "대통령기 중고등부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "낫소 KATO 회장배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "서천 맥문동배 전국동호인테니스대회",
+    "place": "서천",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "청양고추 구기자배 전국동호인테니스대회",
+    "place": "청양",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "안성시 LTC배 전국동호인테니스대회",
+    "place": "안성",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "성남배 전국동호인테니스대회",
+    "place": "성남",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "amateur",
+    "when": "대략 8월 초까지 (이어서)",
+    "name": "헥사컵 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "대통령기 초등부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "pro",
+    "when": "대략 8월 초까지 (이어서)",
+    "name": "대통령기 중고등부",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "소강배 주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "08",
+    "kind": "pro",
+    "when": "대략 넷째 주 무렵",
+    "name": "추계대학연맹전",
+    "place": "상주",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "광주시 테니스협회장배 여성 동호인 전국테니스대회",
+    "place": "광주",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "안성시장배 전국동호인테니스대회",
+    "place": "안성",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "천안 유성 태조배 전국동호인테니스대회",
+    "place": "천안",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "마산 365병원배 전국동호인테니스대회",
+    "place": "창원 마산",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 셋째 주부터 시작 (2026년에는 10월 초까지 이어진 장기 대회)",
+    "name": "위닝컵 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "공주 무령왕배 전국동호인테니스대회",
+    "place": "공주",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "배준영배 주니어여자",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "pro",
+    "when": "대략 둘째 주 무렵",
+    "name": "학생선수권 U10·U12",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "장호 홍종문배",
+    "place": "서울",
+    "status": "expected"
+  },
+  {
+    "month": "09",
+    "kind": "pro",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "실업연맹전 3차",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "원주시장배 전국동호인테니스대회",
+    "place": "원주",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "충남한마음배 전국동호인테니스대회",
+    "place": "충남",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "서천군수배 전국동호인테니스대회",
+    "place": "서천",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 둘째 주 무렵",
+    "name": "임실N치즈배 전국동호인테니스대회",
+    "place": "임실",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "서산시장배 서산6쪽마늘 전국동호인테니스대회",
+    "place": "서산",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "임금님표 이천쌀배 전국동호인테니스대회",
+    "place": "이천",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 넷째 주부터 시작 (2026년에는 12월 초까지 이어진 장기 대회)",
+    "name": "청주시협회장배 전국동호인테니스대회",
+    "place": "청주",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 10월 말부터 시작 (2026년에는 11월 말까지 이어진 장기 대회)",
+    "name": "수원화성배 전국동호인테니스대회",
+    "place": "수원",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 10월 말부터 시작 (2026년에는 11월 말까지 이어진 장기 대회)",
+    "name": "군산새만금배 전국동호인테니스대회",
+    "place": "군산",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 10월 말부터 시작 (2026년에는 11월 셋째 주까지)",
+    "name": "ITF W100 인천오픈 기념 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "amateur",
+    "when": "대략 10월 초까지 (이어서)",
+    "name": "위닝컵 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "pro",
+    "when": "대략 첫째 주~둘째 주 무렵",
+    "name": "구미오픈",
+    "place": "구미",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "초등연맹 회장배",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "pro",
+    "when": "대략 셋째 주 무렵",
+    "name": "전국체육대회",
+    "place": "개최지 미정",
+    "status": "expected"
+  },
+  {
+    "month": "10",
+    "kind": "pro",
+    "when": "대략 10월 말~11월 초 무렵",
+    "name": "한국테니스선수권",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "김포금쌀배 전국동호인테니스대회",
+    "place": "김포",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "영동 감고을 전국동호인테니스대회",
+    "place": "영동",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 첫째 주부터 시작 (2026년에는 12월 둘째 주까지 이어진 장기 대회)",
+    "name": "세울배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 첫째 주~셋째 주 무렵",
+    "name": "홍성명품한우배 전국동호인테니스대회",
+    "place": "홍성",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 둘째 주~넷째 주 무렵",
+    "name": "창원특례시 가고파 국화축제기념 전국동호인테니스대회",
+    "place": "창원",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 둘째 주부터 시작 (2026년에는 12월 둘째 주까지 이어진 장기 대회)",
+    "name": "문경 에이스배 전국동호인테니스대회",
+    "place": "문경",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 셋째 주~월말 무렵",
+    "name": "수원시테니스협회장배 전국동호인테니스대회",
+    "place": "수원",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 셋째 주 무렵",
+    "name": "ATF 인천 국제주니어 기념 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "충주사과배 전국동호인테니스대회",
+    "place": "충주",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "안동 하회탈배 전국동호인테니스대회",
+    "place": "안동",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 넷째 주 무렵",
+    "name": "생거진천군수배 전국동호인테니스대회",
+    "place": "진천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "대략 11월 말부터 시작 (2026년에는 12월 둘째 주까지 이어진 장기 대회)",
+    "name": "대전 백목련 단미배 전국동호인테니스대회",
+    "place": "대전",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "청주시협회장배 전국동호인테니스대회",
+    "place": "청주",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "수원화성배 전국동호인테니스대회",
+    "place": "수원",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "군산새만금배 전국동호인테니스대회",
+    "place": "군산",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "amateur",
+    "when": "장기 대회 진행 중일 수 있음 (이어서)",
+    "name": "ITF W100 인천오픈 기념 전국동호인테니스대회",
+    "place": "인천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "pro",
+    "when": "대략 11월 초까지 (이어서)",
+    "name": "한국테니스선수권",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "pro",
+    "when": "대략 둘째 주 무렵",
+    "name": "KMHTF 추계 주니어",
+    "place": "김천",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "pro",
+    "when": "대략 둘째 주~셋째 주 무렵",
+    "name": "비트로 한국실업마스터즈",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "11",
+    "kind": "pro",
+    "when": "대략 넷째 주 무렵",
+    "name": "한국대학선수권",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 첫째 주 무렵",
+    "name": "구미 금오산배 전국동호인테니스대회",
+    "place": "구미",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 12월 초까지 (이어서)",
+    "name": "청주시협회장배 전국동호인테니스대회",
+    "place": "청주",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 12월 둘째 주까지 (이어서)",
+    "name": "세울배 전국동호인테니스대회",
+    "place": "—",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 12월 둘째 주까지 (이어서)",
+    "name": "문경 에이스배 전국동호인테니스대회",
+    "place": "문경",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "amateur",
+    "when": "대략 12월 둘째 주까지 (이어서)",
+    "name": "대전 백목련 단미배 전국동호인테니스대회",
+    "place": "대전",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "pro",
+    "when": "대략 첫째 주 무렵",
+    "name": "KMHTF 14 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "pro",
+    "when": "대략 둘째 주 무렵",
+    "name": "KMHTF 16 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  },
+  {
+    "month": "12",
+    "kind": "pro",
+    "when": "대략 셋째 주~넷째 주 무렵",
+    "name": "헤드 18 실내주니어",
+    "place": "양구",
+    "status": "expected"
+  }
+];
+    const ICS_B64 = "QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL0dyb2sgQm90Ly9UZW5uaXMgMjAyNy8vS08NCkNBTFNDQUxFOkdSRUdPUklBTg0KTUVUSE9EOlBVQkxJU0gNClgtV1ItQ0FMTkFNRToyMDI3IO2FjOuLiOyKpOuMgO2ajCAo7ZmV7KCVKQ0KWC1XUi1DQUxERVNDOuuCoOynnOqwgCDtmZXsoJXrkJwgMjAyN+uFhCDthYzri4jsiqTrjIDtmozrp4wg64u07JWY7Iq164uI64ukDQogLiDsi5zqsITrjIDripQgQXNpYS9TZW91bOyeheuLiOuLpC4NClgtV1ItVElNRVpPTkU6QXNpYS9TZW91bA0KQkVHSU46VlRJTUVaT05FDQpUWklEOkFzaWEvU2VvdWwNClgtTElDLUxPQ0FUSU9OOkFzaWEvU2VvdWwNCkJFR0lOOlNUQU5EQVJEDQpUWk9GRlNFVEZST006KzA5MDANClRaT0ZGU0VUVE86KzA5MDANClRaTkFNRTpLU1QNCkRUU1RBUlQ6MTk3MDAxMDFUMDAwMDAwDQpFTkQ6U1RBTkRBUkQNCkVORDpWVElNRVpPTkUNCkJFR0lOOlZFVkVOVA0KVUlEOnRlbm5pcy0yMDI3LXNlb2d3aXBvLWVudHJ5QGthdG8ua3INCkRUU1RBTVA6MjAyNjEyMDFUMDkxNDIwWg0KRFRTVEFSVDtWQUxVRT1EQVRFOjIwMjYxMjE2DQpEVEVORDtWQUxVRT1EQVRFOjIwMjYxMjE3DQpTVU1NQVJZOjIwMjcg7ISc6reA7Y+sIOy5oOyLreumrCDsoITqta3rj5ntmLjsnbjthYzri4jsiqTrjIDtmowg7KCR7IiYIOqwnA0KIOyLnA0KREVTQ1JJUFRJT0467KCR7IiYIOqwnOyLnOydvCgyMDI2LTEyLTE2IOyImClcbuyXrOyekOu2gCAxMjowMFwsIOuCqOyekOu2gCAxDQogMzowMFwsIO2YvO2VqeuzteyLneu2gCAxNDowMFxu7KCR7IiY64qUIEtBVE8g7ZmI7Y6Y7J207KeAKHd3dy5rYXRvLmtyKeyXkA0KIOyEnCDsp4TtlonrkKnri4jri6QuXG7tmZjrtogg66eI6rCQOiAyMDI3LTAxLTExKOyblCkgMTU6MDBcLCDsnbTtm4Qg7Leo7IaMDQogwrftmZjrtogg67aI6rCAXG7ssLjqsIDruYQ6IOqwnOyduOuzteyLnSDtjIDri7kgNjRcLDAwMOybkFxuMjAyNyDshJzqt4Dtj6wNCiAg7Lmg7Iut66asIOyghOq1reuPme2YuOyduO2FjOuLiOyKpOuMgO2ajFxu7J6l7IaMOiDshJzqt4Dtj6zthYzri4jsiqTsnqUgDQog67CPIOuztOyhsOqyveq4sOyepVxu7KO87LWcOiDshJzqt4Dtj6zsi5zthYzri4jsiqTtmJHtmoxcbuyjvOq0gDog7ISc6reADQog7Y+s7Iuc7YWM64uI7Iqk7ZiR7ZqMXCwgKOyCrCntlZzqta3thYzri4jsiqTrsJzsoITtmJHsnZjtmowoS0FUTylcbuy2nOyymDoNCiAgaHR0cHM6Ly9rYXRvLmtyL29wZW5HYW1lLzAzMzdcbuywuOqzoDog64yA7ZqMIO2ajOywqOqwgCDstpzsspjsl5Ag65Sw6528IA0KIDIz7ZqMIOuYkOuKlCAyNO2ajOuhnCDtkZzquLDrkKnri4jri6QuDQpMT0NBVElPTjrshJzqt4Dtj6zthYzri4jsiqTsnqUg67CPIOuztOyhsOqyveq4sOyepQ0KVVJMOmh0dHBzOi8va2F0by5rci9vcGVuR2FtZS8wMzM3DQpTVEFUVVM6Q09ORklSTUVEDQpUUkFOU1A6T1BBUVVFDQpDQVRFR09SSUVTOu2FjOuLiOyKpCztmZXsoJUNCkVORDpWRVZFTlQNCkJFR0lOOlZFVkVOVA0KVUlEOnRlbm5pcy0yMDI3LXNlb2d3aXBvLXJlZnVuZEBrYXRvLmtyDQpEVFNUQU1QOjIwMjYxMjAxVDA5MTQyMFoNCkRUU1RBUlQ7VkFMVUU9REFURToyMDI3MDExMQ0KRFRFTkQ7VkFMVUU9REFURToyMDI3MDExMg0KU1VNTUFSWToyMDI3IOyEnOq3gO2PrCDsuaDsi63rpqwg7KCE6rWt64+Z7Zi47J247YWM64uI7Iqk64yA7ZqMIO2ZmOu2iCDrp4gNCiDqsJANCkRFU0NSSVBUSU9OOuy3qOyGjCDrsI8g7ZmY67aIIOuniOqwkDogMjAyNy0wMS0xMSjsm5QpIDE1OjAwXG7rp4jqsJAg7J207ZuEIA0KIOy3qOyGjMK37ZmY67aIIOu2iOqwgFxuMjAyNyDshJzqt4Dtj6wg7Lmg7Iut66asIOyghOq1reuPme2YuOyduO2FjOuLiOyKpA0KIOuMgO2ajFxu7J6l7IaMOiDshJzqt4Dtj6zthYzri4jsiqTsnqUg67CPIOuztOyhsOqyveq4sOyepVxu7KO87LWcOiDshJzqt4ANCiDtj6zsi5zthYzri4jsiqTtmJHtmoxcbuyjvOq0gDog7ISc6reA7Y+s7Iuc7YWM64uI7Iqk7ZiR7ZqMXCwgKOyCrCntlZzqta0NCiDthYzri4jsiqTrsJzsoITtmJHsnZjtmowoS0FUTylcbuy2nOyymDogaHR0cHM6Ly9rYXRvLmtyL29wZW5HYW1lLzAzMzdcbuywuA0KIOqzoDog64yA7ZqMIO2ajOywqOqwgCDstpzsspjsl5Ag65Sw6528IDIz7ZqMIOuYkOuKlCAyNO2ajOuhnCDtkZzquLDrkKnri4gNCiDri6QuDQpMT0NBVElPTjrshJzqt4Dtj6zthYzri4jsiqTsnqUg67CPIOuztOyhsOqyveq4sOyepQ0KVVJMOmh0dHBzOi8va2F0by5rci9vcGVuR2FtZS8wMzM3DQpTVEFUVVM6Q09ORklSTUVEDQpUUkFOU1A6T1BBUVVFDQpDQVRFR09SSUVTOu2FjOuLiOyKpCztmZXsoJUNCkVORDpWRVZFTlQNCkJFR0lOOlZFVkVOVA0KVUlEOnRlbm5pcy0yMDI3LXNlb2d3aXBvLWdhZW5hcmlAa2F0by5rcg0KRFRTVEFNUDoyMDI2MTIwMVQwOTE0MjBaDQpEVFNUQVJUO1ZBTFVFPURBVEU6MjAyNzAxMjANCkRURU5EO1ZBTFVFPURBVEU6MjAyNzAxMjENClNVTU1BUlk6MjAyNyDshJzqt4Dtj6wg7Lmg7Iut66asIOyghOq1reuPme2YuOyduO2FjOuLiOyKpOuMgO2ajCAo6rCc64KY66asDQog67aAKQ0KREVTQ1JJUFRJT0466rCc64KY66as67aAIMK3IDIwMjctMDEtMjAo7IiYKSAwOTowMCDsi5zsnpFcbuywuOqwgOu5hDog6rCc7J24DQog67O17IudIO2MgOuLuSA2NFwsMDAw7JuQXG4yMDI3IOyEnOq3gO2PrCDsuaDsi63rpqwg7KCE6rWt64+Z7Zi47J247YWM64uIDQog7Iqk64yA7ZqMXG7snqXshow6IOyEnOq3gO2PrO2FjOuLiOyKpOyepSDrsI8g67O07KGw6rK96riw7J6lXG7so7zstZw6IOyEnA0KIOq3gO2PrOyLnO2FjOuLiOyKpO2Yke2ajFxu7KO86rSAOiDshJzqt4Dtj6zsi5zthYzri4jsiqTtmJHtmoxcLCAo7IKsKe2VnA0KIOq1re2FjOuLiOyKpOuwnOyghO2YkeydmO2ajChLQVRPKVxu7Lac7LKYOiBodHRwczovL2thdG8ua3Ivb3BlbkdhbWUvMDMzN1xuDQog7LC46rOgOiDrjIDtmowg7ZqM7LCo6rCAIOy2nOyymOyXkCDrlLDrnbwgMjPtmowg65iQ64qUIDI07ZqM66GcIO2RnOq4sOuQqQ0KIOuLiOuLpC4NCkxPQ0FUSU9OOuyEnOq3gO2PrO2FjOuLiOyKpOyepSDrsI8g67O07KGw6rK96riw7J6lDQpVUkw6aHR0cHM6Ly9rYXRvLmtyL29wZW5HYW1lLzAzMzcNClNUQVRVUzpDT05GSVJNRUQNClRSQU5TUDpPUEFRVUUNCkNBVEVHT1JJRVM67YWM64uI7IqkLO2ZleyglQ0KRU5EOlZFVkVOVA0KQkVHSU46VkVWRU5UDQpVSUQ6dGVubmlzLTIwMjctc2VvZ3dpcG8tZ3VraHdhLXZldGVyYW5Aa2F0by5rcg0KRFRTVEFNUDoyMDI2MTIwMVQwOTE0MjBaDQpEVFNUQVJUO1ZBTFVFPURBVEU6MjAyNzAxMjENCkRURU5EO1ZBTFVFPURBVEU6MjAyNzAxMjINClNVTU1BUlk6MjAyNyDshJzqt4Dtj6wg7Lmg7Iut66asIOyghOq1reuPme2YuOyduO2FjOuLiOyKpOuMgO2ajCAo6rWt7ZmU67aADQogwrfrsqDthYzrnpHrtoApDQpERVNDUklQVElPTjrqta3tmZTrtoDCt+uyoO2FjOuekeu2gCDCtyAyMDI3LTAxLTIxKOuqqSkgMDk6MDAg7Iuc7J6RXG7ssLjqsIANCiDruYQ6IOqwnOyduOuzteyLnSDtjIDri7kgNjRcLDAwMOybkFxuMjAyNyDshJzqt4Dtj6wg7Lmg7Iut66asIOyghOq1reuPme2YuA0KIOyduO2FjOuLiOyKpOuMgO2ajFxu7J6l7IaMOiDshJzqt4Dtj6zthYzri4jsiqTsnqUg67CPIOuztOyhsOqyveq4sOyepVxu7KO8DQog7LWcOiDshJzqt4Dtj6zsi5zthYzri4jsiqTtmJHtmoxcbuyjvOq0gDog7ISc6reA7Y+s7Iuc7YWM64uI7Iqk7ZiR7ZqMXCwgKA0KIOyCrCntlZzqta3thYzri4jsiqTrsJzsoITtmJHsnZjtmowoS0FUTylcbuy2nOyymDogaHR0cHM6Ly9rYXRvLmtyL29wZW5HYW1lDQogLzAzMzdcbuywuOqzoDog64yA7ZqMIO2ajOywqOqwgCDstpzsspjsl5Ag65Sw6528IDIz7ZqMIOuYkOuKlCAyNO2ajOuhnCDtkZwNCiDquLDrkKnri4jri6QuDQpMT0NBVElPTjrshJzqt4Dtj6zthYzri4jsiqTsnqUg67CPIOuztOyhsOqyveq4sOyepQ0KVVJMOmh0dHBzOi8va2F0by5rci9vcGVuR2FtZS8wMzM3DQpTVEFUVVM6Q09ORklSTUVEDQpUUkFOU1A6T1BBUVVFDQpDQVRFR09SSUVTOu2FjOuLiOyKpCztmZXsoJUNCkVORDpWRVZFTlQNCkJFR0lOOlZFVkVOVA0KVUlEOnRlbm5pcy0yMDI3LXNlb2d3aXBvLW1peGVkQGthdG8ua3INCkRUU1RBTVA6MjAyNjEyMDFUMDkxNDIwWg0KRFRTVEFSVDtWQUxVRT1EQVRFOjIwMjcwMTIyDQpEVEVORDtWQUxVRT1EQVRFOjIwMjcwMTIzDQpTVU1NQVJZOjIwMjcg7ISc6reA7Y+sIOy5oOyLreumrCDsoITqta3rj5ntmLjsnbjthYzri4jsiqTrjIDtmowgKO2YvO2VqeuztQ0KIOyLneu2gCkNCkRFU0NSSVBUSU9OOu2YvO2VqeuzteyLneu2gCDCtyAyMDI3LTAxLTIyKOq4iCkgMDk6MDAg7Iuc7J6RXG7ssLjqsIDruYQ6IOqwnA0KIOyduOuzteyLnSDtjIDri7kgNjRcLDAwMOybkFxuMjAyNyDshJzqt4Dtj6wg7Lmg7Iut66asIOyghOq1reuPme2YuOyduO2FjA0KIOuLiOyKpOuMgO2ajFxu7J6l7IaMOiDshJzqt4Dtj6zthYzri4jsiqTsnqUg67CPIOuztOyhsOqyveq4sOyepVxu7KO87LWcOiANCiDshJzqt4Dtj6zsi5zthYzri4jsiqTtmJHtmoxcbuyjvOq0gDog7ISc6reA7Y+s7Iuc7YWM64uI7Iqk7ZiR7ZqMXCwgKOyCrCkNCiDtlZzqta3thYzri4jsiqTrsJzsoITtmJHsnZjtmowoS0FUTylcbuy2nOyymDogaHR0cHM6Ly9rYXRvLmtyL29wZW5HYW1lLzAzMw0KIDdcbuywuOqzoDog64yA7ZqMIO2ajOywqOqwgCDstpzsspjsl5Ag65Sw6528IDIz7ZqMIOuYkOuKlCAyNO2ajOuhnCDtkZzquLANCiDrkKnri4jri6QuDQpMT0NBVElPTjrshJzqt4Dtj6zthYzri4jsiqTsnqUg67CPIOuztOyhsOqyveq4sOyepQ0KVVJMOmh0dHBzOi8va2F0by5rci9vcGVuR2FtZS8wMzM3DQpTVEFUVVM6Q09ORklSTUVEDQpUUkFOU1A6T1BBUVVFDQpDQVRFR09SSUVTOu2FjOuLiOyKpCztmZXsoJUNCkVORDpWRVZFTlQNCkJFR0lOOlZFVkVOVA0KVUlEOnRlbm5pcy0yMDI3LXNlb2d3aXBvLW1hc3RlcnNAa2F0by5rcg0KRFRTVEFNUDoyMDI2MTIwMVQwOTE0MjBaDQpEVFNUQVJUO1ZBTFVFPURBVEU6MjAyNzAxMjMNCkRURU5EO1ZBTFVFPURBVEU6MjAyNzAxMjQNClNVTU1BUlk6MjAyNyDshJzqt4Dtj6wg7Lmg7Iut66asIOyghOq1reuPme2YuOyduO2FjOuLiOyKpOuMgO2ajCAo66eI7Iqk7YSwDQog7Iqk67aAKQ0KREVTQ1JJUFRJT04666eI7Iqk7YSw7Iqk67aAIMK3IDIwMjctMDEtMjMo7YagKSAwOTowMCDsi5zsnpFcbuywuOqwgOu5hDog6rCcDQog7J2467O17IudIO2MgOuLuSA2NFwsMDAw7JuQXG4yMDI3IOyEnOq3gO2PrCDsuaDsi63rpqwg7KCE6rWt64+Z7Zi47J247YWMDQog64uI7Iqk64yA7ZqMXG7snqXshow6IOyEnOq3gO2PrO2FjOuLiOyKpOyepSDrsI8g67O07KGw6rK96riw7J6lXG7so7zstZw6IA0KIOyEnOq3gO2PrOyLnO2FjOuLiOyKpO2Yke2ajFxu7KO86rSAOiDshJzqt4Dtj6zsi5zthYzri4jsiqTtmJHtmoxcLCAo7IKsKQ0KIO2VnOq1re2FjOuLiOyKpOuwnOyghO2YkeydmO2ajChLQVRPKVxu7Lac7LKYOiBodHRwczovL2thdG8ua3Ivb3BlbkdhbWUvMDMzDQogN1xu7LC46rOgOiDrjIDtmowg7ZqM7LCo6rCAIOy2nOyymOyXkCDrlLDrnbwgMjPtmowg65iQ64qUIDI07ZqM66GcIO2RnOq4sA0KIOuQqeuLiOuLpC4NCkxPQ0FUSU9OOuyEnOq3gO2PrO2FjOuLiOyKpOyepSDrsI8g67O07KGw6rK96riw7J6lDQpVUkw6aHR0cHM6Ly9rYXRvLmtyL29wZW5HYW1lLzAzMzcNClNUQVRVUzpDT05GSVJNRUQNClRSQU5TUDpPUEFRVUUNCkNBVEVHT1JJRVM67YWM64uI7IqkLO2ZleyglQ0KRU5EOlZFVkVOVA0KQkVHSU46VkVWRU5UDQpVSUQ6dGVubmlzLTIwMjctc2VvZ3dpcG8tY2hhbGxlbmdlckBrYXRvLmtyDQpEVFNUQU1QOjIwMjYxMjAxVDA5MTQyMFoNCkRUU1RBUlQ7VkFMVUU9REFURToyMDI3MDEyNA0KRFRFTkQ7VkFMVUU9REFURToyMDI3MDEyNQ0KU1VNTUFSWToyMDI3IOyEnOq3gO2PrCDsuaDsi63rpqwg7KCE6rWt64+Z7Zi47J247YWM64uI7Iqk64yA7ZqMICjssYzrprDsoIANCiDrtoApDQpERVNDUklQVElPTjrssYzrprDsoIDrtoAgwrcgMjAyNy0wMS0yNCjsnbwpIDA5OjAwIOyLnOyekVxu7LC46rCA67mEOiDqsJzsnbgNCiDrs7Xsi50g7YyA64u5IDY0XCwwMDDsm5BcbjIwMjcg7ISc6reA7Y+sIOy5oOyLreumrCDsoITqta3rj5ntmLjsnbjthYzri4gNCiDsiqTrjIDtmoxcbuyepeyGjDog7ISc6reA7Y+s7YWM64uI7Iqk7J6lIOuwjyDrs7TsobDqsr3quLDsnqVcbuyjvOy1nDog7IScDQog6reA7Y+s7Iuc7YWM64uI7Iqk7ZiR7ZqMXG7so7zqtIA6IOyEnOq3gO2PrOyLnO2FjOuLiOyKpO2Yke2ajFwsICjsgqwp7ZWcDQog6rWt7YWM64uI7Iqk67Cc7KCE7ZiR7J2Y7ZqMKEtBVE8pXG7stpzsspg6IGh0dHBzOi8va2F0by5rci9vcGVuR2FtZS8wMzM3XG4NCiDssLjqs6A6IOuMgO2ajCDtmozssKjqsIAg7Lac7LKY7JeQIOuUsOudvCAyM+2ajCDrmJDripQgMjTtmozroZwg7ZGc6riw65CpDQog64uI64ukLg0KTE9DQVRJT0467ISc6reA7Y+s7YWM64uI7Iqk7J6lIOuwjyDrs7TsobDqsr3quLDsnqUNClVSTDpodHRwczovL2thdG8ua3Ivb3BlbkdhbWUvMDMzNw0KU1RBVFVTOkNPTkZJUk1FRA0KVFJBTlNQOk9QQVFVRQ0KQ0FURUdPUklFUzrthYzri4jsiqQs7ZmV7KCVDQpFTkQ6VkVWRU5UDQpFTkQ6VkNBTEVOREFSDQo=";
+    const ICON192 = "iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAGV0lEQVR42u3dy43jRhQFUAbhnZNwAIYzcD4TmCOZKAx47bUNGxDQ02hJFFWf9zmLu2xKJO+pKlIt6vj599/+Eemaw0EQAEQAEAFABAARAEQAEAFABAARAEQAEAFABAARAEQAEAFABAARAEQAEAFABAARAEQAEAFABIBu+enXX16KYwZAiZJH3KYAMLyY3//89n9mv+7tdaAAYGvpb0X8mFXv46vXhgGAqaX/qnTvlH/0398D4RwCMHykf6e8K7dlZgDgUvHPlmtGYWduEwQAnhZ/RlHPbm/29u/tLwCKf6moM8s/8zVAaA7gqxMfsfwrEHSHcHQvfvTyr0LQFcLRqfyjirq6/DNf95VjBUChUX/W6D+r/LNe/+pxAyDxqJ+1/KsRdJgNjo6jfralz66lUIfZ4Og26mcv/y4EVWeDo1r5n53IGYVbXf6Z7+nZNqshODqVf8bIuKv8s97bmeNXCcFRqfy7ChEVwEzwVRAcyp939N+93xUQHNnv9OxeDkQHMHvZl/0O0aH8uUf/CPufGcGRfdmzowDRyj/r/b5yTAFoUv6MACAoAuDKl9G7jP4RZoGMCI7s5Y9w0rvOAo++hwzA5vJ3HP0jDQhZEByZyz+rrACM2WYGBEfF8nce/aMtC6MjOIz+AHSeBY6s5Xfx+y3N7BgZwaH89Ub/iMcoKgIAAAAgW/lXLn+ylj/icYqI4FD+89v86+8/fohZID8CAJ5s83PpHwUAAKaXf+VJfaX8kSFEu1aKhKAMgN2jf2QIqwYMAAqN/iMAREEQ8Y5ZFATtAfxX0lnlj44AgAAAXin/6BN5K+hsABEQrPrtglf+PgKC9gBmLn8iIYh2HQDAoPJfPYmPRn8A1m1zN4KWAD6WclX5oyIAIEn5R55AAOJcB+xG0A7As/LPBrATQcTrAAAAAKAbgFHlz7b+dx0QDwEAGwBEmwUAWJydJw6AmBfCZ38KNj2AK6P/jPU/APEA7JgF2gLYdQHsQhgAAADoCWBk+TNfALsTFAdBKwCr/wMUAADCLH8iAfCv0QAAAEA/ABFOGACxAaz+POCIPvrPOGEAxAawchZoCWDnLVBPiQCgLQCPSQEAAAAAiAigS/lXHlMAgj61udPXIDN+GLbyThAAkwFkemo0AEmWP1kAZHtseiQAq5ZBAHzaXvXiA1AAwIqTX7n8PgwD4KVtVig8AABM3SYAAAAAAAAAAAAAAAAAAAAAAAAAAACZPggDwAdhAAAAQLd/hgPAP8MBAAAAXb8QA4AvxLT/SmTn8gMAAAAAAAAAAD4Ms/4HoOqjEQHwaMTWD8cFwMNxAQAAgK4/kAGAH8gAAAAAOv5InluhfiQPAAAAAKDvMsgF8GYAVw8OAPUB7OjiFgBXZgEXwrUvgHeM/gAAAMCOFx2JwIVw/kFkV/kBAACAzgC6LYOiHr+WAK4gcB1Qb/2/s/wANFoGRT12rQGMQgBAztlzd/kBaLQMinjcALiAwHVAjfV/hPID0GQZFPGYATAYAQB5Zs0o5S8FwDLI8ic1gFcQWAblXf5EKj8AAAAQ6c3sRABAv/KHBHAWgVkg1+gfsfwAAABAxDe1C8GMxzpGK/+O5U/U8ocGcAaBWSD+sYlc/rIAXAzHmR0BMAsY/QGYh8AsEHP0z1D+NACuIuh4MRxhQMhS/lQAHiEwC8QZDDKVPx2AewhWAoiMYPdxyFb+lAAiIDD61yh/agCfEXSfBXbu/+18AFAMwawf/VtZ/hn7XqX8qQF8tRzqOgvs2u/MxS8DYDaC6LPArtG/QvnLAPiIYOdyoMLof+b4VSl/KQBnEVRaCu3Yz0rlLwfghmD1LLADwY59rFb+kgA+3iGqimB1+bPf6WkH4OyIBcC58lfuSGkAZ0avbAhWlb/yqN8KwLORLNNSaNXSp0Px2wF4NKrN+DnP1eUfsR9dRv22AB6d6MgIZpe/Y/FbA7h34iMimFn+zsUHYACEs9ufWf4r71fxAXgKYXRJI2xT8QF4CcK7zym9UtjR5f+4L84tAEO+d/Bucb8q77t/f6/4ziEAy2aGVe/DSA9AKAxnv48wsvyfX985ASAcihHFnLFNASAEjkdxzAAQAUAEABEARAAQAUAEABEARAAQAUAEABEARAAQAUAEABEARAAQAUAEABEARAAQABwEAUAEABEARBrlX4l8sCOszxR5AAAAAElFTkSuQmCC";
+    const ICON512 = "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";
+    const MONTHS = [
+      ["01","1월"],["02","2월"],["03","3월"],["04","4월"],
+      ["05","5월"],["06","6월"],["07","7월"],["08","8월"],
+      ["09","9월"],["10","10월"],["11","11월"],["12","12월"]
+    ];
+    const DOW = ["일","월","화","수","목","금","토"];
+    let month = "01";
+    let filter = "all";
+
+    function kindLabel(kind) {
+      if (kind === "amateur") return "동호인";
+      if (kind === "pro") return "전문";
+      return "접수·마감";
+    }
+
+    function visibleEvents() {
+      return EVENTS.filter((ev) => {
+        if (ev.month !== month) return false;
+        if (filter === "all") return true;
+        if (filter === "amateur") return ev.kind === "amateur" || ev.kind === "admin";
+        return ev.kind === "pro";
+      });
+    }
+
+    function setupMonths() {
+      const root = document.getElementById("months");
+      root.innerHTML = "";
+      MONTHS.forEach(([id, label]) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "pill";
+        b.textContent = label;
+        b.setAttribute("role", "tab");
+        b.setAttribute("aria-pressed", id === month ? "true" : "false");
+        b.addEventListener("click", () => {
+          month = id;
+          render();
+          b.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+        });
+        root.appendChild(b);
+      });
+    }
+
+    document.getElementById("filters").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-filter]");
+      if (!btn) return;
+      filter = btn.getAttribute("data-filter");
+      render();
+    });
+
+    function renderCalendar(list) {
+      const cal = document.getElementById("cal");
+      cal.innerHTML = "";
+      DOW.forEach((d, i) => {
+        const el = document.createElement("div");
+        el.className = "dow" + (i === 0 ? " sun" : "");
+        el.textContent = d;
+        cal.appendChild(el);
+      });
+      const year = 2027;
+      const m = Number(month) - 1;
+      const first = new Date(year, m, 1);
+      const startDow = first.getDay();
+      const days = new Date(year, m + 1, 0).getDate();
+      const byDate = {};
+      list.forEach((ev) => {
+        if (ev.status === "confirmed" && ev.date) {
+          (byDate[ev.date] || (byDate[ev.date] = [])).push(ev);
+        }
+      });
+      for (let i = 0; i < startDow; i++) {
+        const cell = document.createElement("div");
+        cell.className = "day empty";
+        cal.appendChild(cell);
+      }
+      for (let d = 1; d <= days; d++) {
+        const cell = document.createElement("div");
+        const iso = "2027-" + month + "-" + String(d).padStart(2, "0");
+        const marks = byDate[iso] || [];
+        cell.className = "day" + (new Date(year, m, d).getDay() === 0 ? " sun" : "") + (marks.length ? " has" : "");
+        const num = document.createElement("span");
+        num.className = "num";
+        num.textContent = String(d);
+        cell.appendChild(num);
+        marks.slice(0, 3).forEach((ev) => {
+          const mk = document.createElement("span");
+          mk.className = "mark";
+          mk.textContent = ev.chip || ev.name;
+          cell.appendChild(mk);
+        });
+        cal.appendChild(cell);
+      }
+    }
+
+    function renderList(list) {
+      const root = document.getElementById("list");
+      root.innerHTML = "";
+      if (!list.length) {
+        const p = document.createElement("p");
+        p.className = "empty-month";
+        p.textContent = "이 조건에 해당하는 일정이 없습니다.";
+        root.appendChild(p);
+        return;
+      }
+      list.forEach((ev) => {
+        const art = document.createElement("article");
+        art.className = "ev " + ev.status;
+        const confirmed = ev.status === "confirmed";
+        art.innerHTML =
+          '<div class="meta">' +
+            '<span class="badge ' + (confirmed ? "ok" : "warn") + '">' +
+              (confirmed ? "확정" : "예상(미확정)") +
+            "</span>" +
+            '<span class="kind">' + kindLabel(ev.kind) + "</span>" +
+          "</div>" +
+          "<h3>" + ev.name + "</h3>" +
+          '<div class="sub">' + ev.when + (ev.place && ev.place !== "—" ? " · " + ev.place : "") + "</div>";
+        root.appendChild(art);
+      });
+    }
+
+    function render() {
+      document.getElementById("month-heading").textContent = Number(month) + "월 달력";
+      document.querySelectorAll("#months .pill").forEach((b, i) => {
+        b.setAttribute("aria-pressed", MONTHS[i][0] === month ? "true" : "false");
+      });
+      document.querySelectorAll("#filters .filter").forEach((b) => {
+        b.setAttribute("aria-pressed", b.getAttribute("data-filter") === filter ? "true" : "false");
+      });
+      const list = visibleEvents();
+      renderCalendar(list);
+      renderList(list);
+    }
+
+    document.getElementById("dl-ics").addEventListener("click", () => {
+      const bin = Uint8Array.from(atob(ICS_B64), (c) => c.charCodeAt(0));
+      const blob = new Blob([bin], { type: "text/calendar;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "tennis_2027.ics";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+
+    function installManifest() {
+      const manifest = {
+        name: "2027 테니스대회 캘린더",
+        short_name: "테니스 2027",
+        start_url: ".",
+        display: "standalone",
+        background_color: "#1B4D3E",
+        theme_color: "#1B4D3E",
+        lang: "ko",
+        icons: [
+          { src: "data:image/png;base64," + ICON192, sizes: "192x192", type: "image/png", purpose: "any" },
+          { src: "data:image/png;base64," + ICON512, sizes: "512x512", type: "image/png", purpose: "any" }
+        ]
+      };
+      const link = document.createElement("link");
+      link.rel = "manifest";
+      link.href = URL.createObjectURL(new Blob([JSON.stringify(manifest)], { type: "application/manifest+json" }));
+      document.head.appendChild(link);
+    }
+
+    function enableOffline() {
+      if (!("caches" in window)) return;
+      const CACHE = "tennis-2027-v1";
+      caches.open(CACHE).then((cache) => {
+        const html = new Blob([document.documentElement.outerHTML], { type: "text/html;charset=utf-8" });
+        cache.put(location.href, new Response(html, { headers: { "Content-Type": "text/html;charset=utf-8" } }));
+      }).catch(() => {});
+      if (!("serviceWorker" in navigator)) return;
+      const sw = [
+        "const CACHE='tennis-2027-v1';",
+        "self.addEventListener('install',(e)=>{self.skipWaiting();e.waitUntil((async()=>{try{const c=await caches.open(CACHE);const r=await fetch(self.registration.scope,{cache:'reload'});await c.put(self.registration.scope,r.clone());}catch(err){}})());});",
+        "self.addEventListener('activate',(e)=>e.waitUntil(self.clients.claim()));",
+        "self.addEventListener('fetch',(e)=>{e.respondWith((async()=>{try{return await fetch(e.request);}catch(err){const c=await caches.open(CACHE);const h=await c.match(e.request,{ignoreSearch:true});if(h)return h;const s=await c.match(self.registration.scope);if(s && e.request.mode==='navigate')return s;throw err;}})());});"
+      ].join("");
+      try {
+        const url = URL.createObjectURL(new Blob([sw], { type: "text/javascript" }));
+        navigator.serviceWorker.register(url).catch(() => {});
+      } catch (err) {}
+    }
+
+    installManifest();
+    setupMonths();
+    render();
+    enableOffline();
+  </script>
+</body>
+</html>
