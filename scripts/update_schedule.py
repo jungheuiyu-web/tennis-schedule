@@ -9,9 +9,10 @@ robots.txt is not a disallow file (it returns an HTML error page).
 Do not fetch member-only or personal data. 2026 snapshots stay in-repo
 and are not re-crawled daily.
 
-Icheon (이천시 관내) events live only in data/local_events.json. This
-script never reads or writes that file, and it will not copy regional
-events into data.json. National events are tagged scope=전국.
+Icheon (이천시 관내) events live only in data/local_events.json.
+Global/pro events live only in data/global_events.json. This script
+never reads or writes those files, and it will not copy regional or
+global events into data.json. National events are tagged scope=전국.
 """
 
 from __future__ import annotations
@@ -504,6 +505,14 @@ def is_regional(ev: dict) -> bool:
     return ev.get("scope") in ("지역", "이천")
 
 
+def is_global(ev: dict) -> bool:
+    return ev.get("scope") in ("글로벌", "글로벌·프로")
+
+
+def is_manual(ev: dict) -> bool:
+    return is_regional(ev) or is_global(ev)
+
+
 def mark_national(ev: dict) -> dict:
     ev["scope"] = "전국"
     ev["localArea"] = None
@@ -855,15 +864,18 @@ def main() -> int:
     data_path = root / "data.json"
     snap_path = root / "data" / "kato_2027_snapshot.json"
     data = load_json(data_path)
-    # Regional (이천) entries are stored in data/local_events.json only.
-    # Drop any that slipped into data.json so this scraper cannot overwrite them.
-    data["events"] = [e for e in data.get("events") or [] if not is_regional(e)]
+    # Regional (이천) and global/pro entries are stored in data/local_events.json
+    # and data/global_events.json only. Drop any that slipped into data.json
+    # so this scraper cannot overwrite them.
+    data["events"] = [e for e in data.get("events") or [] if not is_manual(e)]
     for e in data["events"]:
         mark_national(e)
     old_data = deepcopy(data)
     old_snap = load_json(snap_path)
     local_path = root / "data" / "local_events.json"
+    global_path = root / "data" / "global_events.json"
     print(f"Leaving {local_path.name} untouched (manual Icheon events).", flush=True)
+    print(f"Leaving {global_path.name} untouched (manual global/pro events).", flush=True)
 
     print("fetch", KATO_LIST_2027, flush=True)
     list_html = fetch(KATO_LIST_2027)
@@ -879,7 +891,7 @@ def main() -> int:
 
     update_from_kato(data, games)
     update_from_kta(data, kta_events)
-    data["events"] = [e for e in data.get("events") or [] if not is_regional(e)]
+    data["events"] = [e for e in data.get("events") or [] if not is_manual(e)]
     for e in data["events"]:
         mark_national(e)
 

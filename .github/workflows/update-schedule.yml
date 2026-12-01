@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # data/local_events.json is manual (이천 관내) and must not be committed here.
+          # data/local_events.json and data/global_events.json are manual and must not be committed here.
           git add data.json data/kato_2027_snapshot.json
           if git diff --staged --quiet; then
             echo "No schedule changes"

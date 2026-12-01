@@ -1,0 +1,439 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//코랜드슬램//Global 2027//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:코랜드슬램 (글로벌·프로)
+X-WR-CALDESC:2027 그랜드슬램·마스터스·파이널스 등 관전
+ 용 일정. 제목은 [글로벌]로 구분하며, 개막일 알림만 
+ 넣었습니다. 참가 접수 일정이 아닙니다. 시간대는 Asia/S
+ eoul입니다.
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+X-LIC-LOCATION:Asia/Seoul
+BEGIN:STANDARD
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tennis-2027-global-global-ao-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270201
+SUMMARY:[글로벌] 호주오픈 (그랜드슬램)
+DESCRIPTION:1월 10일(일)–31일(일). 오프닝 위크 1월 10–16일\
+ , 본선은 1월 17일(일) 시작\, 단식 결승 1월 30–31일\n멜
+ 버른 파크\, 오스트레일리아\n관전용 일정입니다. 참가 
+ 접수 일정은 아닙니다. 출처: Australian Open 공식 발표.\n
+ 코랜드슬램 글로벌·프
+ 로
+LOCATION:멜버른 파크\, 오스트레일리아
+URL:https://ausopen.com/articles/news/australian-open-2027-dates-announced
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 호주오픈 (그랜드슬램) (관
+ 전용)
+TRIGGER;VALUE=DATE-TIME:20270110T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-davis-q1-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:[글로벌] 데이비스컵 예선 1라운드
+DESCRIPTION:2월 5일(금)–7일(일)\n여러 도시 (개최지 추후 
+ 확정)\n관전용 일정입니다. 참가 접수 일정은 아닙니다. 
+ 2026년 11월 29일 추첨 결과. 대한테니스협회(대한민국)는 
+ 덴마크와 대진. 출처: Tennis Canada(공식 추첨 안내).\n코랜
+ 드슬램 글로벌·프
+ 로
+LOCATION:여러 도시 (개최지 추후 확정)
+URL:https://www.tenniscanada.com/news/pro-tennis/2026/team-canada-set-to-fa
+ ce-india-in-the-2027-davis-cup-qualifiers-1st-round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 데이비스컵 예선 1라운드 (
+ 관전용)
+TRIGGER;VALUE=DATE-TIME:20270205T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-indian-wells-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270315
+SUMMARY:[글로벌] BNP 파리바 오픈 (인디언웰스\, ATP/WTA 1000)
+DESCRIPTION:3월 3일(수)–14일(일)\n인디언웰스 테니스 가든\,
+  미국\n관전용 일정입니다. 참가 접수 일정은 아닙니다. 
+ 출처: WTA 공식 대회 페이지.\n코랜드슬램 글로벌·프
+ 로
+LOCATION:인디언웰스 테니스 가든\, 미국
+URL:https://www.wtatennis.com/tournaments/609/indian-wells/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] BNP 파리바 오픈 (인디언웰
+ 스\, ATP/WTA 1000) (관전용)
+TRIGGER;VALUE=DATE-TIME:20270303T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-miami-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270329
+SUMMARY:[글로벌] 마이애미 오픈 (ATP/WTA 1000)
+DESCRIPTION:3월 16일(화)–28일(일)\n마이애미\, 미국\n관전용 
+ 일정입니다. 참가 접수 일정은 아닙니다. 출처: WTA 공식 
+ 대회 페이지.\n코랜드슬램 글로벌·프
+ 로
+LOCATION:마이애미\, 미국
+URL:https://www.wtatennis.com/tournaments/902/miami/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 마이애미 오픈 (ATP/WTA 1000) (
+ 관전용)
+TRIGGER;VALUE=DATE-TIME:20270316T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-montecarlo-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270412
+SUMMARY:[글로벌] 몬테카를로 마스터스 (ATP 마스터스 1000)
+DESCRIPTION:4월 3일(토)–11일(일)\n몬테카를로\, 모나코\n관
+ 전용 일정입니다. 참가 접수 일정은 아닙니다. 출처: Role
+ x Monte-Carlo Masters 공식 페이지.\n코랜드슬램 글로벌·프
+ 로
+LOCATION:몬테카를로\, 모나코
+URL:https://montecarlotennismasters.com/en/dates-and-tickets-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 몬테카를로 마스터스 (ATP 
+ 마스터스 1000) (관전용)
+TRIGGER;VALUE=DATE-TIME:20270403T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-madrid-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270503
+SUMMARY:[글로벌] 무투아 마드리드 오픈 (ATP/WTA 1000)
+DESCRIPTION:4월 20일(화)–5월 2일(일)\n마드리드\, 스페인\n
+ 관전용 일정입니다. 참가 접수 일정은 아닙니다. 출처: W
+ TA 공식 대회 페이지.\n코랜드슬램 글로벌·프
+ 로
+LOCATION:마드리드\, 스페인
+URL:https://www.wtatennis.com/tournaments/1038/madrid/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 무투아 마드리드 오픈 (ATP/W
+ TA 1000) (관전용)
+TRIGGER;VALUE=DATE-TIME:20270420T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-rome-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270517
+SUMMARY:[글로벌] 이탈리아 오픈 (로마\, ATP/WTA 1000)
+DESCRIPTION:5월 4일(화)–16일(일)\n포로 이탈리코\, 로마\, 
+ 이탈리아\n관전용 일정입니다. 참가 접수 일정은 아닙
+ 니다. 출처: WTA 공식 대회 페이지.\n코랜드슬램 글로벌·
+ 프
+ 로
+LOCATION:포로 이탈리코\, 로마\, 이탈리아
+URL:https://www.wtatennis.com/tournaments/709/rome/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 이탈리아 오픈 (로마\, ATP/WT
+ A 1000) (관전용)
+TRIGGER;VALUE=DATE-TIME:20270504T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-rg-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270607
+SUMMARY:[글로벌] 롤랑가로스 (프랑스오픈\, 그랜드슬램)
+DESCRIPTION:5월 17일(월)–6월 6일(일). 오프닝 위크 5월 17–21
+ 일\, 본선은 5월 23일(일) 시작\n스타드 롤랑가로스\, 파
+ 리\, 프랑스\n관전용 일정입니다. 참가 접수 일정은 아
+ 닙니다. 출처: Roland-Garros 공식 사이트.\n코랜드슬램 글
+ 로벌·프
+ 로
+LOCATION:스타드 롤랑가로스\, 파리\, 프랑스
+URL:https://www.rolandgarros.com/en-us/article/2027-ticketing-roland-garros
+ -draw-registration-ticket-sales
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 롤랑가로스 (프랑스오픈\, 
+ 그랜드슬램) (관전용)
+TRIGGER;VALUE=DATE-TIME:20270517T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-wimbledon-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+SUMMARY:[글로벌] 윔블던 (그랜드슬램)
+DESCRIPTION:6월 28일(월)–7월 11일(일). 예선 일정은 아직 공
+ 식 확인되지 않았습니다\n올잉글랜드 클럽\, 런던\, 영
+ 국\n관전용 일정입니다. 참가 접수 일정은 아닙니다. 출
+ 처: LTA·WTA 공식 안내. 예선 날짜는 미확정.\n코랜드슬램 
+ 글로벌·프
+ 로
+LOCATION:올잉글랜드 클럽\, 런던\, 영국
+URL:https://www.lta.org.uk/fan-zone/wimbledon-championships/news/what-is-th
+ e-schedule-for-wimbledon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 윔블던 (그랜드슬램) (관전
+ 용)
+TRIGGER;VALUE=DATE-TIME:20270628T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-nbo-toronto-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270813
+SUMMARY:[글로벌] 내셔널뱅크 오픈 (토론토\, ATP 마스터스 10
+ 00)
+DESCRIPTION:7월 31일(토)–8월 12일(목)\n토론토\, 캐나다\n관
+ 전용 일정입니다. 참가 접수 일정은 아닙니다. 출처: Nati
+ onal Bank Open 공식 티켓 페이지(일정은 변경될 수 있다고 
+ 적혀 있습니다).\n코랜드슬램 글로벌·프
+ 로
+LOCATION:토론토\, 캐나다
+URL:https://nationalbankopen.com/toronto/2027-tickets
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 내셔널뱅크 오픈 (토론토\, 
+ ATP 마스터스 1000) (관전용)
+TRIGGER;VALUE=DATE-TIME:20270731T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-cincinnati-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270823
+SUMMARY:[글로벌] 신시내티 오픈 (ATP/WTA 1000)
+DESCRIPTION:8월 12일(목)–22일(일)\n메이슨(신시내티)\, 미국\
+ n관전용 일정입니다. 참가 접수 일정은 아닙니다. 출처: 
+ WTA 공식 대회 페이지.\n코랜드슬램 글로벌·프
+ 로
+LOCATION:메이슨(신시내티)\, 미국
+URL:https://www.wtatennis.com/tournaments/1017/cincinnati/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 신시내티 오픈 (ATP/WTA 1000) (
+ 관전용)
+TRIGGER;VALUE=DATE-TIME:20270812T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-uso-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270913
+SUMMARY:[글로벌] US 오픈 (그랜드슬램)
+DESCRIPTION:8월 29일(일)–9월 12일(일)\nUSTA 빌리 진 킹 내셔
+ 널 테니스 센터\, 뉴욕\, 미국\n관전용 일정입니다. 참가 
+ 접수 일정은 아닙니다. 출처: WTA 공식 대회 페이지.\n코
+ 랜드슬램 글로벌·프
+ 로
+LOCATION:USTA 빌리 진 킹 내셔널 테니스 센터\, 뉴욕\, 미국
+URL:https://www.wtatennis.com/tournaments/905/us-open/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] US 오픈 (그랜드슬램) (관전
+ 용)
+TRIGGER;VALUE=DATE-TIME:20270829T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-davis-q2-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:[글로벌] 데이비스컵 예선 2라운드
+DESCRIPTION:9월 17일(금)–19일(일)\n여러 도시 (개최지 추후 
+ 확정)\n관전용 일정입니다. 참가 접수 일정은 아닙니다. 
+ 출처: Tennis Canada(공식 추첨 안내).\n코랜드슬램 글로벌·
+ 프
+ 로
+LOCATION:여러 도시 (개최지 추후 확정)
+URL:https://www.tenniscanada.com/news/pro-tennis/2026/team-canada-set-to-fa
+ ce-india-in-the-2027-davis-cup-qualifiers-1st-round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 데이비스컵 예선 2라운드 (
+ 관전용)
+TRIGGER;VALUE=DATE-TIME:20270917T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-korea-open-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270927
+SUMMARY:[글로벌] 코리아오픈 (WTA 500)
+DESCRIPTION:9월 20일(월)–26일(일)\n서울 올림픽공원 테니스
+ 센터\n관전용 일정입니다. 참가 접수 일정은 아닙니다. 
+ 출처: WTA 공식 대회 페이지.\n코랜드슬램 글로벌·프
+ 로
+LOCATION:서울 올림픽공원 테니스센터
+URL:https://www.wtatennis.com/tournaments/1024/seoul/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 코리아오픈 (WTA 500) (관전
+ 용)
+TRIGGER;VALUE=DATE-TIME:20270920T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-shanghai-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:[글로벌] 상하이 마스터스 (ATP 마스터스 1000)
+DESCRIPTION:10월 6일(수) 시작. 종료일은 아직 공식 발표되
+ 지 않아 예정입니다\n상하이\, 중국\n관전용 일정입니다.
+  참가 접수 일정은 아닙니다. 공식 시작일(10월 6일)만 
+ 확인했습니다. 종료일은 예정(미발표). 출처: ATP Experience
+ s 캘린더.\n코랜드슬램 글로벌·프
+ 로
+LOCATION:상하이\, 중국
+URL:https://atptourexperiences.com/calendar-of-events
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로,예정
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 상하이 마스터스 (ATP 마스
+ 터스 1000) (관전용)
+TRIGGER;VALUE=DATE-TIME:20271006T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-paris-masters-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271108
+SUMMARY:[글로벌] 파리 마스터스 (ATP 마스터스 1000)
+DESCRIPTION:11월 1일(월)–7일(일)\n파리\, 프랑스\n관전용 일
+ 정입니다. 참가 접수 일정은 아닙니다. 출처: Rolex Paris Ma
+ sters 공식 트래블 페이지.\n코랜드슬램 글로벌·프
+ 로
+LOCATION:파리\, 프랑스
+URL:https://travel.rolexparismasters.com/en
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 파리 마스터스 (ATP 마스터
+ 스 1000) (관전용)
+TRIGGER;VALUE=DATE-TIME:20271101T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-wta-finals-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271115
+SUMMARY:[글로벌] WTA 파이널스 (샬럿)
+DESCRIPTION:11월 10일(수)–14일(일)\n샬럿\, 미국\n관전용 일
+ 정입니다. 참가 접수 일정은 아닙니다. 출처: WTA 공식 
+ 대회 페이지(FAGE WTA Finals Charlotte) 및 WTA 2027 캘린더(2026-10
+ -01).\n코랜드슬램 글로벌·프
+ 로
+LOCATION:샬럿\, 미국
+URL:https://www.wtatennis.com/tournaments/808/wta-finals/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] WTA 파이널스 (샬럿) (관전
+ 용)
+TRIGGER;VALUE=DATE-TIME:20271110T000000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tennis-2027-global-global-atp-finals-2027@korandslam
+DTSTAMP:20261201T113000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271122
+SUMMARY:[글로벌] 니토 ATP 파이널스 (토리노)
+DESCRIPTION:11월 14일(일)–21일(일)\n이날피 아레나\, 토리노\
+ , 이탈리아\n관전용 일정입니다. 참가 접수 일정은 아닙
+ 니다. 출처: Nitto ATP Finals 공식 티켓 일정 페이지.\n코랜
+ 드슬램 글로벌·프
+ 로
+LOCATION:이날피 아레나\, 토리노\, 이탈리아
+URL:https://tickets.nittoatpfinals.com/en/schedule
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:테니스,글로벌,프로
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:오늘 시작: [글로벌] 니토 ATP 파이널스 (토리노) 
+ (관전용)
+TRIGGER;VALUE=DATE-TIME:20271114T000000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

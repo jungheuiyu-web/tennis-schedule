@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><!-- korandslam-v5-icheon-league 2026-12-01 -->
+<html lang="ko"><!-- korandslam-v6-global 2026-12-01 -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -29,6 +29,8 @@
       --chip: #eef4f0;
       --icheon: #1d4e89;
       --icheon-bg: #e7f0fa;
+      --global: #6b3aa0;
+      --global-bg: #f3eaf8;
       --shadow: 0 1px 2px rgba(23,33,28,.06), 0 8px 24px rgba(23,33,28,.06);
       --safe-t: env(safe-area-inset-top);
       --safe-b: env(safe-area-inset-bottom);
@@ -50,6 +52,8 @@
         --chip: #262e29;
         --icheon: #8cb6e8;
         --icheon-bg: #17304d;
+        --global: #c9a6e8;
+        --global-bg: #2d1b40;
         --shadow: 0 1px 2px rgba(0,0,0,.3);
       }
     }
@@ -218,13 +222,26 @@
     .ev.expected { border-left: 4px solid var(--warn); }
     .ev.scope-national { border-left-color: var(--green); }
     .ev.scope-icheon { border-left-color: var(--icheon); }
+    .ev.scope-global { border-left-color: var(--global); }
     .badge.scope-national { background: var(--ok-bg); color: var(--green); }
     .badge.scope-icheon { background: var(--icheon-bg); color: var(--icheon); }
+    .badge.scope-global { background: var(--global-bg); color: var(--global); }
     .day.has-icheon { background: var(--icheon-bg); }
-    .day.has-national.has-icheon {
+    .day.has-global { background: var(--global-bg); }
+    .day.has-national.has-icheon:not(.has-global) {
       background: linear-gradient(180deg, var(--ok-bg) 50%, var(--icheon-bg) 50%);
     }
+    .day.has-national.has-global:not(.has-icheon) {
+      background: linear-gradient(180deg, var(--ok-bg) 50%, var(--global-bg) 50%);
+    }
+    .day.has-icheon.has-global:not(.has-national) {
+      background: linear-gradient(180deg, var(--icheon-bg) 50%, var(--global-bg) 50%);
+    }
+    .day.has-national.has-icheon.has-global {
+      background: linear-gradient(180deg, var(--ok-bg) 33%, var(--icheon-bg) 33% 66%, var(--global-bg) 66%);
+    }
     .mark.icheon { color: var(--icheon); }
+    .mark.global { color: var(--global); }
     .legend {
       display: flex; flex-wrap: wrap; gap: 10px 16px;
       margin: 0 0 10px; font-size: .8rem; color: var(--muted); font-weight: 650;
@@ -235,6 +252,7 @@
     }
     .legend .swatch-national { background: var(--green); }
     .legend .swatch-icheon { background: var(--icheon); }
+    .legend .swatch-global { background: var(--global); }
     .ev .meta {
       display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
       margin-bottom: 4px;
@@ -294,14 +312,15 @@
 <body>
   <header class="appbar">
     <h1>코랜드슬램</h1>
-    <p>2027 테니스대회 캘린더 · 전국과 이천시 관내 대회를 구분해 보여 줍니다</p>
+    <p>2027 테니스대회 캘린더 · 전국 동호인, 이천시 관내, 글로벌·프로 대회를 구분해 보여 줍니다</p>
   </header>
   <main>
     <section class="card notice" aria-label="안내">
       <p><strong>2026년 12월 1일 기준</strong>으로 KATO와 대한테니스협회(KTA)에 올라온 2027년 확정 일정은 서귀포 칠십리 대회 하나입니다. 접수는 2026년 12월 16일(수)에 시작됩니다.</p>
       <p>달력에는 확정된 날짜만 표시합니다. 목록의 예상 일정은 2026년과 비슷한 시기에 열릴 수 있다는 참고용이며, 날짜는 아직 정해지지 않았습니다.</p>
       <p>지역(시·도)은 KATO 요강에 적힌 공식 장소에서 확인된 지명만 넣었습니다. 2027년 미확정 대회의 지역·부서는 2026년 같은 대회 요강 기준입니다. 공식 장소만으로는 시·도를 알 수 없는 대회는 ‘지역 미확인’으로 모았습니다.</p>
-      <p>전국 대회는 초록, 이천시 관내 대회는 파랑 배지와 왼쪽 선으로 구별합니다. 이천시 주말리그는 1월을 제외한 매월 첫째 주 토요일(2–12월)이며, 예정(미확정)입니다. 장소·시간·참가비는 추후 공지입니다.</p>
+      <p>전국 동호인 대회는 초록, 이천시 관내 대회는 파랑, 글로벌·프로 대회는 보라 배지와 왼쪽 선으로 구별합니다. 이천시 주말리그는 1월을 제외한 매월 첫째 주 토요일(2–12월)이며, 예정(미확정)입니다. 장소·시간·참가비는 추후 공지입니다.</p>
+      <p>글로벌·프로 일정은 공식 출처에서 확인된 날짜만 넣었습니다. 확인되지 않은 날짜는 예정으로 표시하며, 모두 관전용입니다(참가 접수가 아닙니다). 데이비스컵 파이널 8는 이탈리아 개최만 확인되었고 날짜는 아직 없습니다.</p>
     </section>
 
     <section class="card" id="confirmed">
@@ -324,8 +343,9 @@
         <a class="btn" href="https://kato.kr/openGame/0337" rel="noopener" target="_blank">대회 요강 보기</a>
         <button type="button" class="btn ghost" id="dl-ics">캘린더에 알림과 함께 추가</button>
         <button type="button" class="btn ghost" id="dl-ics-icheon">이천 주말리그 캘린더</button>
+        <button type="button" class="btn ghost" id="dl-ics-global">글로벌·프로 캘린더</button>
       </div>
-      <p class="caption" id="ics-note">이 앱은 서버가 없어 휴대전화 푸시 알림을 보낼 수 없습니다. 버튼을 누르면 확정된 접수 개시(2026.12.16)와 환불 마감(2027.01.11 15:00)에 하루 전·당일 오전 9시(Asia/Seoul) 알림이 담긴 캘린더 파일(.ics)을 내려받습니다. 실제 알림은 쓰는 캘린더 앱이 이 알림(VALARM)을 지원하는지에 달려 있습니다. iPhone 기본 캘린더는 무시하는 경우가 많고, Google 캘린더는 보통 표시합니다. 날짜가 아직 확정되지 않은 전국 예상 일정에는 알림을 넣지 않았습니다. 이천시 주말리그(예정)는 같은 파일에 [이천] 제목으로 함께 들어갑니다. 알림(VALARM)은 확정된 전국 접수·환불 일정에만 있습니다.</p>
+      <p class="caption" id="ics-note">이 앱은 서버가 없어 휴대전화 푸시 알림을 보낼 수 없습니다. 버튼을 누르면 확정된 접수 개시(2026.12.16)와 환불 마감(2027.01.11 15:00)에 하루 전·당일 오전 9시(Asia/Seoul) 알림이 담긴 캘린더 파일(.ics)을 내려받습니다. 실제 알림은 쓰는 캘린더 앱이 이 알림(VALARM)을 지원하는지에 달려 있습니다. iPhone 기본 캘린더는 무시하는 경우가 많고, Google 캘린더는 보통 표시합니다. 날짜가 아직 확정되지 않은 전국 예상 일정에는 알림을 넣지 않았습니다. 이천시 주말리그(예정)는 같은 파일에 [이천] 제목으로 함께 들어가며, 알림은 없습니다. 글로벌·프로 일정은 [글로벌] 제목으로 들어가고, 개막일 오전 9시 알림만 있습니다(관전용, 참가 접수 아님).</p>
     </section>
 
     <section class="card" id="icheon-info">
@@ -336,12 +356,21 @@
       </div>
     </section>
 
+    <section class="card" id="global-info">
+      <h2>글로벌·프로 대회 <span class="badge scope-global">글로벌</span></h2>
+      <p>그랜드슬램, ATP 마스터스 1000, ATP·WTA 파이널스, 데이비스컵 예선, 코리아오픈(WTA 500) 등 공식 출처에서 확인된 관전용 일정입니다. 참가 접수가 아니며, 캘린더에는 개막일 알림만 넣습니다. 확인되지 않은 날짜는 예정입니다. 데이비스컵 파이널 8는 이탈리아에서 열리지만 정확한 날짜는 아직 공식 발표되지 않았습니다.</p>
+      <div class="actions">
+        <button type="button" class="btn ghost" id="dl-ics-global-card">글로벌·프로 캘린더</button>
+      </div>
+    </section>
+
     <div class="toolbar">
 
-      <div class="seg" role="group" aria-label="전국·이천 구분 필터" id="scope-filters">
+      <div class="seg" role="group" aria-label="전국·이천·글로벌 구분 필터" id="scope-filters">
         <button type="button" class="filter" data-scope="all" aria-pressed="true">전체</button>
         <button type="button" class="filter" data-scope="national" aria-pressed="false">전국</button>
         <button type="button" class="filter" data-scope="icheon" aria-pressed="false">이천</button>
+        <button type="button" class="filter" data-scope="global" aria-pressed="false">글로벌</button>
       </div>
       <div class="scroller" role="tablist" aria-label="월 선택" id="months"></div>
       <div class="seg" role="group" aria-label="동호인·전문 구분 필터" id="filters">
@@ -357,10 +386,11 @@
 
     <section class="card" aria-labelledby="month-heading">
       <h2 id="month-heading">1월 달력</h2>
-      <p class="caption">달력 칸에는 날짜가 있는 일정만 올립니다. 이천 주말리그는 예정(미확정)이지만 말한 날짜를 칸에 표시합니다. 날짜가 없는 전국 예상 일정은 아래에만 나옵니다.</p>
+      <p class="caption">달력 칸에는 날짜가 있는 일정만 올립니다. 글로벌 대회는 개막일부터 폐막일까지 칸에 표시합니다. 이천 주말리그는 예정(미확정)이지만 말한 날짜를 칸에 표시합니다. 날짜가 없는 전국 예상 일정은 아래에만 나옵니다.</p>
       <div class="legend" aria-label="대회 구분 안내">
         <span><i class="swatch-national" aria-hidden="true"></i>전국 대회</span>
         <span><i class="swatch-icheon" aria-hidden="true"></i>이천시 관내 대회</span>
+        <span><i class="swatch-global" aria-hidden="true"></i>글로벌·프로 대회</span>
       </div>
       <div class="cal" id="cal" aria-label="2027년 월별 달력"></div>
       <div id="list-wrap">
@@ -424,9 +454,23 @@
       if (ev.localArea === "이천" || ev.localArea === "이천시") return true;
       return ev.scope === "지역" || ev.scope === "이천";
     }
+    function isGlobal(ev) {
+      return !!(ev && (ev.scope === "글로벌" || ev.scope === "글로벌·프로"));
+    }
+    function eventScope(ev) {
+      if (isIcheon(ev)) return "이천";
+      if (isGlobal(ev)) return "글로벌";
+      return "전국";
+    }
+    function scopeClass(ev) {
+      const s = eventScope(ev);
+      if (s === "이천") return "scope-icheon";
+      if (s === "글로벌") return "scope-global";
+      return "scope-national";
+    }
 
     function scopeLabel(ev) {
-      return isIcheon(ev) ? "이천" : "전국";
+      return eventScope(ev);
     }
 
     function kindLabel(kind) {
@@ -437,12 +481,14 @@
 
     function visibleEvents() {
       return DATA.events.filter((ev) => {
-        if (ev.month !== month) return false;
-        if (scopeFilter === "national" && isIcheon(ev)) return false;
-        if (scopeFilter === "icheon" && !isIcheon(ev)) return false;
+        if (!eventOverlapsMonth(ev, month)) return false;
+        if (scopeFilter === "national" && eventScope(ev) !== "전국") return false;
+        if (scopeFilter === "icheon" && eventScope(ev) !== "이천") return false;
+        if (scopeFilter === "global" && eventScope(ev) !== "글로벌") return false;
         if (filter === "amateur" && ev.kind !== "amateur" && ev.kind !== "admin") return false;
         if (filter === "pro" && ev.kind !== "pro") return false;
         if (region === "unknown") {
+          if (isGlobal(ev)) return false;
           if (ev.regions && ev.regions.length) return false;
         } else if (region !== "all") {
           if (!ev.regions || ev.regions.indexOf(region) < 0) return false;
@@ -452,6 +498,34 @@
         }
         return true;
       });
+    }
+
+    function eventOverlapsMonth(ev, mon) {
+      if (ev.date) {
+        const start = ev.date;
+        const end = ev.dateEnd || ev.date;
+        const startM = Number(start.slice(5, 7));
+        const endM = Number(end.slice(5, 7));
+        const m = Number(mon);
+        return m >= startM && m <= endM;
+      }
+      return ev.month === mon;
+    }
+    function eachDateInRange(ev, cb) {
+      if (!ev.date) return;
+      const start = ev.date;
+      const end = ev.dateEnd || ev.date;
+      const [sy, sm, sd] = start.split("-").map(Number);
+      const [ey, em, ed] = end.split("-").map(Number);
+      const cur = new Date(sy, sm - 1, sd);
+      const last = new Date(ey, em - 1, ed);
+      while (cur <= last) {
+        const iso = cur.getFullYear() + "-"
+          + String(cur.getMonth() + 1).padStart(2, "0") + "-"
+          + String(cur.getDate()).padStart(2, "0");
+        cb(iso);
+        cur.setDate(cur.getDate() + 1);
+      }
     }
 
     function uniqueFromEvents(key) {
@@ -520,9 +594,9 @@
       const days = new Date(year, m + 1, 0).getDate();
       const byDate = {};
       list.forEach((ev) => {
-        if (ev.date) {
-          (byDate[ev.date] || (byDate[ev.date] = [])).push(ev);
-        }
+        eachDateInRange(ev, (iso) => {
+          (byDate[iso] || (byDate[iso] = [])).push(ev);
+        });
       });
       for (let i = 0; i < startDow; i++) {
         const cell = document.createElement("div");
@@ -533,21 +607,23 @@
         const cell = document.createElement("div");
         const iso = "2027-" + month + "-" + String(d).padStart(2, "0");
         const marks = byDate[iso] || [];
-        const hasN = marks.some((ev) => !isIcheon(ev));
-        const hasI = marks.some((ev) => isIcheon(ev));
+        const hasN = marks.some((ev) => eventScope(ev) === "전국");
+        const hasI = marks.some((ev) => eventScope(ev) === "이천");
+        const hasG = marks.some((ev) => eventScope(ev) === "글로벌");
         cell.className = "day" + (new Date(year, m, d).getDay() === 0 ? " sun" : "")
           + (marks.length ? " has" : "")
           + (hasN ? " has-national" : "")
-          + (hasI ? " has-icheon" : "");
+          + (hasI ? " has-icheon" : "")
+          + (hasG ? " has-global" : "");
         const num = document.createElement("span");
         num.className = "num";
         num.textContent = String(d);
         cell.appendChild(num);
         marks.slice(0, 3).forEach((ev) => {
           const mk = document.createElement("span");
-          const icheon = isIcheon(ev);
-          mk.className = "mark" + (icheon ? " icheon" : "");
-          mk.textContent = (icheon ? "[이천] " : "[전국] ") + (ev.chip || ev.name);
+          const sc = eventScope(ev);
+          mk.className = "mark" + (sc === "이천" ? " icheon" : sc === "글로벌" ? " global" : "");
+          mk.textContent = "[" + sc + "] " + (ev.chip || ev.name);
           cell.appendChild(mk);
         });
         cal.appendChild(cell);
@@ -573,6 +649,8 @@
           p.textContent = "1월에는 이천 주말리그가 없습니다. 2–12월의 첫째 주 토요일을 확인해 보세요.";
         } else if (scopeFilter === "icheon") {
           p.textContent = "이 조건에 해당하는 이천 대회가 없습니다. 월 필터를 바꿔 보세요.";
+        } else if (scopeFilter === "global") {
+          p.textContent = "이 달에 해당하는 글로벌·프로 일정이 없습니다. 월 필터를 바꿔 보세요.";
         } else {
           p.textContent = "이 조건에 해당하는 일정이 없습니다. 지역·부서 필터를 전체로 바꿔 보세요.";
         }
@@ -581,18 +659,21 @@
       }
       list.forEach((ev) => {
         const art = document.createElement("article");
-        const icheon = isIcheon(ev);
-        art.className = "ev " + ev.status + " " + (icheon ? "scope-icheon" : "scope-national");
+        const sc = eventScope(ev);
+        art.className = "ev " + ev.status + " " + scopeClass(ev);
         const confirmed = ev.status === "confirmed";
-        const regionText = (ev.regions && ev.regions.length) ? ev.regions.join(", ") : "지역 미확인";
+        const regionText = (ev.regions && ev.regions.length)
+          ? ev.regions.join(", ")
+          : (isGlobal(ev) ? "해외" : "지역 미확인");
         const divText = (ev.divisions && ev.divisions.length) ? ev.divisions.join(", ") : "";
         const place = ev.place && ev.place !== "—" ? ev.place : "";
         const note = ev.regionNote ? '<div class="sub">' + escapeHtml(ev.regionNote) + "</div>" : "";
-        const link = ev.sourceUrl ? ' · <a href="' + escapeHtml(ev.sourceUrl) + '" rel="noopener" target="_blank">요강</a>' : "";
+        const linkLabel = isGlobal(ev) ? "공식 안내" : "요강";
+        const link = ev.sourceUrl ? ' · <a href="' + escapeHtml(ev.sourceUrl) + '" rel="noopener" target="_blank">' + linkLabel + "</a>" : "";
         art.innerHTML =
           '<div class="meta">' +
-            '<span class="badge ' + (icheon ? "scope-icheon" : "scope-national") + '">' +
-              (icheon ? "이천" : "전국") +
+            '<span class="badge ' + scopeClass(ev) + '">' +
+              sc +
             "</span>" +
             '<span class="badge ' + (confirmed ? "ok" : "warn") + '">' +
               (confirmed ? "확정" : (ev.date ? "예정" : "예상(미확정)")) +
@@ -624,9 +705,11 @@
         b.setAttribute("aria-pressed", b.getAttribute("data-scope") === scopeFilter ? "true" : "false");
       });
       const confirmedCard = document.getElementById("confirmed");
-      if (confirmedCard) confirmedCard.hidden = scopeFilter === "icheon";
+      if (confirmedCard) confirmedCard.hidden = scopeFilter === "icheon" || scopeFilter === "global";
       const icheonInfo = document.getElementById("icheon-info");
-      if (icheonInfo) icheonInfo.hidden = scopeFilter === "national";
+      if (icheonInfo) icheonInfo.hidden = scopeFilter === "national" || scopeFilter === "global";
+      const globalInfo = document.getElementById("global-info");
+      if (globalInfo) globalInfo.hidden = scopeFilter === "national" || scopeFilter === "icheon";
       const list = visibleEvents();
       renderCalendar(list);
       renderList(list);
@@ -692,6 +775,49 @@
       });
       return lines.join("\r\n") + "\r\n";
     }
+    function addDaysIso(iso, days) {
+      const [y, m, d] = iso.split("-").map(Number);
+      const end = new Date(y, m - 1, d + days);
+      return end.getFullYear().toString().padStart(4, "0")
+        + String(end.getMonth() + 1).padStart(2, "0")
+        + String(end.getDate()).padStart(2, "0");
+    }
+    function globalIcsEvents() {
+      const evs = (DATA.events || []).filter((ev) => isGlobal(ev) && ev.date);
+      if (!evs.length) return "";
+      const lines = [];
+      evs.forEach((ev) => {
+        const iso = ev.date.replace(/-/g, "");
+        const endIso = addDaysIso(ev.dateEnd || ev.date, 1);
+        const uid = "tennis-2027-global-" + (ev.id || iso) + "@korandslam";
+        const tentative = ev.status !== "confirmed";
+        const desc = (ev.when || "") + "\n" + (ev.place || "")
+          + "\n" + (ev.regionNote || "관전용 일정입니다. 참가 접수 일정은 아닙니다.")
+          + "\n코랜드슬램 글로벌·프로";
+        const alarm = ev.date.replace(/-/g, "") + "T000000Z";
+        [
+          "BEGIN:VEVENT",
+          "UID:" + uid,
+          "DTSTAMP:20261201T113000Z",
+          "DTSTART;VALUE=DATE:" + iso,
+          "DTEND;VALUE=DATE:" + endIso,
+          "SUMMARY:" + icsEscape("[글로벌] " + ev.name),
+          "DESCRIPTION:" + icsEscape(desc),
+          ev.place ? "LOCATION:" + icsEscape(ev.place) : "",
+          ev.sourceUrl ? "URL:" + ev.sourceUrl : "",
+          "STATUS:" + (tentative ? "TENTATIVE" : "CONFIRMED"),
+          "TRANSP:TRANSPARENT",
+          "CATEGORIES:테니스,글로벌,프로" + (tentative ? ",예정" : ""),
+          "BEGIN:VALARM",
+          "ACTION:DISPLAY",
+          "DESCRIPTION:" + icsEscape("오늘 시작: [글로벌] " + ev.name + " (관전용)"),
+          "TRIGGER;VALUE=DATE-TIME:" + alarm,
+          "END:VALARM",
+          "END:VEVENT"
+        ].filter(Boolean).forEach((line) => lines.push(icsFold(line)));
+      });
+      return lines.join("\r\n") + "\r\n";
+    }
     function icheonCalendarText() {
       const extra = icheonIcsEvents();
       const header = [
@@ -727,7 +853,7 @@
     document.getElementById("dl-ics").addEventListener("click", () => {
       const bin = Uint8Array.from(atob(ICS_B64), (c) => c.charCodeAt(0));
       let text = new TextDecoder("utf-8").decode(bin);
-      const extra = icheonIcsEvents();
+      const extra = icheonIcsEvents() + globalIcsEvents();
       if (extra) {
         text = text.replace(/\r?\nEND:VCALENDAR\s*$/, "\r\n" + extra + "END:VCALENDAR\r\n");
       }
@@ -740,6 +866,37 @@
     icheonBtns.forEach((id) => {
       const btn = document.getElementById(id);
       if (btn) btn.addEventListener("click", downloadIcheonIcs);
+    });
+    function globalCalendarText() {
+      const extra = globalIcsEvents();
+      const header = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//코랜드슬램//Global 2027//KO",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        "X-WR-CALNAME:코랜드슬램 (글로벌·프로)",
+        "X-WR-CALDESC:2027 그랜드슬램·마스터스·파이널스 등 관전용 일정. 제목은 [글로벌]로 구분하며, 개막일 알림만 넣었습니다. 참가 접수 일정이 아닙니다. 시간대는 Asia/Seoul입니다.",
+        "X-WR-TIMEZONE:Asia/Seoul",
+        "BEGIN:VTIMEZONE",
+        "TZID:Asia/Seoul",
+        "X-LIC-LOCATION:Asia/Seoul",
+        "BEGIN:STANDARD",
+        "TZOFFSETFROM:+0900",
+        "TZOFFSETTO:+0900",
+        "TZNAME:KST",
+        "DTSTART:19700101T000000",
+        "END:STANDARD",
+        "END:VTIMEZONE"
+      ].map(icsFold).join("\r\n") + "\r\n";
+      return header + extra + "END:VCALENDAR\r\n";
+    }
+    function downloadGlobalIcs() {
+      downloadIcs("tennis_2027_global.ics", globalCalendarText());
+    }
+    ["dl-ics-global", "dl-ics-global-card"].forEach((id) => {
+      const btn = document.getElementById(id);
+      if (btn) btn.addEventListener("click", downloadGlobalIcs);
     });
 
     function installManifest() {
@@ -766,18 +923,20 @@
 
     function enableOffline() {
       if (!("caches" in window)) return;
-      const CACHE = "korandslam-v4";
+      const CACHE = "korandslam-v6";
       caches.open(CACHE).then((cache) => {
         const html = new Blob([document.documentElement.outerHTML], { type: "text/html;charset=utf-8" });
         cache.put(location.href, new Response(html, { headers: { "Content-Type": "text/html;charset=utf-8" } }));
         cache.add("data.json").catch(() => {});
         cache.add("data/local_events.json").catch(() => {});
+        cache.add("data/global_events.json").catch(() => {});
         cache.add("tennis_2027_icheon.ics").catch(() => {});
+        cache.add("tennis_2027_global.ics").catch(() => {});
       }).catch(() => {});
       if (!("serviceWorker" in navigator)) return;
       const sw = [
-        "const CACHE='korandslam-v4';",
-        "self.addEventListener('install',(e)=>{self.skipWaiting();e.waitUntil((async()=>{try{const c=await caches.open(CACHE);const r=await fetch(self.registration.scope,{cache:'reload'});await c.put(self.registration.scope,r.clone());await c.add(new URL('data.json', self.registration.scope));await c.add(new URL('data/local_events.json', self.registration.scope));}catch(err){}})());});",
+        "const CACHE='korandslam-v6';",
+        "self.addEventListener('install',(e)=>{self.skipWaiting();e.waitUntil((async()=>{try{const c=await caches.open(CACHE);const r=await fetch(self.registration.scope,{cache:'reload'});await c.put(self.registration.scope,r.clone());await c.add(new URL('data.json', self.registration.scope));await c.add(new URL('data/local_events.json', self.registration.scope));await c.add(new URL('data/global_events.json', self.registration.scope));}catch(err){}})());});",
         "self.addEventListener('activate',(e)=>e.waitUntil(self.clients.claim()));",
         "self.addEventListener('fetch',(e)=>{e.respondWith((async()=>{try{return await fetch(e.request);}catch(err){const c=await caches.open(CACHE);const h=await c.match(e.request,{ignoreSearch:true});if(h)return h;const s=await c.match(self.registration.scope);if(s && e.request.mode==='navigate')return s;throw err;}})());});"
       ].join("");
@@ -787,19 +946,31 @@
       } catch (err) {}
     }
 
-    function mergeLocalEvents(base, localEvents) {
-      const events = (base.events || []).filter((ev) => !isIcheon(ev));
+    function mergeManualEvents(base, extras, kind) {
+      const events = (base.events || []).filter((ev) => {
+        if (kind === "이천") return !isIcheon(ev);
+        if (kind === "글로벌") return !isGlobal(ev);
+        return true;
+      });
       const seen = {};
       events.forEach((ev) => { if (ev.id) seen[ev.id] = true; });
-      (localEvents || []).forEach((ev) => {
-        const item = Object.assign({ scope: "지역", localArea: ev.localArea || "이천" }, ev);
-        if (item.scope !== "지역" && item.scope !== "이천") item.scope = "지역";
-        if (!item.localArea) item.localArea = "이천";
+      (extras || []).forEach((ev) => {
+        let item = Object.assign({}, ev);
+        if (kind === "이천") {
+          item = Object.assign({ scope: "지역", localArea: ev.localArea || "이천" }, ev);
+          if (item.scope !== "지역" && item.scope !== "이천") item.scope = "지역";
+          if (!item.localArea) item.localArea = "이천";
+        } else if (kind === "글로벌") {
+          item.scope = "글로벌";
+        }
         if (item.id && seen[item.id]) return;
         if (item.id) seen[item.id] = true;
         events.push(item);
       });
       return Object.assign({}, base, { events: events });
+    }
+    function mergeLocalEvents(base, localEvents) {
+      return mergeManualEvents(base, localEvents, "이천");
     }
     async function boot() {
       try {
@@ -813,7 +984,14 @@
         const res = await fetch("data/local_events.json", { cache: "no-cache" });
         if (res.ok) {
           const local = await res.json();
-          if (local && Array.isArray(local.events)) DATA = mergeLocalEvents(DATA, local.events);
+          if (local && Array.isArray(local.events)) DATA = mergeManualEvents(DATA, local.events, "이천");
+        }
+      } catch (err) {}
+      try {
+        const res = await fetch("data/global_events.json", { cache: "no-cache" });
+        if (res.ok) {
+          const global = await res.json();
+          if (global && Array.isArray(global.events)) DATA = mergeManualEvents(DATA, global.events, "글로벌");
         }
       } catch (err) {}
       installManifest();
