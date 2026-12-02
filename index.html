@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1B4D3E">
+  <meta name="theme-color" content="#1e5a43" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1411" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="코랜드슬램">
@@ -12,321 +13,420 @@
   <title>코랜드슬램 · 2027 테니스대회 캘린더</title>
   <link rel="icon" type="image/png" href="data:image/png;base64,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">
   <link rel="apple-touch-icon" href="data:image/png;base64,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">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <style>
     :root {
-      --bg: #f4f1ea;
-      --paper: #fffdf8;
-      --ink: #17211c;
-      --muted: #5b675f;
-      --line: #e2ddd3;
-      --green: #1b4d3e;
-      --green-2: #2a6b56;
-      --clay: #c45c2c;
-      --ok: #1f7a4d;
-      --ok-bg: #e5f5eb;
-      --warn: #8a5a12;
-      --warn-bg: #fbf0d8;
-      --chip: #eef4f0;
-      --icheon: #1d4e89;
-      --icheon-bg: #e7f0fa;
-      --global: #6b3aa0;
-      --global-bg: #f3eaf8;
-      --shadow: 0 1px 2px rgba(23,33,28,.06), 0 8px 24px rgba(23,33,28,.06);
+      color-scheme: light dark;
+      --bg: #f4f6f1;
+      --surface: #ffffff;
+      --surface-2: #f0f3ec;
+      --ink: #14201a;
+      --muted: #5a6a61;
+      --line: #e1e6dd;
+      --primary: #1e5a43;
+      --primary-strong: #143f2f;
+      --on-primary: #ffffff;
+      --ball: #d6e64a;
+      --clay: #c4532a;
+      --ok: #166b41;
+      --ok-bg: #e0f3e8;
+      --warn: #8f5a00;
+      --warn-bg: #fff3d4;
+      --warn-line: #ecd08a;
+      --icheon: #1f5fa8;
+      --icheon-bg: #e5eefa;
+      --global: #7a3fb0;
+      --global-bg: #f1e8fa;
+      --shadow: 0 1px 2px rgba(20,32,26,.05), 0 6px 20px rgba(20,32,26,.05);
+      --r-lg: 20px; --r-md: 14px; --r-sm: 10px;
+      --fs-xs: .75rem; --fs-sm: .8125rem; --fs-base: .9375rem; --fs-md: 1.0625rem; --fs-lg: 1.25rem; --fs-xl: 1.75rem;
       --safe-t: env(safe-area-inset-top);
       --safe-b: env(safe-area-inset-bottom);
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #121714;
-        --paper: #1c221e;
-        --ink: #f3f0ea;
-        --muted: #a8b3ac;
-        --line: #2c352f;
-        --green: #8fbfa8;
-        --green-2: #b7d8c8;
-        --clay: #e0895a;
-        --ok: #8fd4a8;
-        --ok-bg: #1c3a2a;
-        --warn: #e8c37a;
-        --warn-bg: #3a2e16;
-        --chip: #262e29;
-        --icheon: #8cb6e8;
-        --icheon-bg: #17304d;
-        --global: #c9a6e8;
-        --global-bg: #2d1b40;
-        --shadow: 0 1px 2px rgba(0,0,0,.3);
+        --bg: #0d1411;
+        --surface: #161f1a;
+        --surface-2: #1d2823;
+        --ink: #eef2ec;
+        --muted: #9fada5;
+        --line: #2a3731;
+        --primary: #62b68d;
+        --primary-strong: #1d3a2d;
+        --on-primary: #08150f;
+        --ball: #d6e64a;
+        --clay: #ec8d62;
+        --ok: #86dba9;
+        --ok-bg: #173626;
+        --warn: #ecc67c;
+        --warn-bg: #352a12;
+        --warn-line: #5c4a1f;
+        --icheon: #8fbaec;
+        --icheon-bg: #14293f;
+        --global: #cba6ec;
+        --global-bg: #2a1a3c;
+        --shadow: 0 1px 2px rgba(0,0,0,.35);
       }
     }
     * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { -webkit-text-size-adjust: 100%; }
     html, body { margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Pretendard", system-ui, sans-serif;
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+      font-size: var(--fs-base);
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.5;
+      line-height: 1.6;
+      letter-spacing: -.012em;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
       min-height: 100dvh;
+      overflow-x: hidden;
     }
+    a { color: var(--primary); }
+    :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 8px; }
+
+    /* ── 헤더 ── */
     header.appbar {
-      position: sticky; top: 0; z-index: 20;
-      background: var(--green);
-      color: #fffdf8;
-      padding: calc(12px + var(--safe-t)) 20px 14px;
+      background:
+        radial-gradient(120% 140% at 100% 0%, rgba(214,230,74,.22) 0, transparent 55%),
+        linear-gradient(160deg, #1e5a43 0%, #123828 100%);
+      color: #fff;
+      padding: calc(22px + var(--safe-t)) 20px 56px;
     }
+    .appbar-in { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+    .logo { flex: none; width: 46px; height: 46px; }
     header.appbar h1 {
-      margin: 0; font-size: 1.2rem; font-weight: 800; letter-spacing: -.02em;
+      margin: 0; font-size: var(--fs-xl); font-weight: 800; letter-spacing: -.035em; line-height: 1.15;
     }
     header.appbar p {
-      margin: 2px 0 0; font-size: .82rem; opacity: .85; font-weight: 500;
+      margin: 4px 0 0; font-size: var(--fs-sm); font-weight: 500; color: rgba(255,255,255,.82); line-height: 1.45;
     }
+    header.appbar p.sub-main { font-size: var(--fs-base); font-weight: 600; color: #fff; margin-top: 2px; }
+
     main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 16px 16px calc(32px + var(--safe-b));
+      max-width: 1080px;
+      margin: -34px auto 0;
+      padding: 0 16px calc(40px + var(--safe-b));
+      position: relative;
     }
+
+    /* ── 카드 ── */
     .card {
-      background: var(--paper);
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 16px;
+      border-radius: var(--r-lg);
+      padding: 20px;
       box-shadow: var(--shadow);
       margin-bottom: 14px;
     }
     .card h2 {
-      margin: 0 0 10px;
-      font-size: 1.02rem;
+      margin: 0 0 12px;
+      font-size: var(--fs-md);
+      font-weight: 750;
+      letter-spacing: -.025em;
+      line-height: 1.35;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
     }
-    .notice { border-left: 4px solid var(--green); }
-    .notice p, .card p, .help p { margin: 0 0 .6em; font-size: .92rem; color: var(--muted); }
-    .notice p:last-child, .card p:last-child, .help p:last-child { margin-bottom: 0; }
+    .card p, .help p { margin: 0 0 .7em; font-size: var(--fs-base); color: var(--muted); }
+    .card p:last-child, .help p:last-child { margin-bottom: 0; }
+    .notice { box-shadow: inset 5px 0 0 var(--primary), var(--shadow); }
+    .notice p strong { color: var(--ink); }
+    details.more { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 4px; }
+    details.more summary {
+      cursor: pointer; list-style: none;
+      min-height: 44px; display: flex; align-items: center; justify-content: space-between;
+      font-size: var(--fs-sm); font-weight: 700; color: var(--primary);
+    }
+    details.more summary::-webkit-details-marker { display: none; }
+    details.more summary::after {
+      content: ""; width: 8px; height: 8px; margin-right: 4px;
+      border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+      transform: rotate(45deg); transition: transform .2s;
+    }
+    details.more[open] summary::after { transform: rotate(-135deg); }
+    details.more p { font-size: var(--fs-sm); }
+    details.more .caption { margin-top: 0; }
+
+    /* ── 확정 일정 카드 ── */
+    .feature { box-shadow: inset 0 5px 0 var(--ok), var(--shadow); padding-top: 26px; }
+    .feature .feature-title {
+      margin: 0 0 14px; font-size: var(--fs-lg); line-height: 1.35; font-weight: 800; letter-spacing: -.03em;
+    }
     .facts {
       display: grid;
-      grid-template-columns: 6.2rem 1fr;
-      gap: 8px 10px;
-      font-size: .9rem;
+      grid-template-columns: 5.6rem 1fr;
+      gap: 0;
+      margin: 0;
+      font-size: var(--fs-sm);
     }
-    .facts dt { color: var(--muted); font-weight: 600; }
-    .facts dd { margin: 0; }
-    .actions {
-      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px;
-    }
+    .facts dt, .facts dd { padding: 10px 0; border-top: 1px solid var(--line); }
+    .facts dt:first-of-type, .facts dt:first-of-type + dd { border-top: 0; padding-top: 0; }
+    .facts dt { color: var(--muted); font-weight: 650; }
+    .facts dd { margin: 0; padding-left: 10px; font-size: var(--fs-base); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     a.btn, button.btn {
       display: inline-flex; align-items: center; justify-content: center;
-      min-height: 44px; padding: 0 14px;
+      min-height: 46px; padding: 0 18px;
       border-radius: 999px;
-      border: 1px solid var(--green);
-      background: var(--green);
-      color: #fffdf8;
+      border: 1.5px solid var(--primary);
+      background: var(--primary);
+      color: var(--on-primary);
       text-decoration: none;
-      font-size: .9rem; font-weight: 650;
+      font: inherit; font-size: var(--fs-sm); font-weight: 700; letter-spacing: -.01em;
       cursor: pointer;
+      transition: transform .12s, background .15s;
     }
-    a.btn.ghost, button.btn.ghost {
-      background: transparent;
-      color: var(--green);
-    }
-    .toolbar {
-      position: sticky; top: calc(64px + var(--safe-t)); z-index: 15;
-      background: var(--bg);
-      margin: 0 -16px 8px;
-      padding: 4px 16px 8px;
+    a.btn:active, button.btn:active { transform: scale(.97); }
+    a.btn.ghost, button.btn.ghost { background: transparent; color: var(--primary); }
+    @media (hover: hover) { button.btn.ghost:hover { background: var(--surface-2); } a.btn:hover { filter: brightness(1.08); } }
+
+    /* ── 필터 ── */
+    .card.filters { --fp: 16px; padding: 16px var(--fp) 12px; }
+    .filters .scroller { margin: 0 calc(-1 * var(--fp)); padding: 2px var(--fp); }
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+    .seg {
+      display: inline-flex; gap: 2px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      padding: 3px;
+      max-width: 100%;
     }
     .scroller {
       display: flex; gap: 6px; overflow-x: auto;
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
-      padding: 4px 0;
+      padding: 2px 0;
     }
     .scroller::-webkit-scrollbar { display: none; }
     .filter-label {
-      font-size: .72rem; font-weight: 700; color: var(--muted);
-      margin: 6px 0 0;
-    }
-    .seg {
-      display: flex; gap: 4px;
-      background: var(--chip);
-      border-radius: 999px;
-      padding: 4px;
-      margin-top: 8px;
-      width: fit-content;
-      max-width: 100%;
+      font-size: var(--fs-xs); font-weight: 750; color: var(--muted);
+      margin: 12px 0 2px; letter-spacing: .02em;
     }
     button.pill, button.filter {
       flex: 0 0 auto;
-      min-height: 40px;
-      padding: 0 12px;
-      border: 0;
+      min-height: 38px;
+      padding: 0 14px;
+      border: 1px solid transparent;
       border-radius: 999px;
-      background: var(--chip);
+      background: var(--surface-2);
       color: var(--ink);
-      font-size: .88rem;
-      font-weight: 600;
+      font: inherit; font-size: var(--fs-sm); font-weight: 650; letter-spacing: -.01em;
+      white-space: nowrap;
       cursor: pointer;
+      transition: background .15s, color .15s;
     }
-    button.filter { background: transparent; }
+    button.filter { background: transparent; color: var(--muted); }
+    @media (hover: hover) { button.pill:hover, button.filter:hover { color: var(--ink); } }
     button.pill[aria-pressed="true"], button.filter[aria-pressed="true"] {
-      background: var(--green);
-      color: #fffdf8;
+      background: var(--primary);
+      color: var(--on-primary);
     }
+    .monthbar {
+      position: sticky; top: 0; z-index: 20;
+      background: var(--bg);
+      box-shadow: 0 0 0 100vmax var(--bg);
+      clip-path: inset(0 -100vmax);
+      margin: 0 -16px 12px; padding: calc(8px + var(--safe-t)) 16px 8px;
+    }
+    .monthbar .scroller { padding: 2px 0; }
+    .monthbar button.pill { min-height: 40px; min-width: 48px; background: var(--surface); border-color: var(--line); }
+    .monthbar button.pill[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); }
+
+    /* ── 달력 ── */
+    .cal-layout { display: grid; gap: 20px; }
+    .caption { font-size: var(--fs-xs); line-height: 1.6; color: var(--muted); margin: 0 0 12px; }
+    .legend {
+      display: flex; flex-wrap: wrap; gap: 6px 14px;
+      margin: 0 0 12px; font-size: var(--fs-xs); color: var(--muted); font-weight: 650;
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .legend .swatch-national { background: var(--ok); }
+    .legend .swatch-icheon { background: var(--icheon); }
+    .legend .swatch-global { background: var(--global); }
     .cal {
       display: grid;
-      grid-template-columns: repeat(7, 1fr);
-      gap: 2px;
-      margin-top: 4px;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 3px;
     }
     .cal .dow {
-      text-align: center;
-      font-size: .72rem;
-      font-weight: 700;
-      color: var(--muted);
+      text-align: center; font-size: var(--fs-xs); font-weight: 700; color: var(--muted);
       padding: 4px 0 6px;
     }
     .cal .dow.sun { color: var(--clay); }
     .day {
-      min-height: 64px;
-      border-radius: 10px;
-      padding: 4px 4px 6px;
-      background: transparent;
+      min-height: 58px;
+      border-radius: var(--r-sm);
+      padding: 5px 4px 6px;
+      background: var(--surface-2);
+      min-width: 0;
     }
     .day.empty { visibility: hidden; }
-    .day .num {
-      display: block;
-      font-size: .78rem;
-      font-weight: 700;
-      margin-bottom: 2px;
-    }
+    .day .num { display: block; font-size: var(--fs-xs); font-weight: 700; margin-bottom: 3px; text-align: center; color: var(--muted); }
     .day.sun .num { color: var(--clay); }
-    .day.has { background: var(--ok-bg); }
+    .day.has { background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--line); }
+    .day.has .num { color: var(--ink); }
+    .day.has.sun .num { color: var(--clay); }
     .mark {
-      display: block;
-      font-size: .62rem;
-      font-weight: 650;
-      line-height: 1.25;
-      color: var(--ok);
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      display: block; font-size: 0; height: 6px; margin-top: 3px; border-radius: 3px;
+      background: var(--ok); overflow: hidden;
     }
-    .caption {
-      font-size: .8rem;
-      color: var(--muted);
-      margin: 8px 0 12px;
-    }
-    .list { display: flex; flex-direction: column; gap: 8px; }
+    .mark.icheon { background: var(--icheon); }
+    .mark.global { background: var(--global); }
+
+    /* ── 일정 목록 ── */
+    .list-head { margin: 0 0 10px; font-size: var(--fs-md); font-weight: 750; letter-spacing: -.025em; }
+    .list { display: flex; flex-direction: column; gap: 10px; }
     .ev {
+      position: relative;
       border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 12px 12px 12px 14px;
-      background: var(--paper);
+      border-radius: var(--r-md);
+      padding: 14px 14px 14px 18px;
+      background: var(--surface);
+      overflow: hidden;
     }
-    .ev.confirmed { border-left: 4px solid var(--ok); }
-    .ev.expected { border-left: 4px solid var(--warn); }
-    .ev.scope-national { border-left-color: var(--green); }
-    .ev.scope-icheon { border-left-color: var(--icheon); }
-    .ev.scope-global { border-left-color: var(--global); }
-    .badge.scope-national { background: var(--ok-bg); color: var(--green); }
+    .ev::before {
+      content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--ok);
+    }
+    .ev.scope-icheon::before { background: var(--icheon); }
+    .ev.scope-global::before { background: var(--global); }
+    .ev.expected { background: var(--surface-2); border-style: dashed; border-color: var(--warn-line); }
+    .ev.expected::before { opacity: .45; }
+    .ev .meta { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-bottom: 6px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: var(--fs-xs); font-weight: 750; line-height: 1;
+      padding: 5px 9px; border-radius: 999px; letter-spacing: -.005em;
+    }
+    .badge.scope-national { background: var(--ok-bg); color: var(--ok); }
     .badge.scope-icheon { background: var(--icheon-bg); color: var(--icheon); }
     .badge.scope-global { background: var(--global-bg); color: var(--global); }
-    .day.has-icheon { background: var(--icheon-bg); }
-    .day.has-global { background: var(--global-bg); }
-    .day.has-national.has-icheon:not(.has-global) {
-      background: linear-gradient(180deg, var(--ok-bg) 50%, var(--icheon-bg) 50%);
-    }
-    .day.has-national.has-global:not(.has-icheon) {
-      background: linear-gradient(180deg, var(--ok-bg) 50%, var(--global-bg) 50%);
-    }
-    .day.has-icheon.has-global:not(.has-national) {
-      background: linear-gradient(180deg, var(--icheon-bg) 50%, var(--global-bg) 50%);
-    }
-    .day.has-national.has-icheon.has-global {
-      background: linear-gradient(180deg, var(--ok-bg) 33%, var(--icheon-bg) 33% 66%, var(--global-bg) 66%);
-    }
-    .mark.icheon { color: var(--icheon); }
-    .mark.global { color: var(--global); }
-    .legend {
-      display: flex; flex-wrap: wrap; gap: 10px 16px;
-      margin: 0 0 10px; font-size: .8rem; color: var(--muted); font-weight: 650;
-    }
-    .legend span { display: inline-flex; align-items: center; gap: 6px; }
-    .legend i {
-      width: 10px; height: 10px; border-radius: 3px; display: inline-block;
-    }
-    .legend .swatch-national { background: var(--green); }
-    .legend .swatch-icheon { background: var(--icheon); }
-    .legend .swatch-global { background: var(--global); }
-    .ev .meta {
-      display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
-      margin-bottom: 4px;
-    }
-    .badge {
-      font-size: .72rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-    }
-    .badge.ok { background: var(--ok-bg); color: var(--ok); }
-    .badge.warn { background: var(--warn-bg); color: var(--warn); }
-    .kind {
-      font-size: .75rem;
-      color: var(--muted);
-      font-weight: 650;
-    }
-    .ev h3 {
-      margin: 0 0 2px;
-      font-size: .95rem;
-      font-weight: 700;
-    }
-    .ev .sub {
-      font-size: .82rem;
-      color: var(--muted);
-    }
+    .badge.ok { background: var(--ok); color: #fff; }
+    .badge.ok::before { content: "✓"; font-weight: 800; }
+    .badge.warn { background: var(--warn-bg); color: var(--warn); box-shadow: inset 0 0 0 1px var(--warn-line); }
+    .badge.warn::before { content: "○"; font-weight: 800; }
+    @media (prefers-color-scheme: dark) { .badge.ok { color: #08150f; } }
+    .kind { font-size: var(--fs-xs); color: var(--muted); font-weight: 650; }
+    .ev h3 { margin: 0 0 4px; font-size: var(--fs-md); font-weight: 750; letter-spacing: -.025em; line-height: 1.4; }
+    .ev .sub { font-size: var(--fs-sm); color: var(--muted); line-height: 1.55; }
+    .ev .sub a { font-weight: 650; }
+    .empty-month { font-size: var(--fs-base); color: var(--muted); padding: 24px 12px; text-align: center; background: var(--surface-2); border-radius: var(--r-md); }
+
+    /* ── 하단 ── */
     .links a {
-      display: block;
-      padding: 12px 0;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 14px 0; min-height: 48px;
       border-bottom: 1px solid var(--line);
-      color: var(--green);
-      text-decoration: none;
-      font-weight: 650;
-      font-size: .95rem;
+      color: var(--ink); text-decoration: none; font-weight: 650; font-size: var(--fs-base);
     }
+    .links a::after { content: "↗"; color: var(--muted); }
     .links a:last-child { border-bottom: 0; padding-bottom: 0; }
-    .help ol {
-      margin: 8px 0 0;
-      padding-left: 1.2rem;
-      font-size: .9rem;
-      color: var(--muted);
-    }
+    .help ol { margin: 8px 0 0; padding-left: 1.3rem; font-size: var(--fs-sm); color: var(--muted); }
     .help li { margin: 0 0 6px; }
-    footer {
-      text-align: center;
-      font-size: .75rem;
-      color: var(--muted);
-      padding: 8px 8px 0;
+    .help strong { color: var(--ink); }
+    footer { text-align: center; font-size: var(--fs-xs); color: var(--muted); padding: 12px 8px 0; }
+
+    /* ── 모바일: 달력 칸은 색 막대만 (제목은 아래 목록) ── */
+    @media (max-width: 599px) {
+      .card { padding: 18px 16px; border-radius: 18px; }
+      .day { min-height: 52px; padding: 5px 3px 5px; }
+      .facts { grid-template-columns: 4.6rem 1fr; }
+      .facts dd { padding-left: 8px; }
     }
-    .empty-month {
-      font-size: .9rem;
-      color: var(--muted);
-      padding: 8px 0 4px;
+    @media (min-width: 600px) {
+      header.appbar { padding-left: 28px; padding-right: 28px; }
+      main { padding-left: 24px; padding-right: 24px; }
+      .monthbar { margin-left: -24px; margin-right: -24px; padding-left: 24px; padding-right: 24px; }
+      .card { padding: 24px; }
+      .card.filters { --fp: 24px; padding: 20px var(--fp) 16px; }
+      .day { min-height: 76px; padding: 6px 6px 7px; }
+      .day .num { text-align: left; font-size: var(--fs-sm); }
+      .facts { grid-template-columns: 7rem 1fr; }
     }
+    @media (min-width: 960px) {
+      .cal-layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; gap: 28px; }
+      .cal-col { position: sticky; top: 84px; }
+      .confirmed-grid .facts { grid-template-columns: 7rem 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
 </head>
 <body>
   <header class="appbar">
-    <h1>코랜드슬램</h1>
-    <p>2027 테니스대회 캘린더 · 전국 동호인, 이천시 관내, 글로벌·프로 대회를 구분해 보여 줍니다</p>
+    <div class="appbar-in">
+      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#d6e64a"/><path d="M5 17c10 1 17 8 18 26M43 31C33 30 26 23 25 5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".9"/></svg>
+      <div>
+        <h1>코랜드슬램</h1>
+        <p class="sub-main">2027 테니스대회 캘린더</p>
+        <p>전국 동호인 · 이천시 관내 · 글로벌·프로 대회를 한눈에</p>
+      </div>
+    </div>
   </header>
   <main>
     <section class="card notice" aria-label="안내">
       <p><strong>2026년 12월 1일 기준</strong>으로 KATO와 대한테니스협회(KTA)에 올라온 2027년 확정 일정은 서귀포 칠십리 대회 하나입니다. 접수는 2026년 12월 16일(수)에 시작됩니다.</p>
       <p>달력에는 확정된 날짜만 표시합니다. 목록의 예상 일정은 2026년과 비슷한 시기에 열릴 수 있다는 참고용이며, 날짜는 아직 정해지지 않았습니다.</p>
-      <p>지역(시·도)은 KATO 요강에 적힌 공식 장소에서 확인된 지명만 넣었습니다. 2027년 미확정 대회의 지역·부서는 2026년 같은 대회 요강 기준입니다. 공식 장소만으로는 시·도를 알 수 없는 대회는 ‘지역 미확인’으로 모았습니다.</p>
-      <p>전국 동호인 대회는 초록, 이천시 관내 대회는 파랑, 글로벌·프로 대회는 보라 배지와 왼쪽 선으로 구별합니다. 이천시 주말리그는 1월을 제외한 매월 첫째 주 토요일(2–12월)이며, 예정(미확정)입니다. 장소·시간·참가비는 추후 공지입니다.</p>
-      <p>글로벌·프로 일정은 공식 출처에서 확인된 날짜만 넣었습니다. 확인되지 않은 날짜는 예정으로 표시하며, 모두 관전용입니다(참가 접수가 아닙니다). 데이비스컵 파이널 8는 이탈리아 개최만 확인되었고 날짜는 아직 없습니다.</p>
+      <details class="more">
+        <summary>자세한 안내 보기</summary>
+        <p>지역(시·도)은 KATO 요강에 적힌 공식 장소에서 확인된 지명만 넣었습니다. 2027년 미확정 대회의 지역·부서는 2026년 같은 대회 요강 기준입니다. 공식 장소만으로는 시·도를 알 수 없는 대회는 ‘지역 미확인’으로 모았습니다.</p>
+        <p>전국 동호인 대회는 초록, 이천시 관내 대회는 파랑, 글로벌·프로 대회는 보라 배지와 왼쪽 선으로 구별합니다. 이천시 주말리그는 1월을 제외한 매월 첫째 주 토요일(2–12월)이며, 예정(미확정)입니다. 장소·시간·참가비는 추후 공지입니다.</p>
+        <p>글로벌·프로 일정은 공식 출처에서 확인된 날짜만 넣었습니다. 확인되지 않은 날짜는 예정으로 표시하며, 모두 관전용입니다(참가 접수가 아닙니다). 데이비스컵 파이널 8는 이탈리아 개최만 확인되었고 날짜는 아직 없습니다.</p>
+      </details>
     </section>
 
-    <section class="card" id="confirmed">
+    <section class="card filters" aria-label="필터">
+      <div class="filter-row">
+        <div class="seg" role="group" aria-label="전국·이천·글로벌 구분 필터" id="scope-filters">
+          <button type="button" class="filter" data-scope="all" aria-pressed="true">전체</button>
+          <button type="button" class="filter" data-scope="national" aria-pressed="false">전국</button>
+          <button type="button" class="filter" data-scope="icheon" aria-pressed="false">이천</button>
+          <button type="button" class="filter" data-scope="global" aria-pressed="false">글로벌</button>
+        </div>
+        <div class="seg" role="group" aria-label="동호인·전문 구분 필터" id="filters">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">전체</button>
+          <button type="button" class="filter" data-filter="amateur" aria-pressed="false">동호인</button>
+          <button type="button" class="filter" data-filter="pro" aria-pressed="false">전문</button>
+        </div>
+      </div>
+      <div class="filter-label" id="region-label">지역</div>
+      <div class="scroller" role="group" aria-labelledby="region-label" id="regions"></div>
+      <div class="filter-label" id="div-label">부서</div>
+      <div class="scroller" role="group" aria-labelledby="div-label" id="divisions"></div>
+    </section>
+
+    <div class="monthbar">
+      <div class="scroller" role="tablist" aria-label="월 선택" id="months"></div>
+    </div>
+
+    <section class="card" aria-labelledby="month-heading">
+      <h2 id="month-heading">1월 달력</h2>
+      <div class="cal-layout">
+        <div class="cal-col">
+          <div class="legend" aria-label="대회 구분 안내">
+            <span><i class="swatch-national" aria-hidden="true"></i>전국 대회</span>
+            <span><i class="swatch-icheon" aria-hidden="true"></i>이천시 관내 대회</span>
+            <span><i class="swatch-global" aria-hidden="true"></i>글로벌·프로 대회</span>
+          </div>
+          <div class="cal" id="cal" aria-label="2027년 월별 달력"></div>
+          <p class="caption" style="margin-top:12px">달력 칸에는 날짜가 있는 일정만 올립니다. 글로벌 대회는 개막일부터 폐막일까지 칸에 표시합니다. 이천 주말리그는 예정(미확정)이지만 말한 날짜를 칸에 표시합니다. 날짜가 없는 전국 예상 일정은 아래에만 나옵니다.</p>
+        </div>
+        <div id="list-wrap">
+          <h3 class="list-head">이 달의 일정</h3>
+          <div class="list" id="list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card feature" id="confirmed">
       <h2>확정 일정 <span class="badge scope-national">전국</span></h2>
+      <h3 class="feature-title">2027 서귀포 칠십리 전국동호인테니스대회</h3>
       <dl class="facts">
-        <dt>대회</dt><dd>2027 서귀포 칠십리 전국동호인테니스대회</dd>
+        
         <dt>장소</dt><dd>서귀포테니스장 및 보조경기장</dd>
         <dt>지역</dt><dd>제주특별자치도</dd>
         <dt>부서</dt><dd>개나리부, 국화부, 베테랑부, 혼합복식부, 마스터스부, 챌린저부</dd>
@@ -345,7 +445,10 @@
         <button type="button" class="btn ghost" id="dl-ics-icheon">이천 주말리그 캘린더</button>
         <button type="button" class="btn ghost" id="dl-ics-global">글로벌·프로 캘린더</button>
       </div>
-      <p class="caption" id="ics-note">이 앱은 서버가 없어 휴대전화 푸시 알림을 보낼 수 없습니다. 버튼을 누르면 확정된 접수 개시(2026.12.16)와 환불 마감(2027.01.11 15:00)에 하루 전·당일 오전 9시(Asia/Seoul) 알림이 담긴 캘린더 파일(.ics)을 내려받습니다. 실제 알림은 쓰는 캘린더 앱이 이 알림(VALARM)을 지원하는지에 달려 있습니다. iPhone 기본 캘린더는 무시하는 경우가 많고, Google 캘린더는 보통 표시합니다. 날짜가 아직 확정되지 않은 전국 예상 일정에는 알림을 넣지 않았습니다. 이천시 주말리그(예정)는 같은 파일에 [이천] 제목으로 함께 들어가며, 알림은 없습니다. 글로벌·프로 일정은 [글로벌] 제목으로 들어가고, 개막일 오전 9시 알림만 있습니다(관전용, 참가 접수 아님).</p>
+      <details class="more">
+        <summary>캘린더 알림 안내</summary>
+        <p class="caption" id="ics-note">이 앱은 서버가 없어 휴대전화 푸시 알림을 보낼 수 없습니다. 버튼을 누르면 확정된 접수 개시(2026.12.16)와 환불 마감(2027.01.11 15:00)에 하루 전·당일 오전 9시(Asia/Seoul) 알림이 담긴 캘린더 파일(.ics)을 내려받습니다. 실제 알림은 쓰는 캘린더 앱이 이 알림(VALARM)을 지원하는지에 달려 있습니다. iPhone 기본 캘린더는 무시하는 경우가 많고, Google 캘린더는 보통 표시합니다. 날짜가 아직 확정되지 않은 전국 예상 일정에는 알림을 넣지 않았습니다. 이천시 주말리그(예정)는 같은 파일에 [이천] 제목으로 함께 들어가며, 알림은 없습니다. 글로벌·프로 일정은 [글로벌] 제목으로 들어가고, 개막일 오전 9시 알림만 있습니다(관전용, 참가 접수 아님).</p>
+      </details>
     </section>
 
     <section class="card" id="icheon-info">
@@ -361,41 +464,6 @@
       <p>그랜드슬램, ATP 마스터스 1000, ATP·WTA 파이널스, 데이비스컵 예선, 코리아오픈(WTA 500) 등 공식 출처에서 확인된 관전용 일정입니다. 참가 접수가 아니며, 캘린더에는 개막일 알림만 넣습니다. 확인되지 않은 날짜는 예정입니다. 데이비스컵 파이널 8는 이탈리아에서 열리지만 정확한 날짜는 아직 공식 발표되지 않았습니다.</p>
       <div class="actions">
         <button type="button" class="btn ghost" id="dl-ics-global-card">글로벌·프로 캘린더</button>
-      </div>
-    </section>
-
-    <div class="toolbar">
-
-      <div class="seg" role="group" aria-label="전국·이천·글로벌 구분 필터" id="scope-filters">
-        <button type="button" class="filter" data-scope="all" aria-pressed="true">전체</button>
-        <button type="button" class="filter" data-scope="national" aria-pressed="false">전국</button>
-        <button type="button" class="filter" data-scope="icheon" aria-pressed="false">이천</button>
-        <button type="button" class="filter" data-scope="global" aria-pressed="false">글로벌</button>
-      </div>
-      <div class="scroller" role="tablist" aria-label="월 선택" id="months"></div>
-      <div class="seg" role="group" aria-label="동호인·전문 구분 필터" id="filters">
-        <button type="button" class="filter" data-filter="all" aria-pressed="true">전체</button>
-        <button type="button" class="filter" data-filter="amateur" aria-pressed="false">동호인</button>
-        <button type="button" class="filter" data-filter="pro" aria-pressed="false">전문</button>
-      </div>
-      <div class="filter-label" id="region-label">지역</div>
-      <div class="scroller" role="group" aria-labelledby="region-label" id="regions"></div>
-      <div class="filter-label" id="div-label">부서</div>
-      <div class="scroller" role="group" aria-labelledby="div-label" id="divisions"></div>
-    </div>
-
-    <section class="card" aria-labelledby="month-heading">
-      <h2 id="month-heading">1월 달력</h2>
-      <p class="caption">달력 칸에는 날짜가 있는 일정만 올립니다. 글로벌 대회는 개막일부터 폐막일까지 칸에 표시합니다. 이천 주말리그는 예정(미확정)이지만 말한 날짜를 칸에 표시합니다. 날짜가 없는 전국 예상 일정은 아래에만 나옵니다.</p>
-      <div class="legend" aria-label="대회 구분 안내">
-        <span><i class="swatch-national" aria-hidden="true"></i>전국 대회</span>
-        <span><i class="swatch-icheon" aria-hidden="true"></i>이천시 관내 대회</span>
-        <span><i class="swatch-global" aria-hidden="true"></i>글로벌·프로 대회</span>
-      </div>
-      <div class="cal" id="cal" aria-label="2027년 월별 달력"></div>
-      <div id="list-wrap">
-        <h2 style="margin:16px 0 8px;font-size:1.02rem">이 달의 일정</h2>
-        <div class="list" id="list"></div>
       </div>
     </section>
 
@@ -624,6 +692,7 @@
           const sc = eventScope(ev);
           mk.className = "mark" + (sc === "이천" ? " icheon" : sc === "글로벌" ? " global" : "");
           mk.textContent = "[" + sc + "] " + (ev.chip || ev.name);
+          mk.title = ev.name || "";
           cell.appendChild(mk);
         });
         cal.appendChild(cell);
