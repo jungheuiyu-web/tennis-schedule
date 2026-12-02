@@ -1,7 +1,7 @@
 {
   "title": "코랜드슬램",
-  "subtitle": "2027 테니스대회 캘린더",
-  "updatedAt": "2026-12-01",
+  "subtitle": "2026.12–2027 테니스대회 캘린더",
+  "updatedAt": "2026-12-02",
   "timezone": "Asia/Seoul",
   "sources": [
     {
@@ -19,6 +19,26 @@
     {
       "title": "대한테니스협회 국내대회 목록",
       "url": "https://www.kortennis.or.kr/cmpt/92/cmptList.do"
+    },
+    {
+      "title": "KATO 제2회 청주시협회장배 전국동호인테니스대회 요강",
+      "url": "https://kato.kr/openGame/0323"
+    },
+    {
+      "title": "KATO 제10회 세울배 전국동호인테니스대회 요강",
+      "url": "https://kato.kr/openGame/0329"
+    },
+    {
+      "title": "KATO 제3회 문경 에이스배 전국 동호인 테니스대회 요강",
+      "url": "https://kato.kr/openGame/0324"
+    },
+    {
+      "title": "KATO 제5회 대전 백목련 단미배 전국동호인테니스대회 요강",
+      "url": "https://kato.kr/openGame/0333"
+    },
+    {
+      "title": "KATO 제5회 구미 금오산배 전국동호인테니스대회 요강",
+      "url": "https://kato.kr/openGame/0327"
     }
   ],
   "notes": {
@@ -43,9 +63,339 @@
     ],
     "kta2027": "2026-12-01 기준 KTA 국내대회 목록에는 2027년 대회가 없습니다.",
     "kato2027Official": "2026-12-01 기준 KATO 2027 확정 대회는 서귀포 칠십리 하나뿐입니다.",
-    "scopeMethod": "scope는 전국 대회와 이천시 관내(지역) 대회를 구분합니다. 전국 일정은 KATO·KTA 공개 목록에서 오고, 이천시 관내 일정은 data/local_events.json에 따로 두어 자동 갱신이 덮어쓰지 않습니다."
+    "scopeMethod": "scope는 전국 대회와 이천시 관내(지역) 대회를 구분합니다. 전국 일정은 KATO·KTA 공개 목록에서 오고, 이천시 관내 일정은 data/local_events.json에 따로 두어 자동 갱신이 덮어쓰지 않습니다.",
+    "kato2026Open": "2026-12-02 기준 KATO 2026 목록에서 오늘 이후(또는 진행 중) 확정 대회는 제2회 청주시협회장배 전국동호인테니스대회, 제10회 세울배 전국동호인테니스대회, 제3회 문경 에이스배 전국 동호인 테니스대회, 제5회 대전 백목련 단미배 전국동호인테니스대회, 제5회 구미 금오산배 전국동호인테니스대회.",
+    "kta2026Open": "2026-12-02 기준 KTA 국내대회 목록에서 오늘 이후 확정 대회는 제14회 KMHTF 테크니화이버 14 실내주니어테니스대회, 제5회 KMHTF 테크니화이버 16 실내주니어테니스대회, 제15회 헤드 18 실내주니어테니스대회."
   },
   "events": [
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 5일(토) 09:00",
+      "name": "구미 금오산배 개나리부",
+      "place": "금오테니스장 외 보조코트",
+      "status": "confirmed",
+      "date": "2026-12-05",
+      "chip": "개나리부",
+      "divisions": [
+        "개나리부"
+      ],
+      "regions": [
+        "경상북도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0327",
+      "katoId": "0327",
+      "venueOfficial": "금오테니스장 외 보조코트",
+      "entryStart": "2026-11-17",
+      "entryStartNote": "여자부 12:00 남자부 13:00",
+      "refundDeadline": "2026-11-30T15:00:00+09:00",
+      "host": "구미시 금오산배 추진위원회, 구미시테니스협회",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e137"
+    },
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 5일(토) 09:00",
+      "name": "구미 금오산배 마스터스부",
+      "place": "금오테니스장 외 보조코트",
+      "status": "confirmed",
+      "date": "2026-12-05",
+      "chip": "마스터스부",
+      "divisions": [
+        "마스터스부"
+      ],
+      "regions": [
+        "경상북도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0327",
+      "katoId": "0327",
+      "venueOfficial": "금오테니스장 외 보조코트",
+      "entryStart": "2026-11-17",
+      "entryStartNote": "여자부 12:00 남자부 13:00",
+      "refundDeadline": "2026-11-30T15:00:00+09:00",
+      "host": "구미시 금오산배 추진위원회, 구미시테니스협회",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e138"
+    },
+    {
+      "month": "12",
+      "kind": "pro",
+      "when": "2026.12.05–12.11",
+      "name": "제14회 KMHTF 테크니화이버 14 실내주니어테니스대회",
+      "place": "양구",
+      "status": "confirmed",
+      "date": "2026-12-05",
+      "chip": "양구",
+      "divisions": [],
+      "regions": [
+        "강원특별자치도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://www.kortennis.or.kr/cmpt/92/cmptList.do",
+      "katoId": null,
+      "venueOfficial": "양구",
+      "entryStart": null,
+      "entryStartNote": null,
+      "refundDeadline": null,
+      "host": null,
+      "ktaKey": "2026-12-05:제14회 KMHTF 테크니화이버 14 실내주니어테니스대회",
+      "dateEnd": "2026-12-11",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e141"
+    },
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 5일(토) 09:00",
+      "name": "청주시협회장배 챌린저부",
+      "place": "청주국제테니스장외 보조경기장",
+      "status": "confirmed",
+      "date": "2026-12-05",
+      "chip": "챌린저부",
+      "divisions": [
+        "챌린저부"
+      ],
+      "regions": [
+        "충청북도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0323",
+      "katoId": "0323",
+      "venueOfficial": "청주국제테니스장외 보조경기장",
+      "entryStart": "2026-09-22",
+      "entryStartNote": "여자부 12시 남자부 13시",
+      "refundDeadline": null,
+      "host": "청주시테니스협회",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e132"
+    },
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 6일(일) 09:00",
+      "name": "구미 금오산배 국화부",
+      "place": "금오테니스장 외 보조코트",
+      "status": "confirmed",
+      "date": "2026-12-06",
+      "chip": "국화부",
+      "divisions": [
+        "국화부"
+      ],
+      "regions": [
+        "경상북도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0327",
+      "katoId": "0327",
+      "venueOfficial": "금오테니스장 외 보조코트",
+      "entryStart": "2026-11-17",
+      "entryStartNote": "여자부 12:00 남자부 13:00",
+      "refundDeadline": "2026-11-30T15:00:00+09:00",
+      "host": "구미시 금오산배 추진위원회, 구미시테니스협회",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e140"
+    },
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 6일(일) 09:00",
+      "name": "구미 금오산배 챌린저부",
+      "place": "금오테니스장 외 보조코트",
+      "status": "confirmed",
+      "date": "2026-12-06",
+      "chip": "챌린저부",
+      "divisions": [
+        "챌린저부"
+      ],
+      "regions": [
+        "경상북도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0327",
+      "katoId": "0327",
+      "venueOfficial": "금오테니스장 외 보조코트",
+      "entryStart": "2026-11-17",
+      "entryStartNote": "여자부 12:00 남자부 13:00",
+      "refundDeadline": "2026-11-30T15:00:00+09:00",
+      "host": "구미시 금오산배 추진위원회, 구미시테니스협회",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e139"
+    },
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 11일(금) 09:00",
+      "name": "세울배 국화부",
+      "place": "순천팔마코트: 개나리부/국화부(11.6일), 충주탄금대코트:개나리부(12일)국화부(13일)챌린저부(14일)마스터스부(15일)",
+      "status": "confirmed",
+      "date": "2026-12-11",
+      "chip": "국화부",
+      "divisions": [
+        "국화부"
+      ],
+      "regions": [
+        "충청북도",
+        "전라남도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0329",
+      "katoId": "0329",
+      "venueOfficial": "순천팔마코트: 개나리부/국화부(11.6일), 충주탄금대코트:개나리부(12일)국화부(13일)챌린저부(14일)마스터스부(15일)",
+      "entryStart": "2026-10-15",
+      "entryStartNote": "여자부 12시 남자부 13시",
+      "refundDeadline": "2026-11-02T15:00:00+09:00",
+      "host": "세울배 운영위원회",
+      "note": "KATO 목록 기간은 2026.11.06 ~ 2026.12.11. 요강 일정은 개나리부(순천) 2026.11.06, 국화부(순천) 2026.11.06, 개나리부(충주) 2026.11.12, 마스터스부 2026.11.15, 국화부 2026.12.11, 챌린저부 2026.12.31.",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e133"
+    },
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 12일(토) 09:00",
+      "name": "문경 에이스배 개나리부",
+      "place": "문경 영강테니스장, 문경국제정구장, 문경공고 등",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "chip": "개나리부",
+      "divisions": [
+        "개나리부"
+      ],
+      "regions": [
+        "경상북도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0324",
+      "katoId": "0324",
+      "venueOfficial": "문경 영강테니스장, 문경국제정구장, 문경공고 등",
+      "entryStart": "2026-10-21",
+      "entryStartNote": "여자부서-12시, 남자부서-13시",
+      "refundDeadline": "2026-11-09",
+      "host": "문경 에이스배 운영위원회",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e135"
+    },
+    {
+      "month": "12",
+      "kind": "pro",
+      "when": "2026.12.12–12.18",
+      "name": "제5회 KMHTF 테크니화이버 16 실내주니어테니스대회",
+      "place": "양구",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "chip": "양구",
+      "divisions": [],
+      "regions": [
+        "강원특별자치도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://www.kortennis.or.kr/cmpt/92/cmptList.do",
+      "katoId": null,
+      "venueOfficial": "양구",
+      "entryStart": null,
+      "entryStartNote": null,
+      "refundDeadline": null,
+      "host": null,
+      "ktaKey": "2026-12-12:제5회 KMHTF 테크니화이버 16 실내주니어테니스대회",
+      "dateEnd": "2026-12-18",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e142"
+    },
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 13일(일) 09:00",
+      "name": "대전 백목련 단미배 국화부",
+      "place": "충남대학교외 보조경기장",
+      "status": "confirmed",
+      "date": "2026-12-13",
+      "chip": "국화부",
+      "divisions": [
+        "국화부"
+      ],
+      "regions": [
+        "대전광역시"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0333",
+      "katoId": "0333",
+      "venueOfficial": "충남대학교외 보조경기장",
+      "entryStart": "2026-11-10",
+      "entryStartNote": "12:00",
+      "refundDeadline": "2026-11-23T15:00:00+09:00",
+      "host": "충남대학교 스포츠융복합산업연구소, 유성구 여성 테니스협회",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e136"
+    },
+    {
+      "month": "12",
+      "kind": "pro",
+      "when": "2026.12.19–12.25",
+      "name": "제15회 헤드 18 실내주니어테니스대회",
+      "place": "양구",
+      "status": "confirmed",
+      "date": "2026-12-19",
+      "chip": "양구",
+      "divisions": [],
+      "regions": [
+        "강원특별자치도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://www.kortennis.or.kr/cmpt/92/cmptList.do",
+      "katoId": null,
+      "venueOfficial": "양구",
+      "entryStart": null,
+      "entryStartNote": null,
+      "refundDeadline": null,
+      "host": null,
+      "ktaKey": "2026-12-19:제15회 헤드 18 실내주니어테니스대회",
+      "dateEnd": "2026-12-25",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e143"
+    },
+    {
+      "month": "12",
+      "kind": "amateur",
+      "when": "12월 31일(목) 09:00",
+      "name": "세울배 챌린저부",
+      "place": "순천팔마코트: 개나리부/국화부(11.6일), 충주탄금대코트:개나리부(12일)국화부(13일)챌린저부(14일)마스터스부(15일)",
+      "status": "confirmed",
+      "date": "2026-12-31",
+      "chip": "챌린저부",
+      "divisions": [
+        "챌린저부"
+      ],
+      "regions": [
+        "충청북도",
+        "전라남도"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0329",
+      "katoId": "0329",
+      "venueOfficial": "순천팔마코트: 개나리부/국화부(11.6일), 충주탄금대코트:개나리부(12일)국화부(13일)챌린저부(14일)마스터스부(15일)",
+      "entryStart": "2026-10-15",
+      "entryStartNote": "여자부 12시 남자부 13시",
+      "refundDeadline": "2026-11-02T15:00:00+09:00",
+      "host": "세울배 운영위원회",
+      "note": "KATO 목록 기간은 2026.11.06 ~ 2026.12.11. 요강 일정은 개나리부(순천) 2026.11.06, 국화부(순천) 2026.11.06, 개나리부(충주) 2026.11.12, 마스터스부 2026.11.15, 국화부 2026.12.11, 챌린저부 2026.12.31.",
+      "scope": "전국",
+      "localArea": null,
+      "id": "e134"
+    },
     {
       "month": "01",
       "kind": "admin",

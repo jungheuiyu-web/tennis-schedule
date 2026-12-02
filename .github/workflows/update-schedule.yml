@@ -2,7 +2,7 @@ name: Update schedule
 
 on:
   schedule:
-    # 01:00 Asia/Seoul
+    # 01:00, 07:00, 13:00, 19:00 Asia/Seoul
     - cron: "0 4,10,16,22 * * *"
   workflow_dispatch:
 
@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch KATO/KTA public 2027 lists
+      - name: Fetch KATO/KTA public lists
         run: python scripts/update_schedule.py
 
       - name: Commit if the schedule changed
@@ -34,5 +34,5 @@ jobs:
             echo "No schedule changes"
             exit 0
           fi
-          git commit -m "KATO/KTA 2027 일정 자동 갱신"
+          git commit -m "KATO/KTA 일정 자동 갱신"
           git push

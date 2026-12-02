@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh 2027 KATO/KTA public schedule facts into data.json.
+"""Refresh KATO/KTA public schedule facts into data.json.
 
 Polite identified fetches of publicly posted tournament lists and요강 only.
 kato.kr robots.txt allows all user-agents. The site agreement has no
@@ -7,7 +7,9 @@ explicit anti-crawl clause; copyright stays with KATO, so this script
 stores only schedule facts and keeps official links. kortennis.or.kr
 robots.txt is not a disallow file (it returns an HTML error page).
 Do not fetch member-only or personal data. 2026 snapshots stay in-repo
-and are not re-crawled daily.
+and are not re-crawled daily. Official 2026 tournaments still on or after
+today (KST) are fetched from the public 2026 lists and stored as confirmed
+events; they must not overwrite dateless 2027 expected entries.
 
 Icheon (이천시 관내) events live only in data/local_events.json.
 Global/pro events live only in data/global_events.json. This script
@@ -34,6 +36,7 @@ UA = (
     "public tennis schedule refresher)"
 )
 KATO_LIST_2027 = "https://kato.kr/openList/2027"
+KATO_LIST_2026 = "https://kato.kr/openList/2026"
 KATO_GAME = "https://kato.kr/openGame/{id}"
 KTA_LIST = "https://www.kortennis.or.kr/cmpt/92/cmptList.do"
 TZ = ZoneInfo("Asia/Seoul")
@@ -426,18 +429,21 @@ def name_score(a: str, b: str) -> int:
     return best
 
 
-def parse_kta_2027(html: str) -> list[dict]:
+def parse_kta_list(html: str, year: int | None = None) -> list[dict]:
     rows = re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", html)
     out = []
+    date_re = re.compile(r"(20\d{2})\.\d{2}\.\d{2}")
     for r in rows:
         cells = [strip_tags(c) for c in re.findall(r"<t[hd][^>]*>([\s\S]*?)</t[hd]>", r)]
         if len(cells) < 4:
             continue
         blob = " ".join(cells)
-        if "2027" not in blob:
+        date_cell = next((c for c in cells if date_re.search(c)), "")
+        if not date_cell:
+            continue
+        if year is not None and str(year) not in date_cell:
             continue
         # typical: no, date range, days, title, place
-        date_cell = next((c for c in cells if re.search(r"2027\.\d{2}\.\d{2}", c)), "")
         title = ""
         place = ""
         for c in cells:
@@ -462,6 +468,10 @@ def parse_kta_2027(html: str) -> list[dict]:
             }
         )
     return out
+
+
+def parse_kta_2027(html: str) -> list[dict]:
+    return parse_kta_list(html, 2027)
 
 
 def load_json(path: Path):
@@ -530,7 +540,7 @@ def next_id(events: list[dict]) -> str:
 
 
 def short_title(title: str) -> str:
-    s = re.sub(r"^2027\s*", "", title)
+    s = re.sub(r"^20\d{2}\s*", "", title)
     s = re.sub(r"제\s*\d+\s*회\s*", "", s)
     s = s.replace("전국동호인테니스대회", "").replace("전국 동호인 테니스대회", "")
     s = re.sub(r"\s+", " ", s).strip()
@@ -542,7 +552,13 @@ def update_from_kato(data: dict, games: list[dict]) -> None:
     notes = data.setdefault("notes", {})
     official = [g for g in games if g.get("year") == 2027]
     official_ids = {g["id"] for g in official}
-    existing_ids = {e.get("katoId") for e in events if e.get("status") == "confirmed" and e.get("katoId")}
+    existing_ids = {
+        e.get("katoId")
+        for e in events
+        if e.get("status") == "confirmed"
+        and e.get("katoId")
+        and (e.get("date") or "").startswith("2027")
+    }
     if official_ids != existing_ids:
         if official:
             notes["kato2027Official"] = (
@@ -568,14 +584,24 @@ def update_from_kato(data: dict, games: list[dict]) -> None:
             urls.add(url)
 
 
+def is_open_season_event(ev: dict) -> bool:
+    """Confirmed items dated in 2026 (still-open official season). Not 2027 expected."""
+    d = ev.get("date") or ev.get("dateEnd") or ""
+    return isinstance(d, str) and d.startswith("2026")
+
+
 def find_existing_for_game(events: list[dict], game: dict) -> list[dict]:
-    hits = [e for e in events if e.get("katoId") == game["id"] and not is_regional(e)]
+    hits = [
+        e
+        for e in events
+        if e.get("katoId") == game["id"] and not is_regional(e) and not is_open_season_event(e)
+    ]
     if hits:
         return hits
     # match expected amateurs by name, uniquely
     cands = []
     for e in events:
-        if is_regional(e):
+        if is_regional(e) or is_open_season_event(e):
             continue
         if e.get("kind") not in ("amateur", "admin"):
             continue
@@ -771,6 +797,8 @@ def update_from_kta(data: dict, kta_events: list[dict]) -> None:
         for e in events:
             if e.get("kind") != "pro":
                 continue
+            if is_open_season_event(e):
+                continue
             score = name_score(e.get("name", ""), item["title"])
             if score >= 6:
                 cands.append((score, e))
@@ -858,6 +886,235 @@ def snapshot_public(game: dict) -> dict:
     }
 
 
+def event_last_date(ev: dict) -> str:
+    return ev.get("dateEnd") or ev.get("date") or ""
+
+
+def kato_list_yokang_note(game: dict) -> str | None:
+    """If the list date range and 요강 part dates disagree, describe both."""
+    list_range = (game.get("date_range") or "").strip()
+    start, end = parse_date_range(list_range)
+    parts = [p for p in (game.get("part_dates") or []) if p.get("date")]
+    if not start or not end or not parts:
+        return None
+    outside = [p for p in parts if p["date"] < start or p["date"] > end]
+    if not outside:
+        return None
+    part_txt = ", ".join(
+        f"{p['part']} {p['date'].replace('-', '.')}" for p in parts
+    )
+    return f"KATO 목록 기간은 {list_range}. 요강 일정은 {part_txt}."
+
+
+def enrich_listed_games(listed: list[dict]) -> list[dict]:
+    out = []
+    for i, g in enumerate(listed):
+        print(f"fetch openGame/{g['id']}", flush=True)
+        if i:
+            time.sleep(SLEEP_S)
+        detail = parse_open_game(fetch(KATO_GAME.format(id=g["id"])))
+        merged = dict(g)
+        merged.update(detail)
+        if not merged.get("regions"):
+            merged["regions"] = map_regions(merged.get("venue"))
+        out.append(merged)
+    return out
+
+
+def upcoming_kato_games(listed: list[dict], today: date) -> list[dict]:
+    today_s = today.isoformat()
+    picked = []
+    for g in listed:
+        start, end = parse_date_range(g.get("date_range"))
+        # Keep if the listed window has not fully ended. 요강 dates may run later;
+        # those are checked again after the detail fetch.
+        if end and end >= today_s:
+            picked.append(g)
+        elif start and not end and start >= today_s:
+            picked.append(g)
+    return picked
+
+
+def kato_open_cards(game: dict, today: date) -> list[dict]:
+    today_s = today.isoformat()
+    start, end = parse_date_range(game.get("date_range"))
+    entry_iso, entry_note = parse_entry_date(game.get("entry_raw"))
+    refund_full, refund_day = parse_refund(game.get("refund_raw"))
+    regions = game.get("regions") or map_regions(game.get("venue"))
+    venue = game.get("venue") or ""
+    host = game.get("host") or None
+    url = KATO_GAME.format(id=game["id"])
+    note = kato_list_yokang_note(game)
+    parts = [p for p in (game.get("part_dates") or []) if p.get("date") and p["date"] >= today_s]
+    cards = []
+    title = short_title(game["title"])
+
+    def base(**extra):
+        ev = {
+            "month": extra.get("date", start or "")[5:7],
+            "kind": extra.pop("kind", "amateur"),
+            "when": extra.pop("when", ""),
+            "name": extra.pop("name"),
+            "place": venue or "—",
+            "status": "confirmed",
+            "date": extra.pop("date"),
+            "chip": extra.pop("chip", None),
+            "divisions": extra.pop("divisions", []),
+            "regions": regions,
+            "regionNote": None,
+            "sourceUrl": url,
+            "katoId": game["id"],
+            "venueOfficial": venue,
+            "entryStart": entry_iso,
+            "entryStartNote": entry_note,
+            "refundDeadline": refund_full,
+            "host": host,
+        }
+        if note:
+            ev["note"] = note
+        if extra.get("dateEnd"):
+            ev["dateEnd"] = extra["dateEnd"]
+        ev.update({k: v for k, v in extra.items() if k != "dateEnd"})
+        return mark_national(ev)
+
+    if parts:
+        for p in parts:
+            cards.append(
+                base(
+                    date=p["date"],
+                    when=format_when(p["date"], p.get("time")),
+                    name=f"{title} {p['part']}".strip(),
+                    chip=p["part"],
+                    divisions=[p["part"]],
+                )
+            )
+    elif start and (end or start) >= today_s:
+        when = (
+            f"{start.replace('-', '.')}–{end[5:].replace('-', '.')}"
+            if end and end != start
+            else format_when(start)
+        )
+        ev = base(
+            date=start,
+            when=when,
+            name=game["title"],
+            chip=title[:8],
+            divisions=game.get("parts") or [],
+        )
+        if end and end != start:
+            ev["dateEnd"] = end
+        cards.append(ev)
+    return cards
+
+
+def kta_open_card(item: dict) -> dict:
+    start, end = item["start"], item.get("end")
+    when = (
+        f"{start.replace('-', '.')}–{end[5:].replace('-', '.')}"
+        if end and end != start
+        else format_when(start)
+    )
+    ev = {
+        "month": start[5:7],
+        "kind": "pro",
+        "when": when,
+        "name": item["title"],
+        "place": item.get("place") or "—",
+        "status": "confirmed",
+        "date": start,
+        "chip": (item.get("place") or item["title"])[:8],
+        "divisions": [],
+        "regions": item.get("regions") or [],
+        "regionNote": None,
+        "sourceUrl": KTA_LIST,
+        "katoId": None,
+        "venueOfficial": item.get("place"),
+        "entryStart": None,
+        "entryStartNote": None,
+        "refundDeadline": None,
+        "host": None,
+        "ktaKey": f"{start}:{item['title']}",
+    }
+    if end and end != start:
+        ev["dateEnd"] = end
+    return mark_national(ev)
+
+
+def sync_open_season_events(data: dict, new_cards: list[dict]) -> None:
+    """Replace 2026 confirmed national events with the latest official open-season cards.
+
+    Dateless 2027 expected events and 2027 confirmed events are left untouched.
+    """
+    events = data["events"]
+    kept = [e for e in events if not is_open_season_event(e)]
+    existing_open = [e for e in events if is_open_season_event(e)]
+    # Reuse ids when the same tournament day is still present.
+    def key(ev: dict) -> tuple:
+        return (
+            ev.get("katoId") or ev.get("ktaKey") or ev.get("name"),
+            ev.get("date"),
+            ev.get("chip") or ev.get("name"),
+        )
+
+    by_key = {key(e): e for e in existing_open}
+    used = set()
+    out = []
+    for card in new_cards:
+        prev = by_key.get(key(card))
+        if prev and prev.get("id") and prev["id"] not in used:
+            card["id"] = prev["id"]
+            used.add(prev["id"])
+        else:
+            card["id"] = next_id(kept + out)
+        out.append(card)
+    out.sort(key=lambda e: (e.get("date") or "", e.get("name") or ""))
+    data["events"] = out + kept
+
+
+def update_open_season(data: dict, kato_games: list[dict], kta_items: list[dict], today: date) -> None:
+    notes = data.setdefault("notes", {})
+    today_s = today.isoformat()
+    kato_cards: list[dict] = []
+    for g in kato_games:
+        kato_cards.extend(kato_open_cards(g, today))
+    kta_keep = [
+        it for it in kta_items if (it.get("end") or it.get("start") or "") >= today_s
+    ]
+    kta_cards = [kta_open_card(it) for it in kta_keep]
+    def refresh_open_note(key: str, body: str) -> None:
+        # Keep the previous wording (and its date) when the tournament set is unchanged,
+        # so the daily run does not rewrite data.json for the date alone.
+        new_text = f"{today_s} 기준 {body}"
+        old_text = notes.get(key) or ""
+        old_body = re.sub(r"^\d{4}-\d{2}-\d{2} 기준 ", "", old_text)
+        if old_body != body:
+            notes[key] = new_text
+
+    kato_body = (
+        "KATO 2026 목록에서 오늘 이후(또는 진행 중) 확정 대회는 "
+        + (", ".join(g["title"] for g in kato_games) if kato_games else "없습니다")
+        + "."
+    )
+    kta_body = (
+        "KTA 국내대회 목록에서 오늘 이후 확정 대회는 "
+        + (", ".join(it["title"] for it in kta_keep) if kta_keep else "없습니다")
+        + "."
+    )
+    refresh_open_note("kato2026Open", kato_body)
+    refresh_open_note("kta2026Open", kta_body)
+    sources = data.setdefault("sources", [])
+    urls = {s.get("url") for s in sources}
+    if KATO_LIST_2026 not in urls:
+        sources.append({"title": "KATO 2026년 대회 일정", "url": KATO_LIST_2026})
+        urls.add(KATO_LIST_2026)
+    for g in kato_games:
+        url = KATO_GAME.format(id=g["id"])
+        if url not in urls:
+            sources.append({"title": f"KATO {g['title']} 요강", "url": url})
+            urls.add(url)
+    sync_open_season_events(data, kato_cards + kta_cards)
+
+
 def main() -> int:
     root = repo_root()
     self_test_regions(root)
@@ -877,20 +1134,46 @@ def main() -> int:
     print(f"Leaving {local_path.name} untouched (manual Icheon events).", flush=True)
     print(f"Leaving {global_path.name} untouched (manual global/pro events).", flush=True)
 
+    today = today_kst()
+
     print("fetch", KATO_LIST_2027, flush=True)
     list_html = fetch(KATO_LIST_2027)
     listed = parse_open_list(list_html, 2027)
     print(f"KATO 2027 list: {len(listed)} games", flush=True)
     games = enrich_2027(old_snap, listed)
 
+    print("fetch", KATO_LIST_2026, flush=True)
+    time.sleep(SLEEP_S)
+    list_2026 = parse_open_list(fetch(KATO_LIST_2026), 2026)
+    upcoming_listed = upcoming_kato_games(list_2026, today)
+    print(f"KATO 2026 list: {len(list_2026)} games, upcoming/ongoing: {len(upcoming_listed)}", flush=True)
+    # Re-fetch 요강 only for listed games that have not yet ended, plus any
+    # already-enriched upcoming set whose 요강 dates may extend past the list end.
+    time.sleep(SLEEP_S)
+    kato_2026_open = enrich_listed_games(upcoming_listed)
+    # If 요강 part dates run past the list end (e.g. rain delay), keep the game
+    # even when the list window was the only reason it was selected.
+    still_open = []
+    for g in kato_2026_open:
+        parts = [p.get("date") for p in (g.get("part_dates") or []) if p.get("date")]
+        start, end = parse_date_range(g.get("date_range"))
+        last = max(parts + [end or start or ""], default="")
+        if last and last >= today.isoformat():
+            still_open.append(g)
+    kato_2026_open = still_open
+    print(f"KATO 2026 open after 요강: {len(kato_2026_open)}", flush=True)
+
     print("fetch", KTA_LIST, flush=True)
     time.sleep(SLEEP_S)
     kta_html = fetch(KTA_LIST)
     kta_events = parse_kta_2027(kta_html)
+    kta_2026 = parse_kta_list(kta_html, 2026)
     print(f"KTA 2027 events: {len(kta_events)}", flush=True)
+    print(f"KTA 2026 events: {len(kta_2026)}", flush=True)
 
     update_from_kato(data, games)
     update_from_kta(data, kta_events)
+    update_open_season(data, kato_2026_open, kta_2026, today)
     data["events"] = [e for e in data.get("events") or [] if not is_manual(e)]
     for e in data["events"]:
         mark_national(e)
