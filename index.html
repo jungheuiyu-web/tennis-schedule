@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><!-- korandslam-v8-dec2026 2026-12-02 -->
+<html lang="ko"><!-- korandslam-v9-dropdown 2026-12-03 -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -207,6 +207,56 @@
       font-size: var(--fs-xs); font-weight: 750; color: var(--muted);
       margin: 12px 0 2px; letter-spacing: .02em;
     }
+    .filter-selects {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0 12px;
+    }
+    @media (min-width: 600px) {
+      .filter-selects { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    }
+    .filter-field { min-width: 0; }
+    .filter-field .filter-label { margin: 12px 0 6px; }
+    .select-wrap { position: relative; }
+    .select-wrap::after {
+      content: "";
+      position: absolute;
+      right: 14px; top: 50%;
+      width: 10px; height: 7px;
+      transform: translateY(-50%);
+      pointer-events: none;
+      background: var(--muted);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+    }
+    select.filter-select {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      display: block;
+      width: 100%;
+      min-height: 44px;
+      padding: 0 36px 0 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--r-sm);
+      background: var(--surface-2);
+      color: var(--ink);
+      font: inherit;
+      font-size: var(--fs-sm);
+      font-weight: 650;
+      letter-spacing: -.01em;
+      line-height: 1.3;
+      cursor: pointer;
+      text-overflow: ellipsis;
+    }
+    select.filter-select:focus { outline: none; }
+    select.filter-select:focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 2px;
+    }
+    .select-wrap.is-active select.filter-select {
+      border-color: var(--primary);
+      background: var(--surface);
+    }
     button.pill, button.filter {
       flex: 0 0 auto;
       min-height: 38px;
@@ -395,10 +445,20 @@
           <button type="button" class="filter" data-filter="pro" aria-pressed="false">전문</button>
         </div>
       </div>
-      <div class="filter-label" id="region-label">지역</div>
-      <div class="scroller" role="group" aria-labelledby="region-label" id="regions"></div>
-      <div class="filter-label" id="div-label">부서</div>
-      <div class="scroller" role="group" aria-labelledby="div-label" id="divisions"></div>
+      <div class="filter-selects">
+        <div class="filter-field">
+          <label class="filter-label" for="regions" id="region-label">지역</label>
+          <div class="select-wrap" id="regions-wrap">
+            <select class="filter-select" id="regions" aria-labelledby="region-label"></select>
+          </div>
+        </div>
+        <div class="filter-field">
+          <label class="filter-label" for="divisions" id="div-label">부서</label>
+          <div class="select-wrap" id="divisions-wrap">
+            <select class="filter-select" id="divisions" aria-labelledby="div-label"></select>
+          </div>
+        </div>
+      </div>
     </section>
 
     <div class="monthbar">
@@ -642,17 +702,33 @@
       });
     }
 
+    function setupSelect(selectId, items, get, set) {
+      const sel = document.getElementById(selectId);
+      sel.innerHTML = "";
+      items.forEach(([id, label]) => {
+        const opt = document.createElement("option");
+        opt.value = id;
+        opt.textContent = label;
+        sel.appendChild(opt);
+      });
+      sel.value = get();
+      sel.addEventListener("change", () => {
+        set(sel.value);
+        render();
+      });
+    }
+
     function setupFilters() {
       setupPills("months", MONTHS, () => month, (v) => { month = v; });
       const regions = uniqueFromEvents("regions");
       regions.sort((a, b) => REGION_ORDER.indexOf(a) - REGION_ORDER.indexOf(b));
       const regionItems = [["all","전체"]].concat(regions.map((r) => [r, r]));
       regionItems.push(["unknown","지역 미확인"]);
-      setupPills("regions", regionItems, () => region, (v) => { region = v; });
+      setupSelect("regions", regionItems, () => region, (v) => { region = v; });
       const divsPresent = uniqueFromEvents("divisions");
       const divs = DIV_ORDER.filter((d) => divsPresent.indexOf(d) >= 0)
         .concat(divsPresent.filter((d) => DIV_ORDER.indexOf(d) < 0));
-      setupPills("divisions", [["all","전체"]].concat(divs.map((d) => [d, d])), () => division, (v) => { division = v; });
+      setupSelect("divisions", [["all","전체"]].concat(divs.map((d) => [d, d])), () => division, (v) => { division = v; });
     }
 
     document.getElementById("filters").addEventListener("click", (e) => {
@@ -788,11 +864,17 @@
     function render() {
       const monthLabel = (MONTHS.find((x) => x[0] === month) || [month, month])[1];
       document.getElementById("month-heading").textContent = monthLabel + " 달력";
-      document.querySelectorAll("#months .pill, #regions .pill, #divisions .pill").forEach((b) => {
-        const group = b.parentElement.id;
-        const current = group === "months" ? month : group === "regions" ? region : division;
-        b.setAttribute("aria-pressed", b.dataset.id === current ? "true" : "false");
+      document.querySelectorAll("#months .pill").forEach((b) => {
+        b.setAttribute("aria-pressed", b.dataset.id === month ? "true" : "false");
       });
+      const regionSel = document.getElementById("regions");
+      if (regionSel && regionSel.value !== region) regionSel.value = region;
+      const divisionSel = document.getElementById("divisions");
+      if (divisionSel && divisionSel.value !== division) divisionSel.value = division;
+      const regionWrap = document.getElementById("regions-wrap");
+      const divisionWrap = document.getElementById("divisions-wrap");
+      if (regionWrap) regionWrap.classList.toggle("is-active", region !== "all");
+      if (divisionWrap) divisionWrap.classList.toggle("is-active", division !== "all");
       document.querySelectorAll("#filters .filter").forEach((b) => {
         b.setAttribute("aria-pressed", b.getAttribute("data-filter") === filter ? "true" : "false");
       });
@@ -1018,7 +1100,7 @@
 
     function enableOffline() {
       if (!("caches" in window)) return;
-      const CACHE = "korandslam-v8";
+      const CACHE = "korandslam-v9";
       caches.open(CACHE).then((cache) => {
         const html = new Blob([document.documentElement.outerHTML], { type: "text/html;charset=utf-8" });
         cache.put(location.href, new Response(html, { headers: { "Content-Type": "text/html;charset=utf-8" } }));
@@ -1030,7 +1112,7 @@
       }).catch(() => {});
       if (!("serviceWorker" in navigator)) return;
       const sw = [
-        "const CACHE='korandslam-v8';",
+        "const CACHE='korandslam-v9';",
         "self.addEventListener('install',(e)=>{self.skipWaiting();e.waitUntil((async()=>{try{const c=await caches.open(CACHE);const r=await fetch(self.registration.scope,{cache:'reload'});await c.put(self.registration.scope,r.clone());await c.add(new URL('data.json', self.registration.scope));await c.add(new URL('data/local_events.json', self.registration.scope));await c.add(new URL('data/global_events.json', self.registration.scope));}catch(err){}})());});",
         "self.addEventListener('activate',(e)=>e.waitUntil(self.clients.claim()));",
         "self.addEventListener('fetch',(e)=>{e.respondWith((async()=>{try{return await fetch(e.request);}catch(err){const c=await caches.open(CACHE);const h=await c.match(e.request,{ignoreSearch:true});if(h)return h;const s=await c.match(self.registration.scope);if(s && e.request.mode==='navigate')return s;throw err;}})());});"
