@@ -1,7 +1,7 @@
 {
   "title": "코랜드슬램",
   "subtitle": "2026.12–2027 테니스대회 캘린더",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "timezone": "Asia/Seoul",
   "sources": [
     {
@@ -64,37 +64,10 @@
     "kta2027": "2026-12-01 기준 KTA 국내대회 목록에는 2027년 대회가 없습니다.",
     "kato2027Official": "2026-12-01 기준 KATO 2027 확정 대회는 서귀포 칠십리 하나뿐입니다.",
     "scopeMethod": "scope는 전국 대회와 이천시 관내(지역) 대회를 구분합니다. 전국 일정은 KATO·KTA 공개 목록에서 오고, 이천시 관내 일정은 data/local_events.json에 따로 두어 자동 갱신이 덮어쓰지 않습니다.",
-    "kato2026Open": "2026-12-12 기준 KATO 2026 목록에서 오늘 이후(또는 진행 중) 확정 대회는 제2회 청주시협회장배 전국동호인테니스대회, 제3회 문경 에이스배 전국 동호인 테니스대회, 제5회 대전 백목련 단미배 전국동호인테니스대회, 제5회 구미 금오산배 전국동호인테니스대회.",
+    "kato2026Open": "2026-12-13 기준 KATO 2026 목록에서 오늘 이후(또는 진행 중) 확정 대회는 제5회 대전 백목련 단미배 전국동호인테니스대회, 제5회 구미 금오산배 전국동호인테니스대회.",
     "kta2026Open": "2026-12-12 기준 KTA 국내대회 목록에서 오늘 이후 확정 대회는 제5회 KMHTF 테크니화이버 16 실내주니어테니스대회, 제15회 헤드 18 실내주니어테니스대회."
   },
   "events": [
-    {
-      "month": "12",
-      "kind": "amateur",
-      "when": "12월 12일(토) 09:00",
-      "name": "문경 에이스배 개나리부",
-      "place": "문경 영강테니스장, 문경국제정구장, 문경공고 등",
-      "status": "confirmed",
-      "date": "2026-12-12",
-      "chip": "개나리부",
-      "divisions": [
-        "개나리부"
-      ],
-      "regions": [
-        "경상북도"
-      ],
-      "regionNote": null,
-      "sourceUrl": "https://kato.kr/openGame/0324",
-      "katoId": "0324",
-      "venueOfficial": "문경 영강테니스장, 문경국제정구장, 문경공고 등",
-      "entryStart": "2026-10-21",
-      "entryStartNote": "여자부서-12시, 남자부서-13시",
-      "refundDeadline": "2026-11-09",
-      "host": "문경 에이스배 운영위원회",
-      "scope": "전국",
-      "localArea": null,
-      "id": "e135"
-    },
     {
       "month": "12",
       "kind": "pro",
@@ -121,33 +94,6 @@
       "scope": "전국",
       "localArea": null,
       "id": "e142"
-    },
-    {
-      "month": "12",
-      "kind": "amateur",
-      "when": "12월 12일(토) 09:00",
-      "name": "청주시협회장배 챌린저부",
-      "place": "청주국제테니스장외 보조경기장",
-      "status": "confirmed",
-      "date": "2026-12-12",
-      "chip": "챌린저부",
-      "divisions": [
-        "챌린저부"
-      ],
-      "regions": [
-        "충청북도"
-      ],
-      "regionNote": null,
-      "sourceUrl": "https://kato.kr/openGame/0323",
-      "katoId": "0323",
-      "venueOfficial": "청주국제테니스장외 보조경기장",
-      "entryStart": "2026-09-22",
-      "entryStartNote": "여자부 12시 남자부 13시",
-      "refundDeadline": null,
-      "host": "청주시테니스협회",
-      "scope": "전국",
-      "localArea": null,
-      "id": "e132"
     },
     {
       "month": "12",
