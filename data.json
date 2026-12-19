@@ -1,7 +1,7 @@
 {
   "title": "코랜드슬램",
   "subtitle": "2026.12–2027 테니스대회 캘린더",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "timezone": "Asia/Seoul",
   "sources": [
     {
@@ -68,90 +68,6 @@
     "kta2026Open": "2026-12-19 기준 KTA 국내대회 목록에서 오늘 이후 확정 대회는 제15회 헤드 18 실내주니어테니스대회."
   },
   "events": [
-    {
-      "month": "12",
-      "kind": "amateur",
-      "when": "12월 19일(토) 09:00",
-      "name": "구미 금오산배 개나리부",
-      "place": "금오테니스장 외 보조코트",
-      "status": "confirmed",
-      "date": "2026-12-19",
-      "chip": "개나리부",
-      "divisions": [
-        "개나리부"
-      ],
-      "regions": [
-        "경상북도"
-      ],
-      "regionNote": null,
-      "sourceUrl": "https://kato.kr/openGame/0327",
-      "katoId": "0327",
-      "venueOfficial": "금오테니스장 외 보조코트",
-      "entryStart": "2026-11-17",
-      "entryStartNote": "여자부 12:00 남자부 13:00",
-      "refundDeadline": "2026-12-16T15:00:00+09:00",
-      "host": "구미시 금오산배 추진위원회, 구미시테니스협회",
-      "note": "KATO 목록 기간은 2026.12.19 ~ 2026.12.20. 요강 일정은 개나리부 2026.12.19, 마스터스부 2026.12.19, 국화부 2026.12.19, 챌린저부 2026.12.27.",
-      "scope": "전국",
-      "localArea": null,
-      "id": "e137"
-    },
-    {
-      "month": "12",
-      "kind": "amateur",
-      "when": "12월 19일(토) 09:00",
-      "name": "구미 금오산배 국화부",
-      "place": "금오테니스장 외 보조코트",
-      "status": "confirmed",
-      "date": "2026-12-19",
-      "chip": "국화부",
-      "divisions": [
-        "국화부"
-      ],
-      "regions": [
-        "경상북도"
-      ],
-      "regionNote": null,
-      "sourceUrl": "https://kato.kr/openGame/0327",
-      "katoId": "0327",
-      "venueOfficial": "금오테니스장 외 보조코트",
-      "entryStart": "2026-11-17",
-      "entryStartNote": "여자부 12:00 남자부 13:00",
-      "refundDeadline": "2026-12-16T15:00:00+09:00",
-      "host": "구미시 금오산배 추진위원회, 구미시테니스협회",
-      "note": "KATO 목록 기간은 2026.12.19 ~ 2026.12.20. 요강 일정은 개나리부 2026.12.19, 마스터스부 2026.12.19, 국화부 2026.12.19, 챌린저부 2026.12.27.",
-      "scope": "전국",
-      "localArea": null,
-      "id": "e139"
-    },
-    {
-      "month": "12",
-      "kind": "amateur",
-      "when": "12월 19일(토) 09:00",
-      "name": "구미 금오산배 마스터스부",
-      "place": "금오테니스장 외 보조코트",
-      "status": "confirmed",
-      "date": "2026-12-19",
-      "chip": "마스터스부",
-      "divisions": [
-        "마스터스부"
-      ],
-      "regions": [
-        "경상북도"
-      ],
-      "regionNote": null,
-      "sourceUrl": "https://kato.kr/openGame/0327",
-      "katoId": "0327",
-      "venueOfficial": "금오테니스장 외 보조코트",
-      "entryStart": "2026-11-17",
-      "entryStartNote": "여자부 12:00 남자부 13:00",
-      "refundDeadline": "2026-12-16T15:00:00+09:00",
-      "host": "구미시 금오산배 추진위원회, 구미시테니스협회",
-      "note": "KATO 목록 기간은 2026.12.19 ~ 2026.12.20. 요강 일정은 개나리부 2026.12.19, 마스터스부 2026.12.19, 국화부 2026.12.19, 챌린저부 2026.12.27.",
-      "scope": "전국",
-      "localArea": null,
-      "id": "e138"
-    },
     {
       "month": "12",
       "kind": "pro",
