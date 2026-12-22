@@ -1,7 +1,7 @@
 {
   "title": "코랜드슬램",
   "subtitle": "2026.12–2027 테니스대회 캘린더",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "timezone": "Asia/Seoul",
   "sources": [
     {
@@ -39,6 +39,10 @@
     {
       "title": "KATO 제5회 구미 금오산배 전국동호인테니스대회 요강",
       "url": "https://kato.kr/openGame/0327"
+    },
+    {
+      "title": "KATO 2027 ㈜메이저스포츠산업배 1차 전국동호인테니스대회 요강",
+      "url": "https://kato.kr/openGame/0338"
     }
   ],
   "notes": {
@@ -62,7 +66,7 @@
       }
     ],
     "kta2027": "2026-12-01 기준 KTA 국내대회 목록에는 2027년 대회가 없습니다.",
-    "kato2027Official": "2026-12-01 기준 KATO 2027 확정 대회는 서귀포 칠십리 하나뿐입니다.",
+    "kato2027Official": "2026-12-22 기준 KATO 2027 확정 대회는 2027 제23회 서귀포칠십리 전국동호인테니스대회, 2027 ㈜메이저스포츠산업배 1차 전국동호인테니스대회 입니다.",
     "scopeMethod": "scope는 전국 대회와 이천시 관내(지역) 대회를 구분합니다. 전국 일정은 KATO·KTA 공개 목록에서 오고, 이천시 관내 일정은 data/local_events.json에 따로 두어 자동 갱신이 덮어쓰지 않습니다.",
     "kato2026Open": "2026-12-21 기준 KATO 2026 목록에서 오늘 이후(또는 진행 중) 확정 대회는 없습니다.",
     "kta2026Open": "2026-12-19 기준 KTA 국내대회 목록에서 오늘 이후 확정 대회는 제15회 헤드 18 실내주니어테니스대회."
@@ -3516,6 +3520,58 @@
       "entryStartNote": null,
       "refundDeadline": null,
       "host": null,
+      "scope": "전국",
+      "localArea": null
+    },
+    {
+      "month": "01",
+      "kind": "amateur",
+      "when": "2027.01.28–12.31",
+      "name": "2027 ㈜메이저스포츠산업배 1차 전국동호인테니스대회",
+      "place": "달빛공원 테니스장, 송도모나크테니스클럽(인천글로벌캠퍼스 테니스장), 서울대학교 시흥캠퍼스 스포츠파크",
+      "status": "confirmed",
+      "date": "2027-01-28",
+      "chip": "㈜메이저스포츠산",
+      "id": "e144",
+      "divisions": [],
+      "regions": [
+        "서울특별시",
+        "인천광역시"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0338",
+      "katoId": "0338",
+      "venueOfficial": "달빛공원 테니스장, 송도모나크테니스클럽(인천글로벌캠퍼스 테니스장), 서울대학교 시흥캠퍼스 스포츠파크",
+      "entryStart": "2027-01-06",
+      "entryStartNote": "여자부 12:00 남자부 13:00",
+      "refundDeadline": "2027-01-21T15:00:00+09:00",
+      "host": "㈜메이저스포츠산업, 모나크테니스클럽",
+      "scope": "전국",
+      "localArea": null
+    },
+    {
+      "month": "01",
+      "kind": "admin",
+      "when": "1월 21일(목) 15:00",
+      "name": "㈜메이저스포츠산업배 1차 환불 마감",
+      "place": "달빛공원 테니스장, 송도모나크테니스클럽(인천글로벌캠퍼스 테니스장), 서울대학교 시흥캠퍼스 스포츠파크",
+      "status": "confirmed",
+      "date": "2027-01-21",
+      "chip": "환불 마감",
+      "id": "e145",
+      "divisions": [],
+      "regions": [
+        "서울특별시",
+        "인천광역시"
+      ],
+      "regionNote": null,
+      "sourceUrl": "https://kato.kr/openGame/0338",
+      "katoId": "0338",
+      "venueOfficial": "달빛공원 테니스장, 송도모나크테니스클럽(인천글로벌캠퍼스 테니스장), 서울대학교 시흥캠퍼스 스포츠파크",
+      "entryStart": "2027-01-06",
+      "entryStartNote": "여자부 12:00 남자부 13:00",
+      "refundDeadline": "2027-01-21T15:00:00+09:00",
+      "host": "㈜메이저스포츠산업, 모나크테니스클럽",
       "scope": "전국",
       "localArea": null
     }
