@@ -1,7 +1,7 @@
 {
   "title": "코랜드슬램",
   "subtitle": "2026.12–2027 테니스대회 캘린더",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-26",
   "timezone": "Asia/Seoul",
   "sources": [
     {
@@ -69,36 +69,9 @@
     "kato2027Official": "2026-12-22 기준 KATO 2027 확정 대회는 2027 제23회 서귀포칠십리 전국동호인테니스대회, 2027 ㈜메이저스포츠산업배 1차 전국동호인테니스대회 입니다.",
     "scopeMethod": "scope는 전국 대회와 이천시 관내(지역) 대회를 구분합니다. 전국 일정은 KATO·KTA 공개 목록에서 오고, 이천시 관내 일정은 data/local_events.json에 따로 두어 자동 갱신이 덮어쓰지 않습니다.",
     "kato2026Open": "2026-12-21 기준 KATO 2026 목록에서 오늘 이후(또는 진행 중) 확정 대회는 없습니다.",
-    "kta2026Open": "2026-12-19 기준 KTA 국내대회 목록에서 오늘 이후 확정 대회는 제15회 헤드 18 실내주니어테니스대회."
+    "kta2026Open": "2026-12-26 기준 KTA 국내대회 목록에서 오늘 이후 확정 대회는 없습니다."
   },
   "events": [
-    {
-      "month": "12",
-      "kind": "pro",
-      "when": "2026.12.19–12.25",
-      "name": "제15회 헤드 18 실내주니어테니스대회",
-      "place": "양구",
-      "status": "confirmed",
-      "date": "2026-12-19",
-      "chip": "양구",
-      "divisions": [],
-      "regions": [
-        "강원특별자치도"
-      ],
-      "regionNote": null,
-      "sourceUrl": "https://www.kortennis.or.kr/cmpt/92/cmptList.do",
-      "katoId": null,
-      "venueOfficial": "양구",
-      "entryStart": null,
-      "entryStartNote": null,
-      "refundDeadline": null,
-      "host": null,
-      "ktaKey": "2026-12-19:제15회 헤드 18 실내주니어테니스대회",
-      "dateEnd": "2026-12-25",
-      "scope": "전국",
-      "localArea": null,
-      "id": "e143"
-    },
     {
       "month": "01",
       "kind": "admin",
